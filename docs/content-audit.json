@@ -1,0 +1,749 @@
+{
+ "totals": {
+  "sources": 17,
+  "claims": 101,
+  "claimLinks": 184,
+  "entities": 77,
+  "entities:macro-region": 5,
+  "entities:region": 39,
+  "entities:sea": 3,
+  "entities:metropolis": 2,
+  "entities:city": 15,
+  "entities:landmark": 4,
+  "entities:town": 6,
+  "entities:fortress": 3,
+  "relations": 69,
+  "events": 16,
+  "eventPhases": 0,
+  "dispersals": 0,
+  "legs": 0,
+  "trees": 0,
+  "lineageNodes": 0,
+  "scales": 0,
+  "chronoUnits": 0,
+  "regionLayers": 0,
+  "regions": 0,
+  "regionAssignments": 0,
+  "frames": 2,
+  "ephemerides": 0
+ },
+ "coverage": [
+  {
+   "metric": "entities.name.en",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.name.zh",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.summary.en",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.summary.zh",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.body.en",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.body.zh",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.names",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.name.en.recorded",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.name.zh.recorded",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "events.title.en",
+   "have": 16,
+   "of": 16
+  },
+  {
+   "metric": "events.title.zh",
+   "have": 16,
+   "of": 16
+  },
+  {
+   "metric": "events.summary.en",
+   "have": 16,
+   "of": 16
+  },
+  {
+   "metric": "events.summary.zh",
+   "have": 16,
+   "of": 16
+  },
+  {
+   "metric": "dispersals.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "dispersals.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "trees.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "trees.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.name.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.name.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionLayers.title.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionLayers.title.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regions.name.en",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regions.name.zh",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "claims.statement.en",
+   "have": 101,
+   "of": 101
+  },
+  {
+   "metric": "claims.statement.zh",
+   "have": 101,
+   "of": 101
+  },
+  {
+   "metric": "entities.body",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "entities.claims",
+   "have": 77,
+   "of": 77
+  },
+  {
+   "metric": "events.claims",
+   "have": 16,
+   "of": 16
+  },
+  {
+   "metric": "dispersals.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "relations.claims",
+   "have": 0,
+   "of": 69
+  },
+  {
+   "metric": "regionLayers.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "regionAssignments.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "lineageNodes.claims",
+   "have": 0,
+   "of": 0
+  },
+  {
+   "metric": "claims.located",
+   "have": 0,
+   "of": 101
+  },
+  {
+   "metric": "sources.cited",
+   "have": 15,
+   "of": 17
+  },
+  {
+   "metric": "claims.used",
+   "have": 101,
+   "of": 101
+  }
+ ],
+ "issues": [
+  {
+   "code": "unused-source",
+   "severity": "warning",
+   "path": "sources/cdpr-fcg",
+   "message": "source cdpr-fcg is cited by no claim"
+  },
+  {
+   "code": "unused-source",
+   "severity": "warning",
+   "path": "sources/tower-of-the-swallow",
+   "message": "source tower-of-the-swallow is cited by no claim"
+  },
+  {
+   "code": "dangling-ref",
+   "severity": "warning",
+   "ref": "map",
+   "path": "claims/claim-map-editorial",
+   "message": "subject map is not defined in this pack"
+  },
+  {
+   "code": "dangling-ref",
+   "severity": "warning",
+   "ref": "imperial-provinces",
+   "path": "claims/claim-imperial-provinces",
+   "message": "subject imperial-provinces is not defined in this pack"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "imperial-north",
+   "path": "entities/imperial-north/names/1",
+   "message": "\"阿梅尔山以北的帝国诸省\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "imperial-south",
+   "path": "entities/imperial-south/names/1",
+   "message": "\"尼弗迦德本土与南方诸省\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "east",
+   "path": "entities/east/names/1",
+   "message": "\"蓝山与东方\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "kovir",
+   "path": "entities/kovir/names/1",
+   "message": "\"科维尔与波维斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "hengfors-league",
+   "path": "entities/hengfors-league/names/1",
+   "message": "\"亨佛斯联盟\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "thanedd",
+   "path": "entities/thanedd/names/1",
+   "message": "\"萨内德岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "dol-blathanna",
+   "path": "entities/dol-blathanna/names/1",
+   "message": "\"多尔·布雷坦纳\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lyria-and-rivia",
+   "path": "entities/lyria-and-rivia/names/1",
+   "message": "\"莉瑞亚与利维亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "kerack",
+   "path": "entities/kerack/names/1",
+   "message": "\"克拉克\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "cidaris",
+   "path": "entities/cidaris/names/1",
+   "message": "\"希达里斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "verden",
+   "path": "entities/verden/names/1",
+   "message": "\"维登\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "brugge",
+   "path": "entities/brugge/names/1",
+   "message": "\"布鲁格\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ard-skellig",
+   "path": "entities/ard-skellig/names/1",
+   "message": "\"大史凯利杰岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "an-skellig",
+   "path": "entities/an-skellig/names/1",
+   "message": "\"安·史凯利杰岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "spikeroog",
+   "path": "entities/spikeroog/names/1",
+   "message": "\"斯派克罗格岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "undvik",
+   "path": "entities/undvik/names/1",
+   "message": "\"恩德维克岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "faroe",
+   "path": "entities/faroe/names/1",
+   "message": "\"法罗岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "hindarsfjall",
+   "path": "entities/hindarsfjall/names/1",
+   "message": "\"欣达斯菲尔岛\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ebbing",
+   "path": "entities/ebbing/names/1",
+   "message": "\"艾宾\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "metinna",
+   "path": "entities/metinna/names/1",
+   "message": "\"梅特纳\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "mag-turga",
+   "path": "entities/mag-turga/names/1",
+   "message": "\"玛格图尔加\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "maecht",
+   "path": "entities/maecht/names/1",
+   "message": "\"梅克特\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "nazair",
+   "path": "entities/nazair/names/1",
+   "message": "\"纳扎尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "geso",
+   "path": "entities/geso/names/1",
+   "message": "\"格索\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "vicovaro",
+   "path": "entities/vicovaro/names/1",
+   "message": "\"维可瓦罗\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "gemmera",
+   "path": "entities/gemmera/names/1",
+   "message": "\"杰玛拉\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "etolia",
+   "path": "entities/etolia/names/1",
+   "message": "\"伊托利亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "blue-mountains",
+   "path": "entities/blue-mountains/names/1",
+   "message": "\"蓝山\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "zerrikania",
+   "path": "entities/zerrikania/names/1",
+   "message": "\"泽瑞坎尼亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "beyond-the-mountains",
+   "path": "entities/beyond-the-mountains/names/1",
+   "message": "\"蓝山以东诸地\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "great-sea",
+   "path": "entities/great-sea/names/1",
+   "message": "\"大海\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lake-vizima",
+   "path": "entities/lake-vizima/names/1",
+   "message": "\"维兹玛湖\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "loc-eskalott",
+   "path": "entities/loc-eskalott/names/1",
+   "message": "\"艾斯卡洛特湖\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "tretogor",
+   "path": "entities/tretogor/names/1",
+   "message": "\"崔托格\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "gors-velen",
+   "path": "entities/gors-velen/names/1",
+   "message": "\"戈尔斯·维伦\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lan-exeter",
+   "path": "entities/lan-exeter/names/1",
+   "message": "\"兰·埃克塞特\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "pont-vanis",
+   "path": "entities/pont-vanis/names/1",
+   "message": "\"庞特·瓦尼斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ard-carraigh",
+   "path": "entities/ard-carraigh/names/1",
+   "message": "\"阿德·卡瑞\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ban-ard",
+   "path": "entities/ban-ard/names/1",
+   "message": "\"班·阿德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "vergen",
+   "path": "entities/vergen/names/1",
+   "message": "\"维尔根\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "maribor",
+   "path": "entities/maribor/names/1",
+   "message": "\"马里波\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "ellander",
+   "path": "entities/ellander/names/1",
+   "message": "\"艾兰德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "flotsam",
+   "path": "entities/flotsam/names/1",
+   "message": "\"弗罗依堡\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "brenna",
+   "path": "entities/brenna/names/1",
+   "message": "\"布雷纳\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "crows-perch",
+   "path": "entities/crows-perch/names/1",
+   "message": "\"乌鸦窝\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "lyria",
+   "path": "entities/lyria/names/1",
+   "message": "\"莉瑞亚\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "kerack-city",
+   "path": "entities/kerack-city/names/1",
+   "message": "\"克拉克城\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "cidaris-city",
+   "path": "entities/cidaris-city/names/1",
+   "message": "\"希达里斯城\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "brugge-city",
+   "path": "entities/brugge-city/names/1",
+   "message": "\"布鲁格城\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "duen-canell",
+   "path": "entities/duen-canell/names/1",
+   "message": "\"杜恩·卡奈尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "sodden-hill",
+   "path": "entities/sodden-hill/names/1",
+   "message": "\"索登山\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "kaer-trolde",
+   "path": "entities/kaer-trolde/names/1",
+   "message": "\"凯尔·卓尔德\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "city-of-golden-towers",
+   "path": "entities/city-of-golden-towers/names/1",
+   "message": "\"金塔之城\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/kovir--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/hengfors-league--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/redania--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/novigrad--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/thanedd--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/kaedwen--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/aedirn--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/dol-blathanna--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/temeria--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/velen--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/mahakam--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/lyria-and-rivia--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/kerack--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/cidaris--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/verden--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/brugge--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/brokilon--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/sodden--part-of--northern-kingdoms",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/ard-skellig--part-of--skellige",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/an-skellig--part-of--skellige",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/spikeroog--part-of--skellige",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/undvik--part-of--skellige",
+   "message": "relation has no claims"
+  },
+  {
+   "code": "no-claims",
+   "severity": "warning",
+   "path": "relations/faroe--part-of--skellige",
+   "message": "relation has no claims"
+  }
+ ]
+}

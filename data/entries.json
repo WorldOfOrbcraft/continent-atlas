@@ -1,0 +1,1072 @@
+{
+ "aedirn": {
+  "summary": {
+   "en": "A Northern kingdom east of Temeria with its capital at Vengerberg, overrun by Nilfgaard in 1267 and fought over again in the games.",
+   "zh": "泰莫利亚以东的北方王国，首都温格堡；1267 年遭尼弗迦德攻占，在游戏中再度成为战场。"
+  },
+  "body": {
+   "en": "Aedirn lies east of Temeria and south of Kaedwen, reaching up the valley of the Pontar towards the Blue Mountains. Its capital is Vengerberg, the birthplace of the sorceress Yennefer. In the novels it is ruled by King Demavend III, one of the Northern kings who plot against Nilfgaard before the second war.\n\nWhen Nilfgaard strikes in 1267 Aedirn is among the first to fall: its army is broken, Vengerberg is taken, and Dol Blathanna is given to the elves. In *Assassins of Kings* Demavend is murdered, and Kaedwen’s King Henselt marches into Upper Aedirn, where the free town of Vergen resists him. *Thronebreaker* shows Aedirn earlier, during the first war.\n\nThe atlas keeps Upper and Lower Aedirn as one region.",
+   "zh": "亚甸位于泰莫利亚以东、科德温以南，沿庞塔尔河谷向蓝山延伸。首都温格堡是女术士叶奈法的出生地。小说中，亚甸由国王德马维三世（Demavend III）统治，他是在第二次战争前密谋对付尼弗迦德的北方君主之一。\n\n1267 年尼弗迦德发动进攻时，亚甸首当其冲：军队溃败，温格堡失陷，多尔·布雷坦纳被交给精灵。在《刺客之王》中，德马维遇刺身亡，科德温国王汉塞特（Henselt）挥军进入上亚甸，遭到自由城镇维尔根的抵抗。《王权的陨落》则描绘了第一次战争期间的亚甸。\n\n本图集将上亚甸与下亚甸合为一个区域。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "baptism-of-fire",
+   "tw2",
+   "thronebreaker"
+  ]
+ },
+ "an-skellig": {
+  "summary": {
+   "en": "An Skellig is one of the larger islands of the Skellige archipelago, lying close to its neighbour Ard Skellig.",
+   "zh": "安·史凯利杰岛是史凯利杰群岛中较大的岛屿之一，与邻岛大史凯利杰岛相近。"
+  },
+  "body": {
+   "en": "An Skellig is one of the larger islands of the Skellige archipelago, a group of seafaring islands off the Continent’s western coast. It lies close to Ard Skellig, the largest island of the group, and the two share the archipelago’s maritime way of life, built on fishing, trade and voyages across the sea. The atlas lists An Skellig as its own region within the Skellige group. This entry does not describe its settlements, rulers or history in detail, since the sources used here do not give enough reliable information about them. Its exact position and size are not stated.",
+   "zh": "安·史凯利杰岛是史凯利杰群岛中较大的岛屿之一，这一群海岛位于大陆西岸外海，岛民以航海为生。它与群岛中最大的岛屿大史凯利杰岛相近，两岛共享群岛的海上生活方式，即以渔业、贸易和跨海航行为基础。地图将安·史凯利杰岛列为史凯利杰群岛中独立的一个地区。由于现有资料缺乏可靠的细节，本条目不详述其聚落、统治者与历史，也未说明其确切位置与面积。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "ard-carraigh": {
+  "summary": {
+   "en": "The capital of Kaedwen, seat of King Henselt.",
+   "zh": "科德温首都，汉塞特国王的驻地。"
+  },
+  "body": {
+   "en": "Ard Carraigh is the capital of Kaedwen. In the novels and in *Assassins of Kings* the kingdom is ruled by King Henselt, a hard, ambitious man who uses the war and Aedirn’s collapse to seize land across the border.\n\nArd Carraigh is the royal seat from which Kaedwen’s campaigns are directed. Kaer Morhen, the old witcher keep, lies in the mountains of the same kingdom, and the school of magic at Ban Ard is not far away.\n\nThe sources describe the city itself only briefly; its place on the map is the editors’.",
+   "zh": "阿德·卡瑞是科德温的首都。在小说和《刺客之王》中，王国由国王汉塞特统治，他强硬而野心勃勃，趁战争与亚甸崩溃之机越境夺地。\n\n阿德·卡瑞是指挥科德温历次征战的王都。古老的猎魔人要塞凯尔·莫罕位于同一王国的山中，班·阿德的魔法学院也相距不远。\n\n出处对城市本身着墨不多；其地图位置为编者安排。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "tw2"
+  ]
+ },
+ "ard-skellig": {
+  "summary": {
+   "en": "Ard Skellig is the largest island of the Skellige archipelago, home to the fortress of Kaer Trolde.",
+   "zh": "大史凯利杰岛是史凯利杰群岛中最大的岛屿，岛上有凯尔·卓尔德要塞。"
+  },
+  "body": {
+   "en": "Ard Skellig is the largest island of the Skellige archipelago, a group of islands off the Continent’s western coast whose people live by the sea. Its chief stronghold is Kaer Trolde, a fortress that is the best-known landmark on the island. The Skellige Isles keep their own customs, with a seafaring life built around fishing, trade and voyages, and their people have a reputation as hardy sailors and fighters. The atlas gives Ard Skellig its own entry as a region within the archipelago. The island’s rulers and the particular events of its history are left uncertain here, and no exact size is given for it.",
+   "zh": "大史凯利杰岛是大陆西岸外海史凯利杰群岛中最大的岛屿，岛民靠海为生。岛上的主要据点是凯尔·卓尔德要塞，也是岛上最著名的地标。史凯利杰群岛有自己的习俗，生活围绕渔业、贸易与航海展开，岛民以坚韧的水手与战士著称。地图将大史凯利杰岛列为群岛中的一个地区。本条不记述该岛的统治者与历史上的具体事件，也不给出确切面积。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "aretuza": {
+  "summary": {
+   "en": "The school of magic for young women on the island of Thanedd, where many of the Continent’s best-known sorceresses were trained.",
+   "zh": "萨内德岛上专收年轻女子的魔法学院，大陆上许多著名女术士都在此受训。"
+  },
+  "body": {
+   "en": "Aretuza is the academy on Thanedd where girls with a talent for magic are trained to become sorceresses. Its counterpart for young men is the school of Ban Ard in Kaedwen. In the novels its rectoress is Tissaia de Vries, a strict teacher who believed that mages owed loyalty to their art rather than to kings; Yennefer of Vengerberg is among the women who studied there.\n\nThe school shares the island with Garstang, the palace where the Brotherhood of Sorcerers met, and the events of the Thanedd coup in 1267 played out around it. Students of Aretuza appear as onlookers to that night in the novels.\n\nThe Lodge of Sorceresses, founded after the coup, is a separate body and should not be confused with the school.",
+   "zh": "艾瑞图萨是萨内德岛上的学院，专门培养有魔法天赋的少女成为女术士；与之对应、招收少年的是科德温的班·阿德学院。小说中，学院院长是提萨亚·德·维瑞斯（Tissaia de Vries），她为人严厉，认为术士应忠于魔法而非国王；温格堡的叶奈法便曾在此求学。\n\n学院与术士兄弟会的会址加斯唐宫同在一岛，1267 年萨内德政变便在其周围上演，小说中艾瑞图萨的学生也目睹了那一夜。\n\n政变之后成立的女术士集会所是另一个组织，不应与这所学院混为一谈。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "ban-ard": {
+  "summary": {
+   "en": "A town of Kaedwen with the school of magic for young men, the counterpart of Aretuza.",
+   "zh": "科德温的城镇，设有男子魔法学院，与艾瑞图萨相对应。"
+  },
+  "body": {
+   "en": "Ban Ard is a town in Kaedwen best known for its academy of magic, where boys with the talent are trained to become sorcerers, as girls are at Aretuza on Thanedd. Many of the Northern mages in the novels came out of its school.\n\nIts name also appears in the history of the North’s politics, since meetings of the kings and mages were sometimes held in Kaedwen. The atlas places Ban Ard south-west of Ard Carraigh; the sources do not describe its streets.",
+   "zh": "班·阿德是科德温的一座城镇，以魔法学院闻名：这里培养有天赋的少年成为术士，正如萨内德岛的艾瑞图萨培养少女。小说中许多北方术士都出自这所学院。\n\n由于北方诸王与术士的会议有时在科德温举行，它的名字也出现在北方的政治史中。本图集将班·阿德置于阿德·卡瑞西南；出处并未描写它的街巷。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "beauclair": {
+  "summary": {
+   "en": "The capital of Toussaint, a city of palaces, vineyards and tournaments and the setting of Blood and Wine.",
+   "zh": "陶森特首都，宫殿、葡萄园与比武之城，《血与酒》的舞台。"
+  },
+  "body": {
+   "en": "Beauclair is the seat of the dukes of Toussaint, a bright city of palaces climbing the hills above the Sansretour valley. The ducal court of Anna Henrietta sets its tone: tournaments, banquets and a cult of chivalry that the rest of the Continent finds charming or ridiculous by turns.\n\nIn *Blood and Wine* Beauclair is the centre of Geralt’s investigation into the murders of knights of the duchy, and the city itself comes under attack at the story’s climax. The wine of the surrounding vineyards is the duchy’s pride and its trade.",
+   "zh": "博克莱尔是陶森特公爵的驻地，一座宫殿层叠、沿山而上、俯瞰桑瑞图尔河谷的明亮城市。安娜·亨利叶塔的公爵宫廷定下了这里的基调：比武、盛宴，以及让大陆其他地方时而着迷、时而发笑的骑士崇拜。\n\n在《血与酒》中，博克莱尔是杰洛特调查公国骑士命案的中心，故事高潮时这座城市本身也遭到袭击。周围葡萄园出产的美酒是公国的骄傲，也是它的生意。"
+  },
+  "sources": [
+   "tw3-bw"
+  ]
+ },
+ "beyond-the-mountains": {
+  "summary": {
+   "en": "The atlas’s grouping for the eastern lands past the Blue Mountains that are not named separately on the map.",
+   "zh": "图集对蓝山以东未在地图上单独命名地区的分组。"
+  },
+  "body": {
+   "en": "Lands beyond the Blue Mountains is the atlas’s grouping for the eastern territories that lie past the range and are not named separately on the map. Their extent, peoples and rulers are not described in the sources in any detail. The entry exists so that readers can place the eastern lands behind the mountains, while the separate entries for the Blue Mountains and Zerrikania cover the parts that are named. Nothing beyond the atlas’s grouping is claimed here.",
+   "zh": "蓝山以东诸地是图集为越过山脉的东部领土设立的分组，这些地区在地图上没有单独命名。原作对其范围、民族与统治者都没有详细描写。本条目只是让读者知道山脉以东还有哪些土地；有名字的地区见蓝山与泽瑞坎尼亚两条。除图集分组外，这里不做其他断言。"
+  },
+  "sources": [
+   "blood-of-elves"
+  ]
+ },
+ "blue-mountains": {
+  "summary": {
+   "en": "The Blue Mountains form a long range in the east of the Continent, a boundary between the western realms and the lands beyond.",
+   "zh": "蓝山是大陆东部的长山脉，划分西方诸国与山外之地。"
+  },
+  "body": {
+   "en": "The Blue Mountains form a long range in the east of the Continent, marking a boundary between the western realms and the lands beyond. In this atlas they are the gateway to the east, and the territories past them, such as Zerrikania, are grouped under the same heading. The atlas map is approximate, so the range’s exact course, passes and peaks are not described. In the sources the mountains are mostly a distant frontier rather than a place the story spends much time in, and this entry keeps to that.",
+   "zh": "蓝山是大陆东部的一道长山脉，是西方诸国与山外之地之间的界线。本图集把它当作通往东方的门户，越过山脉的地区（如泽瑞坎尼亚）也归于同一组。由于地图只是示意，本条目不描述山脉的确切走向、山口和峰顶。在原作中，蓝山更多是遥远的边界，而不是故事长期停留的场所。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "witcher-wiki"
+  ]
+ },
+ "brenna": {
+  "summary": {
+   "en": "The site in Temeria of the Battle of Brenna in 1268, the decisive Northern victory of the second war.",
+   "zh": "泰莫利亚境内 1268 年布雷纳之战的战场，第二次战争中北方的决定性胜利。"
+  },
+  "body": {
+   "en": "Brenna is the place in Temeria, near the fortress of Mayena, where the Battle of Brenna was fought in 1268. A Northern army under the Temerian constable Jan Natalis met the Nilfgaardian army of Menno Coehoorn, which had come north to relieve the siege of Mayena, and after a day of very heavy losses the Nilfgaardians were routed.\n\n*The Lady of the Lake* tells the battle in part through the eyes of a field surgeon and her helpers, and it is one of the bloodiest scenes in the novels. The victory led to the Peace of Cintra the same year.\n\nThe atlas marks the battlefield; the precise location is the editors’ placing.",
+   "zh": "布雷纳位于泰莫利亚，靠近马耶纳（Mayena）要塞，1268 年布雷纳之战在此打响。泰莫利亚统帅扬·纳塔利斯（Jan Natalis）率领的北方军队，迎战北上为马耶纳解围的门诺·库霍恩（Menno Coehoorn）所部尼弗迦德大军，经过一整天的惨重伤亡，尼弗迦德军溃败。\n\n《湖中女士》部分透过一位战地外科医生及其助手的视角讲述了这场战役，这是小说中最血腥的场面之一。此战的胜利促成了同年的辛特拉和约。\n\n本图集标出了战场位置，具体地点为编者安排。"
+  },
+  "sources": [
+   "lady-of-the-lake"
+  ]
+ },
+ "brokilon": {
+  "summary": {
+   "en": "The ancient forest of the dryads, closed to humans, between Brugge, Verden and Sodden; Geralt meets Ciri there.",
+   "zh": "布鲁格、维登与索登之间的古老森林，树精的家园，禁止人类进入；杰洛特在此遇见希里。"
+  },
+  "body": {
+   "en": "Brokilon is a great old forest ruled by the dryads under their queen Eithné. Its borders are defended with arrows: humans who come to cut timber or hunt rarely come back, and the neighbouring kingdoms — Brugge, Verden and the lands of Sodden — have fought it for generations without success.\n\nIn the story *The Sword of Destiny* Geralt goes to Brokilon as an envoy of King Ervyll of Verden and meets the young Ciri, who has run away into the forest. After the Thanedd coup, gravely injured, he is carried into Brokilon and nursed back to health there at the start of *Baptism of Fire*.\n\nThe dryads take in girls from outside and raise them as their own, which is how the forest survives.",
+   "zh": "布洛克莱昂是一片古老的大森林，由树精及其女王艾思娜（Eithné）统治。森林的边界以箭矢守护：进林伐木或打猎的人类很少能活着回来，周边王国——布鲁格、维登与索登诸地——与之争斗了好几代人，始终未能得手。\n\n短篇《命运之剑》中，杰洛特作为维登国王埃尔维尔（Ervyll）的使者前往布洛克莱昂，遇见了逃进森林的少女希里。萨内德政变后，身受重伤的杰洛特被带进布洛克莱昂，在《火之洗礼》开篇于林中养伤。\n\n树精会收养外来的女孩并把她们培养成树精，森林正是靠此延续。"
+  },
+  "sources": [
+   "sword-of-destiny",
+   "baptism-of-fire"
+  ]
+ },
+ "brugge": {
+  "summary": {
+   "en": "A small Northern kingdom on Brokilon’s northern edge, which bowed to Nilfgaard during the second war.",
+   "zh": "布洛克莱昂北缘的北方小国，在第二次战争中向尼弗迦德称臣。"
+  },
+  "body": {
+   "en": "Brugge is a small kingdom between Temeria and the forest of Brokilon, with Verden to the west and Sodden to the east. Like its neighbours it has long pressed against the dryads’ forest for timber and land.\n\nIn the novels, when Nilfgaard renews the war in 1267, Brugge’s king submits to the Empire rather than fight, and the kingdom comes under imperial control; it is one of the lands whose fate is settled again at the Peace of Cintra. The sources say little else about it.\n\nThe atlas places Brugge on the north side of Brokilon; its borders are the editors’ drawing.",
+   "zh": "布鲁格是夹在泰莫利亚与布洛克莱昂森林之间的小王国，西邻维登，东接索登。与邻国一样，它长期为了木材和土地蚕食树精的森林。\n\n小说中，1267 年尼弗迦德重启战端时，布鲁格国王选择向帝国称臣而非抵抗，王国落入帝国掌控；辛特拉和约再次决定了它的归属。出处对它的其他情况着墨甚少。\n\n本图集将布鲁格置于布洛克莱昂北侧，边界为编者所绘。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "brugge-city": {
+  "summary": {
+   "en": "The city of Brugge is the main settlement of the realm of Brugge, a northern land of the Continent.",
+   "zh": "布鲁格城是布鲁格领地的主要城市，是大陆北方的一片土地。"
+  },
+  "body": {
+   "en": "Brugge is a city that serves as the main settlement of the Brugge region, a northern land of the Continent. It is named in the sources as the centre of its territory, and it sits within the wider political map of the north.\n\nThe city’s history is tied to the region’s place among the kingdoms and to the wars that reached its borders. Its people lived under the rule of the region’s lords and were affected by the pressures of neighbouring realms.\n\nThe details of its buildings, its lords and its events are not recorded with full confidence, so this entry keeps to the city’s role as the main settlement of Brugge.",
+   "zh": "布鲁格城是布鲁格地区的主要城市。布鲁格是大陆北方的一片土地。资料中将其称为该领地的中心，它处于北方更广阔的政治格局之中。\n\n城市的历史与该地区在诸王国中的地位，以及波及其边境的战争相关。居民生活在该地区领主的统治之下，并受到邻国压力的影响。\n\n其建筑、领主与事件的细节，目前无法完全确认，因此本条目仅限于布鲁格主要聚居地的身份。"
+  },
+  "sources": [
+   "witcher-wiki"
+  ]
+ },
+ "cidaris": {
+  "summary": {
+   "en": "Cidaris, a northern land with its city of the same name, mentioned in the sources as one of the realms that took part in the wars of the north.",
+   "zh": "希达里斯，北方的一片土地，同名城市是其中心，资料中提及其为参与北方战争的诸地之一。"
+  },
+  "body": {
+   "en": "Cidaris is a northern land whose city shares its name. The sources name it among the realms of the north, and it appears in the wider story of the wars against Nilfgaard, though its role is described only in outline.\n\nThe land is usually presented as one of several northern realms with its own rulers and interests. Its relations with its neighbours are shaped by the same pressures that affected the wider region, including the threat from the south.\n\nBecause the sources give little firm detail about its government, borders or rulers, the atlas does not describe these here. The entry sticks to what can be said with confidence about the land and its place in the north.",
+   "zh": "希达里斯是北方的一片土地，同名城市是其中心。资料将其列为北方诸地之一，它也出现在对抗尼弗迦德的战争的大背景之中，不过其角色只有粗略的描述。\n\n这片土地通常被视为拥有自身统治者与利益的若干北方诸地之一。它与邻国的关系，同样受到影响整个地区的压力所塑造，其中包括来自南方的威胁。\n\n由于资料对其政府、边界与统治者记载甚少，本图鉴不在此描述。此条目只写下对这片土地及其在北方所处位置能够确定的部分。"
+  },
+  "sources": [
+   "tw3",
+   "witcher-wiki"
+  ]
+ },
+ "cidaris-city": {
+  "summary": {
+   "en": "The city of Cidaris is the main settlement of the realm of Cidaris, one of the northern kingdoms.",
+   "zh": "希达里斯城是希达里斯王国的主要城市，是北方诸国之一。"
+  },
+  "body": {
+   "en": "Cidaris is a city that serves as the main settlement of the realm of Cidaris, one of the northern kingdoms of the Continent. It is named in the sources as the centre of its realm, and it stands within the wider political map of the north.\n\nThe city’s history is linked to the realm’s relations with its neighbours and to the wars that affected the region. Its people are shaped by the decisions of its rulers and by the pressures of nearby kingdoms.\n\nThe details of its buildings, its rulers and its events are not recorded with full confidence here, so this entry keeps to the city’s place as the main city of Cidaris.",
+   "zh": "希达里斯城是希达里斯王国的主要城市。希达里斯是大陆北方诸国之一。资料中将其称为该王国的中心，它处于北方更广阔的政治格局之中。\n\n这座城市的历史与王国和邻国的关系，以及影响该地区的战争相关。城市居民的生活受到统治者决策与附近王国压力的塑造。\n\n其建筑、统治者与事件的细节，目前无法完全确认，因此本条目仅限于希达里斯主要城市的地位。"
+  },
+  "sources": [
+   "thronebreaker",
+   "witcher-wiki"
+  ]
+ },
+ "cintra": {
+  "summary": {
+   "en": "The kingdom at the mouth of the Yaruga ruled by Queen Calanthe, Ciri’s grandmother, until Nilfgaard took it in 1263.",
+   "zh": "雅鲁加河口的王国，由希里的外祖母卡兰瑟女王统治，1263 年被尼弗迦德攻占。"
+  },
+  "body": {
+   "en": "Cintra lies on the coast south of the mouth of the Yaruga, with the Amell mountains behind it and the Skellige Isles out at sea. Under Queen Calanthe, called the Lioness of Cintra, it was a small but proud kingdom with close ties to Skellige through her marriages.\n\nIts royal line matters to the whole saga. In *A Question of Price* Calanthe’s daughter Pavetta is betrothed to the cursed knight Duny, and Geralt claims an unknown reward — which turns out to be their child, Ciri. In 1263 Nilfgaard’s army comes over the passes, defeats Calanthe’s army at Marnadal, and storms the capital; the queen dies and Ciri escapes the burning city.\n\nCintra stays in imperial hands after the Peace of 1268, which is why the atlas files it with the provinces north of the Amell.",
+   "zh": "辛特拉位于雅鲁加河口以南的海岸，背靠阿梅尔山脉，外海是史凯利杰群岛。在被称为“辛特拉母狮”的卡兰瑟女王治下，它是一个小而骄傲的王国，并通过女王的婚姻与史凯利杰关系密切。\n\n辛特拉王室的血脉关系到整部传奇。短篇《价码问题》中，卡兰瑟的女儿帕薇塔与受诅咒的骑士敦尼订婚，杰洛特索要了一份未知的报酬——那就是他们的孩子希里。1263 年，尼弗迦德大军越过山口，在马尔纳达尔（Marnadal）击败卡兰瑟的军队并攻下都城；女王身亡，希里逃出了燃烧的城市。\n\n1268 年和约之后辛特拉仍归帝国，因此本图集把它归入阿梅尔山以北的帝国诸省。"
+  },
+  "sources": [
+   "last-wish",
+   "sword-of-destiny",
+   "blood-of-elves",
+   "saga"
+  ]
+ },
+ "cintra-city": {
+  "summary": {
+   "en": "The capital of Cintra, stormed and burned by Nilfgaard in 1263.",
+   "zh": "辛特拉首都，1263 年遭尼弗迦德攻陷焚毁。"
+  },
+  "body": {
+   "en": "The city of Cintra, at the mouth of the Yaruga, was the seat of Queen Calanthe’s court. The feast at which Pavetta’s betrothal is settled and Geralt claims the Law of Surprise takes place in its castle.\n\nIts fall in 1263 opens the saga: after the queen’s army is beaten, Nilfgaardian troops storm the city, the queen dies, and the massacre that follows becomes a memory that haunts Ciri. In the games Cintra remains under imperial rule.\n\nThe atlas places the city on the coast just south of the Yaruga’s mouth.",
+   "zh": "辛特拉城位于雅鲁加河口，是卡兰瑟女王宫廷的所在。帕薇塔订婚、杰洛特援引“意外律”的那场宴会就在城堡中举行。\n\n1263 年辛特拉的陷落揭开了整部传奇：女王的军队战败后，尼弗迦德军攻入城中，女王身亡，随后的屠城成为一直纠缠希里的记忆。在游戏中，辛特拉仍处于帝国统治之下。\n\n本图集将这座城置于雅鲁加河口以南的海岸。"
+  },
+  "sources": [
+   "last-wish",
+   "blood-of-elves",
+   "tw3"
+  ]
+ },
+ "city-of-golden-towers": {
+  "summary": {
+   "en": "The City of the Golden Towers is the capital of Nilfgaard, the great empire of the south, and its seat of power.",
+   "zh": "金塔之城是南方大帝国尼弗迦德的首都，也是其权力中心。"
+  },
+  "body": {
+   "en": "The City of the Golden Towers is the capital of Nilfgaard, the great empire of the south. Its name comes from the towers that rise above it, and it is the seat of the imperial court and government.\n\nAs the capital of the empire, the city stands at the centre of Nilfgaard’s power, from which its rulers direct the affairs of the provinces that have been brought under the imperial crown. Its history is bound up with the empire’s wars and its expansion into the north.\n\nThe names of its emperors, the details of its streets and the institutions of the court are not recorded here with full confidence, so this entry keeps to the city’s role as the seat of Nilfgaard’s government.",
+   "zh": "金塔之城是尼弗迦德的首都。尼弗迦德是南方的大帝国。城市因其上高耸的塔楼而得名，是帝国宫廷与政府的所在地。\n\n作为帝国首都，这座城市处于尼弗迦德权力的中心，统治者由此指挥已归于帝国王冠之下的诸省事务。它的历史与帝国的战争及其向北方的扩张紧密相连。\n\n皇帝的姓名、街道细节与宫廷制度，目前无法完全确认，因此本条目仅限于它作为尼弗迦德政府所在地的角色。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "crows-perch": {
+  "summary": {
+   "en": "The fortress in Velen held by the Bloody Baron in Wild Hunt.",
+   "zh": "威伦的要塞，《狂猎》中血腥男爵的据点。"
+  },
+  "body": {
+   "en": "Crow’s Perch is a fortified manor in Velen, the seat of Philip Strenger, known as the Bloody Baron, who rules this part of the war-torn land in *Wild Hunt*. Geralt comes there looking for news of Ciri, and the baron’s help is bought at the price of finding his missing wife and daughter — one of the game’s best-known stories, which touches the crones of Crookback Bog.\n\nThe fortress stands on high ground and is one of the few places of order in Velen. Its fate after the baron’s story depends on the player’s choices.",
+   "zh": "乌鸦窝是威伦的一座设防庄园，是人称“血腥男爵”的菲利普·斯特伦格（Philip Strenger）的据点，他在《狂猎》中统治着这片饱受战火的土地的一角。杰洛特来此打听希里的消息，男爵开出的条件是找回他失踪的妻女——这是游戏中最著名的故事之一，还牵涉到驼背沼泽的老巫婆们。\n\n要塞建在高地上，是威伦少有的秩序之地。男爵的故事结束后它的命运取决于玩家的选择。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "dol-blathanna": {
+  "summary": {
+   "en": "The Valley of Flowers, an old elven homeland at the foot of the Blue Mountains, made an elven realm under Nilfgaard’s protection during the wars.",
+   "zh": "“百花谷”，蓝山脚下的古老精灵故土，战争期间在尼弗迦德庇护下成为精灵国度。"
+  },
+  "body": {
+   "en": "Dol Blathanna, the Valley of Flowers, is a valley at the foot of the Blue Mountains that the elves count among their old homelands. Humans settled it and for a long time it lay within the realm of Aedirn, while the elves who remained were pushed up into the mountains.\n\nIn the short story *The Edge of the World* Geralt and Dandelion meet elves of the mountains near the valley’s edge, who live hungry and embittered above the lands they lost. During the second war, after Thanedd, the Emperor of Nilfgaard grants the valley to the elves as a realm of their own, with the sorceress Francesca Findabair as its queen; many humans flee.\n\nThe atlas draws Dol Blathanna as a small realm between Aedirn, Kaedwen and the mountains, following its position in the novels.",
+   "zh": "多尔·布雷坦纳意为“百花谷”，是蓝山脚下的一道山谷，被精灵视为古老故土之一。人类在此定居后，它长期归属亚甸王国，留下的精灵则被赶进了山里。\n\n短篇《世界尽头》中，杰洛特与丹德里恩在山谷边缘遇见了山中的精灵——他们在失去的土地之上忍饥挨饿、满怀怨愤。第二次战争期间、萨内德事变之后，尼弗迦德皇帝把山谷赐给精灵作为自己的国度，由女术士弗兰茜丝卡·芬达贝（Francesca Findabair）为女王，许多人类因此出逃。\n\n本图集依照小说中的方位，把多尔·布雷坦纳绘成亚甸、科德温与群山之间的一个小国。"
+  },
+  "sources": [
+   "last-wish",
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "duen-canell": {
+  "summary": {
+   "en": "The heart of Brokilon, the dryads’ seat where Queen Eithné holds court.",
+   "zh": "布洛克莱昂的核心，树精女王艾思娜的居所。"
+  },
+  "body": {
+   "en": "Duén Canell is the heart of the forest of Brokilon, the place where the dryads’ queen Eithné lives and receives the few outsiders allowed so far in. In *The Sword of Destiny* Geralt is brought there with Ciri, and Eithné tries to make the girl stay and become a dryad.\n\nThe novels describe it as a place of great trees and healing waters rather than buildings. The atlas marks it near the middle of the forest; its exact position is the editors’ placing.",
+   "zh": "杜恩·卡奈尔是布洛克莱昂森林的核心，树精女王艾思娜的居所，只有极少数外人获准深入至此。短篇《命运之剑》中，杰洛特与希里被带到这里，艾思娜试图让女孩留下成为树精。\n\n小说把这里描写为巨树与疗愈之水的所在，而非建筑之地。本图集将其标在森林中部附近，具体位置为编者安排。"
+  },
+  "sources": [
+   "sword-of-destiny"
+  ]
+ },
+ "east": {
+  "summary": {
+   "en": "The Blue Mountains and the lands beyond them, a distant eastern frontier whose peoples and deserts appear in the sources mainly from afar.",
+   "zh": "蓝山及其以东的土地，是遥远的东方边疆，其民族与沙漠在资料中多只是远远地提及。"
+  },
+  "body": {
+   "en": "The east of the Continent is defined by the Blue Mountains, a great range that separates the familiar northern and southern lands from the lands beyond. The sources describe this eastern frontier mainly from a distance, and the people who live there are seen by most of the Continent as strangers.\n\nZerrikania, a land of deserts and its own customs, is the best known of the eastern realms in the sources. The lands beyond the Blue Mountains are otherwise described only in general terms, and their rulers, cities and history are rarely recorded in detail.\n\nBecause the map is approximate and the sources are scattered, the atlas does not describe the exact extent of the eastern lands or the distances between them. Readers should treat the east as a frontier of hearsay rather than a fully mapped region.",
+   "zh": "大陆东部以蓝山为界。蓝山是一道广阔的山脉，将熟悉的南北土地与山脉另一侧的世界隔开。资料中对这一东方边疆多是远观式的描述，生活在那里的人，在大陆多数人眼中都是陌生人。\n\n泽瑞坎尼亚是资料中东方诸地里最为人所知的一处，那里有沙漠与独特的习俗。蓝山以东的其他土地则只有笼统描述，其统治者、城市与历史很少有详细记载。\n\n由于地图仅为示意，资料又零散，本图鉴不描述东方诸地的确切范围或彼此间的距离。读者应将东方看作一块以传闻为主的边疆，而非完整测绘过的地区。"
+  },
+  "sources": [
+   "tw3",
+   "tw2"
+  ]
+ },
+ "ebbing": {
+  "summary": {
+   "en": "Ebbing is a province of the Nilfgaardian Empire, mentioned only in passing in the sources, with little recorded.",
+   "zh": "艾宾是尼弗迦德帝国的一个省份，资料中仅略有提及，所知甚少。"
+  },
+  "body": {
+   "en": "Ebbing is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources mention it only in passing, and little is recorded of its land, its people or its rulers. This entry therefore does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "艾宾是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "ellander": {
+  "summary": {
+   "en": "A Temerian town and principality, home of the temple of Melitele where Ciri was schooled by the priestess Nenneke.",
+   "zh": "泰莫利亚的城镇与公国，梅里泰莉神殿所在地，希里曾在此受女祭司南尼克教导。"
+  },
+  "body": {
+   "en": "Ellander is a town and principality in Temeria. It is best known in the novels for the temple of Melitele nearby, a sanctuary of the goddess of harvest and motherhood run by the priestess Nenneke, an old friend of Geralt.\n\nGeralt recovers at the temple in the frame story of *The Last Wish*, and in *Blood of Elves* he brings Ciri there to be taught reading, history and manners among the novices before Yennefer begins training her in magic.\n\nThe atlas places Ellander in southern Temeria; the sources give no precise map.",
+   "zh": "艾兰德是泰莫利亚的一座城镇与公国。在小说中，它最出名的是附近的梅里泰莉神殿——供奉丰收与母性女神的圣所，由杰洛特的老友、女祭司南尼克（Nenneke）主持。\n\n在《最后的愿望》的框架故事中，杰洛特在神殿养伤；《精灵之血》中，他把希里送到这里，让她在见习修女中学习读写、历史与礼仪，之后叶奈法才开始教她魔法。\n\n本图集将艾兰德置于泰莫利亚南部；出处并未给出精确地图。"
+  },
+  "sources": [
+   "last-wish",
+   "blood-of-elves"
+  ]
+ },
+ "etolia": {
+  "summary": {
+   "en": "Etolia is one of the Nilfgaardian Empire’s southern provinces; the sources mention it only in passing.",
+   "zh": "伊托利亚是尼弗迦德帝国的南方省份之一，原作仅顺带提及。"
+  },
+  "body": {
+   "en": "Etolia is one of the provinces of the Nilfgaardian Empire and belongs to the southern provinces grouped in this atlas. It appears in the sources only in passing, as part of the imperial map rather than as a setting in its own right. Little is recorded about its towns, its rulers or its landscape, and this entry does not fill those gaps with guesses. Anyone reading about the empire’s southern provinces should treat Etolia as a name on the map, with its place in imperial politics known only in outline.",
+   "zh": "伊托利亚是尼弗迦德帝国的省份之一，在本图集中归入帝国南部诸省。它在原作与游戏中只是顺带提及，作为帝国版图的一部分出现，而非独立的故事舞台。关于它的城镇、统治者与地貌，现有记载极少，本条目不做补充，以免凭空推测。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "faroe": {
+  "summary": {
+   "en": "Faroe is an island of the Skellige archipelago, listed by the atlas as a region of the group.",
+   "zh": "法罗岛是史凯利杰群岛的一座岛屿，地图将其列为群岛中的一个地区。"
+  },
+  "body": {
+   "en": "Faroe is an island of the Skellige archipelago, a group of seafaring islands off the Continent’s western coast. The atlas lists it as a region within the group, and it shares the archipelago’s way of life, which rests on fishing, trade and voyages across the sea. The sources used here do not give enough reliable detail to describe its settlements, rulers or history, so this entry does not attempt to. Its size, its landscape and its exact position within the group are not stated in the atlas.",
+   "zh": "法罗岛是史凯利杰群岛的一座岛屿，这一群海岛位于大陆西岸外海。地图将它列为群岛中的一个地区，它与群岛其他岛屿共享以渔业、贸易和跨海航行为基础的生活方式。由于现有资料缺乏足够可靠的细节，本条目不尝试描述其聚落、统治者与历史。地图也未说明它的面积、地貌以及在群岛中的确切位置。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "flotsam": {
+  "summary": {
+   "en": "Flotsam is a town in Temeria on the Pontar, and a setting in The Witcher 2 in its own right.",
+   "zh": "弗罗依堡是泰莫利亚的一座城镇，位于蓬塔尔河畔，在《巫师2》中也是一处重要场景。"
+  },
+  "body": {
+   "en": "Flotsam is a town in Temeria, on the river Pontar. It appears in The Witcher 2: Assassins of Kings as a settlement caught up in the politics and violence of the period, where the local people feel the effects of the wider conflicts.\n\nAs a river town it depends on the water and the trade that moves along it. Its position on the Pontar made it a place of passage, and it saw the kingdom’s troubles in the ordinary lives of its people.\n\nThe details of its government and its events beyond the game are not recorded with confidence, so this entry does not go further than that.",
+   "zh": "弗罗依堡是泰莫利亚的一座城镇，位于蓬塔尔河畔。它在《巫师2：国王刺客》中出现，是一座被当时政治纷争与暴力牵连的聚居地，当地居民切身感受到更大冲突的影响。\n\n作为河畔城镇，它依赖河流与沿河而行的贸易。它位于蓬塔尔河边，因而成为往来必经之地，王国的动荡也在居民的日常生活中显现出来。\n\n游戏之外关于其政府和事件的细节，目前没有可靠记载，因此本条目不再展开。"
+  },
+  "sources": [
+   "tw2"
+  ]
+ },
+ "gemmera": {
+  "summary": {
+   "en": "Gemmera is a province of the Nilfgaardian Empire in the south, mentioned only in passing, with little recorded.",
+   "zh": "杰玛拉是尼弗迦德帝国南方的一个省份，资料中仅略有提及，所知甚少。"
+  },
+  "body": {
+   "en": "Gemmera is a province of the Nilfgaardian Empire, and the atlas places it among the southern provinces. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "杰玛拉是尼弗迦德帝国的一个省份，地图将它归入南方诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "geso": {
+  "summary": {
+   "en": "Geso is a province of the Nilfgaardian Empire, mentioned only in passing, with little else recorded.",
+   "zh": "格索是尼弗迦德帝国的一个省份，资料中仅略有提及，其余所知甚少。"
+  },
+  "body": {
+   "en": "Geso is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "格索是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "gors-velen": {
+  "summary": {
+   "en": "A Redanian city on the coast facing Thanedd, the usual gateway to the mages’ island.",
+   "zh": "瑞达尼亚沿海城市，与萨内德岛隔海相望，是前往术士之岛的门户。"
+  },
+  "body": {
+   "en": "Gors Velen is a city on the coast of Redania, across a narrow stretch of water from the island of Thanedd. Anyone travelling to the school of Aretuza or to a gathering of mages at Garstang passes through it, and in the novels Yennefer and Ciri arrive at the island this way before the conclave of 1267.\n\nThe city lives partly from this traffic: mages, their guests and their servants come and go, and the city keeps a close eye on the island’s affairs.\n\nDespite the similar name, Gors Velen has nothing to do with Velen, the war-torn land south of Novigrad that appears in Wild Hunt.",
+   "zh": "戈尔斯·维伦是瑞达尼亚沿海的一座城市，与萨内德岛仅隔一道窄窄的海峡。前往艾瑞图萨学院或参加加斯唐宫术士集会的人都要经过这里；小说中，叶奈法与希里正是由此登岛，参加 1267 年的集会。\n\n城市在一定程度上依靠这种往来为生：术士、宾客与仆从络绎不绝，城里也密切关注着岛上的动静。\n\n尽管名字相近，戈尔斯·维伦与《狂猎》中诺维格瑞以南、饱受战火的威伦毫无关系。"
+  },
+  "sources": [
+   "time-of-contempt"
+  ]
+ },
+ "great-sea": {
+  "summary": {
+   "en": "The Great Sea is the ocean on whose waters the Skellige Isles lie, listed in the atlas among the waters.",
+   "zh": "大海是史凯利杰群岛所在的海洋，图集将其列为水域。"
+  },
+  "body": {
+   "en": "The Great Sea is the large ocean on whose waters the Skellige Isles lie. The atlas lists it among the waters rather than as a realm with rulers. Its exact extent and its shape are not described on the approximate map. In the sources it is mainly the open water that carries ships between the islands and the Continent’s coastal towns, and it is the setting for much of Skellige’s seafaring life.",
+   "zh": "大海是一片广阔的海洋，史凯利杰群岛就位于其水域之中。本图集将它列为水域，而非拥有统治者的王国。地图只是示意，它的确切范围与轮廓没有标出。在原作中，它主要是往来于群岛与大陆沿海城镇之间的航路，也是史凯利杰航海生活的背景。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "hengfors-league": {
+  "summary": {
+   "en": "The Hengfors League, a northern grouping named in the sources, of which little firm detail is recorded.",
+   "zh": "亨佛斯联盟，资料中提及的北方联盟，可靠记载很少。"
+  },
+  "body": {
+   "en": "The Hengfors League is a grouping in the northern lands that the sources name, but it is not described in much detail. It appears as a league of communities rather than a single kingdom, and it is best treated as a minor entity in the wider northern picture.\n\nThe atlas does not know its members, its rulers or its exact extent, and it does not guess at its institutions. Anything beyond the bare fact of its existence would risk inventing detail the sources do not give.\n\nReaders who want more should consult the games and novels directly, since the summaries here are deliberately limited. The entry will be revised if clearer and firmer information becomes available.",
+   "zh": "亨佛斯联盟是资料中提及的北方一个联合体，但记载并不详细。它更像是若干社群结成的联盟，而非单一王国，在整体北方格局中应视为次要的存在。\n\n本图鉴不知道它的成员、统治者或确切范围，也不对其制度作出猜测。若超出其存在本身，便可能编造资料中并无的细节。\n\n希望深入了解的读者，应直接查阅游戏与小说，因为这里的概述刻意保持克制。若日后有更清楚可靠的资料，本条目将予以修订。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "hindarsfjall": {
+  "summary": {
+   "en": "Hindarsfjall is an island of the Skellige archipelago, listed by the atlas as one of its regions.",
+   "zh": "欣达斯菲尔岛是史凯利杰群岛的一座岛屿，地图将其列为群岛中的一个地区。"
+  },
+  "body": {
+   "en": "Hindarsfjall is an island of the Skellige archipelago, a group of seafaring islands off the Continent’s western coast, and its name sounds Scandinavian. The atlas lists it as one of the regions of the group. The island shares the archipelago’s maritime world of fishing, trade and voyages, but the sources used here give too little reliable detail to describe its landscape, settlements, rulers or history, so this entry does not do so. Its size and exact position within the group are not stated.",
+   "zh": "欣达斯菲尔岛是史凯利杰群岛的一座岛屿，这一群海岛位于大陆西岸外海，其名字听来带有斯堪的纳维亚的色彩。地图将它列为群岛中的一个地区。该岛与群岛其他岛屿共享以渔业、贸易和航海为核心的海上世界，但现有资料提供的可靠细节太少，本条目不描述其地貌、聚落、统治者与历史。地图也未说明它的面积与在群岛中的确切位置。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "imperial-north": {
+  "summary": {
+   "en": "The provinces north of the Amell mountains that came under Nilfgaardian rule as the empire expanded, many of them former kingdoms with their own lingering histories.",
+   "zh": "阿梅尔山以北的诸省，随帝国扩张并入尼弗迦德统治，许多曾是独立王国，仍保留着各自的历史。"
+  },
+  "body": {
+   "en": "The imperial provinces north of the Amell are the parts of the Continent that came under Nilfgaardian rule as the empire grew. Several were once independent kingdoms or duchies, and their names still carry that history. Cintra is the best known example in the sources, while most of the others are named only in passing.\n\nFor the atlas, the important point is political rather than geographical. These lands are governed from the empire, and their people live under imperial law while often keeping much of their older identity. Toussaint, a duchy with a distinct history, is also grouped here.\n\nThe map is approximate, so no exact borders or sizes are given. Where the novels and games differ about a province’s status, the individual entries say so.",
+   "zh": "阿梅尔山以北的帝国诸省，是随着帝国版图扩张而落入尼弗迦德统治的大陆土地。其中数处原为独立的王国或公国，地名至今仍保留着那段历史。辛特拉是资料中最著名的例子，其余多数省份只是顺带提及。\n\n对本图鉴而言，重要的是政治归属而非地理位置。这些土地由帝国派员治理，居民生活在帝国法律之下，却往往保留着许多旧有的认同。陶森特是一个历史独特的公国，也归入此类。\n\n地图仅为示意，因此这里不给出精确的边界与面积。若小说与游戏对某个省份的地位说法不同，各条目会分别注明。"
+  },
+  "sources": [
+   "tw1",
+   "tw3",
+   "blood-of-elves"
+  ]
+ },
+ "imperial-south": {
+  "summary": {
+   "en": "Nilfgaard, the empire of the south, and its southern provinces, a realm of gold-trimmed power and imperial ambition that dominates the wars of the north.",
+   "zh": "南方帝国尼弗迦德及其南方诸省，以金色辉煌的权势与扩张野心主导着北方的战争。"
+  },
+  "body": {
+   "en": "The southern group is led by Nilfgaard, the empire that threatens the northern realms throughout the sagas and games. Its imperial ambitions drive most of the large conflicts of the Continent, and its armies and politics set the terms for much of what happens to the north.\n\nBeside Nilfgaard itself lie a few southern provinces, including Vicovaro, Gemmera and Etolia. These are mentioned only in passing in the sources. What is known is that they are provinces of the empire, and little more is recorded about their rulers, economies or customs.\n\nNilfgaard’s capital is the City of the Golden Towers. The atlas gives no exact distances or sizes for the southern lands, since the map is approximate and the sources are limited.",
+   "zh": "南方诸地以尼弗迦德为首，这一帝国在整部系列小说与游戏中都对北方诸国构成威胁。它的扩张野心推动了大陆上的多数大规模冲突，其军队与政治深刻影响着北方的命运。\n\n除尼弗迦德本土外，南方还有数个省份，包括维可瓦罗、杰玛拉与伊托利亚。资料中对它们只是顺带提及。已知的是它们都是帝国的省份，至于其统治者、经济与风俗，记载很少。\n\n尼弗迦德的首都是金塔之城。由于地图仅为示意且资料有限，本图鉴不给出南方各地的精确距离或面积。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3",
+   "blood-of-elves"
+  ]
+ },
+ "kaedwen": {
+  "summary": {
+   "en": "A northern kingdom of hardy people and cold mountains, home to the fortress of Kaer Morhen and the capital Ard Carraigh.",
+   "zh": "北方王国，居民坚韧，多高山严寒，境内有凯尔·莫罕要塞，首都为阿德·卡瑞。"
+  },
+  "body": {
+   "en": "Kaedwen is a northern kingdom known for its hardy people and its cold mountains. Its capital is Ard Carraigh, and the fortress of Kaer Morhen, the stronghold of the witchers, lies in its mountains and is one of the most important places in the sagas.\n\nThe kingdom’s character is shaped by its harsh land. Its people are described as durable and independent, and its rulers have had to contend with the difficult terrain as well as with their neighbours.\n\nKaer Morhen is treated in its own entry. Here the atlas describes only the broad character of the kingdom, since the sources give limited detail on its government and the names of its rulers at different times.",
+   "zh": "科德温是北方的一个王国，以坚韧的居民和寒冷的山地著称。首府为阿德·卡瑞，猎魔人的据点凯尔·莫罕便坐落于其山区，是系列作品中最重要的地点之一。\n\n严酷的土地塑造了这个王国的性格。资料中，这里的人民坚韧而独立，统治者既要应对艰险的地形，也要应对邻国。\n\n凯尔·莫罕另有专门条目。此处仅概括这一王国的大致性格，因为资料对其政府及不同时期统治者的名字记载有限。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ]
+ },
+ "kaer-morhen": {
+  "summary": {
+   "en": "Kaer Morhen is the mountain fortress in Kaedwen where witchers trained, and where Geralt was trained.",
+   "zh": "凯尔·莫罕是科德温山中的堡垒，猎魔人在此接受训练，杰洛特也在此受训。"
+  },
+  "body": {
+   "en": "Kaer Morhen is the fortress of the witchers, set high in the mountains of Kaedwen. It was the place where young witchers were trained, and the stronghold to which witchers returned between their journeys. The fortress has been the home of a small community of witchers rather than of a court. In the games, Geralt’s own training and his return to the fortress are part of the story, and the place is tied closely to the Wolf School and its history.",
+   "zh": "凯尔·莫罕是猎魔人的堡垒，坐落在科德温的高山之中。这里是培养年轻猎魔人的地方，也是猎魔人游历之间返回的据点。它更像是一小群猎魔人的家，而非宫廷。在游戏中，杰洛特的训练与他重返此地是故事的一部分，这里与狼之学派及其历史联系紧密。"
+  },
+  "sources": [
+   "tw1",
+   "tw3"
+  ]
+ },
+ "kaer-trolde": {
+  "summary": {
+   "en": "The fortress on Ard Skellig that is the seat of the islands’ ruler in Wild Hunt.",
+   "zh": "大史凯利杰岛上的要塞，《狂猎》中群岛统治者的驻地。"
+  },
+  "body": {
+   "en": "Kaer Trolde is the stronghold of Ard Skellig, built on the coast of the largest island of the archipelago. In *Wild Hunt* it is the seat of Jarl Crach an Craite and the place where the clans gather to choose a new king or queen of the isles after King Bran’s death.\n\nThe fortress and its harbour are the political centre of Skellige; Ciri spent time on the isles as a child: her grandmother Calanthe’s second husband, Eist Tuirseach, was an islander.",
+   "zh": "凯尔·卓尔德是大史凯利杰岛的要塞，建在群岛最大岛屿的海岸上。在《狂猎》中，它是雅尔克拉茨·安·克莱特（Crach an Craite）的驻地，也是布兰国王死后各氏族聚会推举新王或新女王的地方。\n\n这座要塞及其港口是史凯利杰的政治中心；希里幼年曾在群岛生活：她外祖母卡兰瑟的第二任丈夫艾斯特·图尔塞克（Eist Tuirseach）便是岛民。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "kerack": {
+  "summary": {
+   "en": "A small coastal kingdom south of Novigrad, the setting of the novel Season of Storms.",
+   "zh": "诺维格瑞以南的沿海小国，小说《风暴季节》的舞台。"
+  },
+  "body": {
+   "en": "Kerack is one of the smallest Northern kingdoms, a strip of coast with a port city of the same name. *Season of Storms* is set largely there: Geralt is arrested in Kerack, loses his swords, and becomes entangled with the sorceress Lytta Neyd, called Coral, who lives in the city, and with the scheming court of its old king Belohun.\n\nThe kingdom matters more for its harbour and its trade than for its size. The saga novels mention it only in passing, and its later fate in the wars is not clearly told.\n\nThe atlas places Kerack between Velen and Cidaris on the coast.",
+   "zh": "克拉克是北方最小的王国之一，一片沿海地带，有一座同名港城。《风暴季节》大部分情节发生在这里：杰洛特在克拉克被捕、丢了佩剑，并卷入与城中女术士莉塔·奈德（Lytta Neyd，人称“珊瑚”）的纠葛，以及老国王贝洛洪（Belohun）宫廷的阴谋之中。\n\n这个王国的重要性在于港口与贸易，而非疆域。正传小说对它只是一笔带过，它在后来战争中的命运也没有明确交代。\n\n本图集将克拉克置于威伦与希达里斯之间的海岸。"
+  },
+  "sources": [
+   "season-of-storms"
+  ]
+ },
+ "kerack-city": {
+  "summary": {
+   "en": "The port city of the kingdom of Kerack, where most of Season of Storms takes place.",
+   "zh": "克拉克王国的港城，《风暴季节》大部分情节的发生地。"
+  },
+  "body": {
+   "en": "The city of Kerack is the capital and harbour of the small kingdom of the same name. In *Season of Storms* it is where Geralt is jailed on a false charge, where the sorceress Coral has her house, and where the intrigues around King Belohun’s succession play out.\n\nThe novel shows a busy port with a mixed population and a royal court more interested in money than in honour. The atlas places the city on the coast; the sources give no map.",
+   "zh": "克拉克城是同名小王国的首都与港口。在《风暴季节》中，杰洛特因诬告在此入狱，女术士珊瑚在城中有宅邸，围绕贝洛洪国王继承权的种种阴谋也在这里上演。\n\n小说描绘了一座繁忙的港口，居民混杂，王室宫廷对金钱的兴趣远胜荣誉。本图集将城市置于海岸，出处并未提供地图。"
+  },
+  "sources": [
+   "season-of-storms"
+  ]
+ },
+ "kovir": {
+  "summary": {
+   "en": "Kovir and Poviss, two neighbouring northern lands known in the sources for their wealth, trade and industrious, cosmopolitan cities.",
+   "zh": "科维尔与波维斯是两块相邻的北方土地，资料中以财富、贸易与勤勉而多元的城市著称。"
+  },
+  "body": {
+   "en": "Kovir and Poviss are two neighbouring lands in the north, usually named together in the sources. Kovir is the richer and more widely mentioned of the two, known for its trade, its merchants and its towns, which are described as busy and cosmopolitan.\n\nThe capital, Lan Exeter, is the best known Kovir city in the sources, and Pont Vanis, a city of canals, is another. Both reflect a land that values craft, commerce and engineering more than the old feudal courts of some of its neighbours.\n\nPoviss is less often described in detail. The atlas does not give its borders, its rulers or the exact nature of its ties to Kovir, since the sources differ on these points and little firm detail is recorded.",
+   "zh": "科维尔与波维斯是北方的两块相邻土地，资料中常将两者并提。科维尔的名声与记载都更多，以贸易、商人与城镇著称，其城镇被描述为繁忙而多元。\n\n首府兰·埃克塞特是资料中最为人知的科维尔城市，另有以运河闻名的庞特·瓦尼斯。两地都体现出一种重视手艺、商业与工程的风气，与某些邻国的旧式封建宫廷颇为不同。\n\n波维斯的细节记载较少。由于资料在这些问题上说法不一，且可靠细节不多，本图鉴不给出其边界、统治者以及与科维尔的确切关系。"
+  },
+  "sources": [
+   "tw3",
+   "witcher-wiki"
+  ]
+ },
+ "lake-vizima": {
+  "summary": {
+   "en": "Lake Vizima is a lake near Vizima, the Temerian capital, listed by the atlas among the waters.",
+   "zh": "维兹玛湖是位于泰莫利亚首都维吉玛附近的湖泊。"
+  },
+  "body": {
+   "en": "Lake Vizima is a lake near Vizima, the capital of Temeria, and the atlas lists it among the waters. Its shores, size and the uses people make of it are not detailed in the sources, and the approximate map does not give its exact outline. The lake’s link to Vizima is the main thing this entry can say with confidence, along with the fact that it is a named water feature of the Temerian heartland. Anything about its fish, ferries or legends has been left out.",
+   "zh": "维兹玛湖是位于泰莫利亚首都维吉玛附近的湖泊，本图集将其归入水域。原作中对其岸线、大小与用途描写有限，地图也只给出近似轮廓。本条目能确认的主要是它与维吉玛的位置关系，以及它是泰莫利亚腹地一处有名字的水域。关于湖中的鱼、渡船或传说，本条目都未写入。"
+  },
+  "sources": [
+   "tw1",
+   "witcher-wiki"
+  ]
+ },
+ "lan-exeter": {
+  "summary": {
+   "en": "Lan Exeter is a city in Kovir, one of the Kovir and Poviss realm’s cities; the sources say little about it.",
+   "zh": "兰·埃克塞特是科维尔的城市之一，原作对其记载很少。"
+  },
+  "body": {
+   "en": "Lan Exeter is a city in Kovir, the realm the atlas groups with Poviss in the northern kingdoms. Kovir is an established realm of the north, and Lan Exeter is one of its named cities. The sources say little more about the city itself, such as its population, its rulers or its streets, so those details are left out here. This entry is kept short to avoid inventing a history that is not recorded, and readers should treat its place on the map as the only firm fact.",
+   "zh": "兰·埃克塞特是科维尔的一座城市，图集将科维尔与波维斯归为北方诸国中的同一组。科维尔是北方的一个既定王国，兰·埃克塞特是其中有名字的城市之一。关于这座城市本身，如人口、统治者与街道，资料中记载很少，因此本条目不做补充，以免虚构历史。读者应当把它在地图上的位置视为唯一确定的事实。"
+  },
+  "sources": [
+   "witcher-wiki",
+   "blood-of-elves"
+  ]
+ },
+ "loc-eskalott": {
+  "summary": {
+   "en": "The lake by the town of Rivia, the setting of the novels’ last chapters.",
+   "zh": "利维亚城旁的湖泊，小说最后几章的舞台。"
+  },
+  "body": {
+   "en": "Loc Eskalott is the lake beside which the town of Rivia stands, in the kingdom of Lyria and Rivia. The novels’ final chapters take place on and around it: Geralt and his friends rest there after the war, and the riot that ends the saga breaks out in the town on its shore.\n\nThe name, like many on the Continent, has an elven ring, and the lake is tied in the novels to the legends of the Lady of the Lake that give the last book its title. The atlas draws it as a small lake with Rivia on its southern shore; its real size is not given in the sources.",
+   "zh": "艾斯卡洛特湖位于莉瑞亚与利维亚王国，利维亚城就建在湖边。小说的最后几章在湖上与湖畔展开：战后杰洛特与朋友们在此休憩，终结整部小说的暴乱也在湖畔城中爆发。\n\n与大陆上许多地名一样，这个名字带有精灵语色彩；小说还把这片湖与赋予最后一卷书名的“湖中女士”传说联系在一起。本图集将其绘为一个小湖，利维亚位于南岸；其实际大小出处并未给出。"
+  },
+  "sources": [
+   "lady-of-the-lake"
+  ]
+ },
+ "lyria": {
+  "summary": {
+   "en": "The chief city the atlas gives to the kingdom of Lyria and Rivia; the sources describe it only in passing.",
+   "zh": "本图集为莉瑞亚与利维亚王国标出的主要城市；出处对其仅一笔带过。"
+  },
+  "body": {
+   "en": "Lyria is the larger of the two lands of Queen Meve’s kingdom, and the atlas marks a city of the same name as its chief seat. Nilfgaard overruns the kingdom in 1267, and Meve’s fight to win it back runs through *Baptism of Fire*; *Thronebreaker* shows her court and lands earlier, in the first war.\n\nThe novels and games give the city little description of its own, so this entry says no more. Its position on the map is the editors’ placing within the kingdom.",
+   "zh": "莉瑞亚是米薇女王王国两片国土中较大的一片，本图集在此标出一座同名城市作为其主要驻地。1267 年尼弗迦德攻占王国，米薇夺回国土的战斗贯穿《火之洗礼》；《王权的陨落》则描绘了第一次战争时她的宫廷与领地。\n\n小说与游戏对这座城市本身描写甚少，故本条目不再多说。其地图位置为编者在王国范围内的安排。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "thronebreaker"
+  ]
+ },
+ "lyria-and-rivia": {
+  "summary": {
+   "en": "A southern Northern kingdom on the Yaruga ruled by Queen Meve, who knighted Geralt “of Rivia” in the second war.",
+   "zh": "雅鲁加河畔的北方南部王国，由米薇女王统治；她在第二次战争中封杰洛特为“利维亚的”骑士。"
+  },
+  "body": {
+   "en": "Lyria and Rivia are two lands joined under one crown, lying south of Aedirn and reaching towards the Yaruga. Their queen is Meve, a widow known for her courage. When Nilfgaard overruns the kingdom in 1267 she does not surrender but gathers soldiers and fights on.\n\nIn *Baptism of Fire* Geralt’s company falls in with Meve’s army at a bridge on the Yaruga, and Geralt fights so well that the queen knights him there and then as “Geralt of Rivia” — a name he had long used without any right to it. *Thronebreaker* tells Meve’s own campaign from the first war.\n\nThe town of Rivia lies on the lake of Loc Eskalott; the riot there in 1268 closes the novels.",
+   "zh": "莉瑞亚与利维亚是同戴一顶王冠的两片国土，位于亚甸以南，延伸至雅鲁加河。女王米薇（Meve）是以勇气著称的寡妇。1267 年尼弗迦德攻占王国时，她没有投降，而是聚集兵马继续作战。\n\n《火之洗礼》中，杰洛特一行在雅鲁加河的一座桥边遇上米薇的军队，杰洛特奋战出色，女王当场册封他为“利维亚的杰洛特”——他其实早已自称这个名号，却从未有资格使用。《王权的陨落》讲述了米薇本人在第一次战争中的征战。\n\n利维亚城坐落在艾斯卡洛特湖畔，1268 年那里的暴乱为小说画上句号。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "lady-of-the-lake",
+   "thronebreaker"
+  ]
+ },
+ "maecht": {
+  "summary": {
+   "en": "Maecht is a province of the Nilfgaardian Empire, mentioned only in passing, with little else recorded.",
+   "zh": "梅克特是尼弗迦德帝国的一个省份，资料中仅略有提及，其余所知甚少。"
+  },
+  "body": {
+   "en": "Maecht is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "梅克特是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "mag-turga": {
+  "summary": {
+   "en": "Mag Turga is a province of the Nilfgaardian Empire, mentioned only in passing, with little else recorded.",
+   "zh": "玛格图尔加是尼弗迦德帝国的一个省份，资料中仅略有提及，其余所知甚少。"
+  },
+  "body": {
+   "en": "Mag Turga is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "玛格图尔加是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "mahakam": {
+  "summary": {
+   "en": "Mahakam, the mountain realm of the dwarves in the north, with a proud and independent people whose history has been shaped by mining and the mountains.",
+   "zh": "玛哈坎，北方矮人的山地王国，居民骄傲而独立，历史受采矿与山脉影响深远。"
+  },
+  "body": {
+   "en": "Mahakam is the mountain realm of the dwarves in the north. Its people are dwarves, and their history is shaped by the mountains they live in, by mining and by a strong sense of their own independence.\n\nThe sources describe the dwarves of Mahakam as proud and self-reliant, with their own customs, halls and crafts. They are often on the edges of the wider politics of the north, and they do not always share the goals of the human kingdoms around them.\n\nThe atlas does not describe the internal rule of Mahakam or the names of its leaders, since the sources give limited and sometimes differing detail. The entry describes only the broad character of the realm and its people.",
+   "zh": "玛哈坎是北方矮人的山地王国。这里的居民是矮人，其历史受到他们所居住的山脉、采矿传统以及强烈独立意识的影响。\n\n资料中，玛哈坎的矮人骄傲而自立，有自己的习俗、大厅与工艺。他们常处于北方政治的边缘，也不一定与周围的人类王国有相同的目标。\n\n由于资料记载有限且有时相互矛盾，本图鉴不描述玛哈坎的内部统治或其领袖的名字。此条目只概述这一王国与其居民的大致性格。"
+  },
+  "sources": [
+   "thronebreaker",
+   "tw2"
+  ]
+ },
+ "maribor": {
+  "summary": {
+   "en": "Maribor is a city of Temeria, the human kingdom whose capital is Vizima, and one of its larger settlements.",
+   "zh": "马里波是泰莫利亚的一座城市，泰莫利亚是以维吉玛为首都的人类王国，也是其中较大的城镇之一。"
+  },
+  "body": {
+   "en": "Maribor is a city in Temeria, the kingdom of the Northern Kingdoms that was ruled from Vizima. It belongs to the Temerian heartland and is counted among the realm’s larger towns, although it is far less prominent in the stories than the capital.\n\nLike other Temerian settlements, Maribor was drawn into the kingdom’s dynastic disputes and its long struggles with neighbouring realms. Its place in the wider history of the wars is recorded only in passing.\n\nLittle else about its walls, rulers and trade is recorded with confidence, so this entry keeps to its place in Temeria and to what the sources state plainly.",
+   "zh": "马里波是泰莫利亚的一座城市。泰莫利亚是北方诸国中的人类王国，由维吉玛统治。它位于王国的核心地带，是较大的城镇之一，但在故事中的分量远不及首都。\n\n和王国其他城镇一样，马里波也被卷入了王室的纷争以及与邻国的长期冲突。它在更大战争历史中的角色，只在作品中被一笔带过。\n\n关于它的城墙、统治者和贸易，目前能够确认的记载很少，因此本条目只叙述它在泰莫利亚的位置，以及资料中明确记载的内容。"
+  },
+  "sources": [
+   "tw1",
+   "witcher-wiki"
+  ]
+ },
+ "metinna": {
+  "summary": {
+   "en": "Metinna is a province of the Nilfgaardian Empire, mentioned only in passing, with little else recorded.",
+   "zh": "梅特纳是尼弗迦德帝国的一个省份，资料中仅略有提及，其余所知甚少。"
+  },
+  "body": {
+   "en": "Metinna is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "梅特纳是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "nazair": {
+  "summary": {
+   "en": "Nazair is a province of the Nilfgaardian Empire, mentioned only in passing, with little else recorded.",
+   "zh": "纳扎尔是尼弗迦德帝国的一个省份，资料中仅略有提及，其余所知甚少。"
+  },
+  "body": {
+   "en": "Nazair is a province of the Nilfgaardian Empire, and the atlas places it among the imperial provinces north of the Amell. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "纳扎尔是尼弗迦德帝国的一个省份，地图将它归入阿梅尔山以北的帝国诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "nilfgaard": {
+  "summary": {
+   "en": "Nilfgaard is the heartland of the Nilfgaardian Empire, a great southern power whose capital is the City of the Golden Towers.",
+   "zh": "尼弗迦德是尼弗迦德帝国的本土，南方的强大帝国，其首都为金塔之城。"
+  },
+  "body": {
+   "en": "Nilfgaard is the heartland of the Nilfgaardian Empire, the great power of the south. Its emperor rules a realm of many provinces, some of them won by conquest, and the empire’s expansion into the northern kingdoms is central to the wars of the saga. The imperial capital, the City of the Golden Towers, is the seat of government. In the games the emperor is Emhyr var Emreis, and the novels give the same ruler a central role in the saga. The atlas places Nilfgaard with the southern provinces, and this entry does not describe its geography, population or customs beyond what is stated here.",
+   "zh": "尼弗迦德是尼弗迦德帝国的本土，是南方的大国。皇帝统治着众多省份，其中一些是征服而来的，帝国向北方王国的扩张也是整部传奇中战争的核心。帝国首都金塔之城是政府所在地。在游戏中，皇帝是埃姆希尔·冯·埃姆雷斯，小说中这位统治者同样占据传奇的核心位置。地图将尼弗迦德归入南方诸省，本条目不超出上文所述，不描述它的地理、人口或风俗。"
+  },
+  "sources": [
+   "tw3",
+   "blood-of-elves"
+  ]
+ },
+ "northern-kingdoms": {
+  "summary": {
+   "en": "The northern realms of the Continent, a shifting patchwork of kingdoms, duchies and free cities whose rivalries often gave way to a common fear of Nilfgaard.",
+   "zh": "大陆北方的诸王国与公国，彼此时有争执，却常因惧怕尼弗迦德而暂时携手。"
+  },
+  "body": {
+   "en": "The Northern Kingdoms are the many human realms of the Continent’s north, among them Temeria, Redania, Aedirn, Kaedwen, Kovir and Poviss, Lyria and Rivia, and Cidaris. Their rulers often quarrelled over borders, trade and old grievances, and their alliances were rarely stable for long.\n\nThe great outside threat is Nilfgaard, the empire to the south. The wars in the books and games turn largely on whether the northern realms can set their rivalries aside long enough to face it together. Their unity is always uneasy, and the games show Temerian, Redanian and Nilfgaardian interests pulling in different directions.\n\nThe region is best understood as a shifting alliance rather than a single state. Borders, rulers and loyalties change over time, and the games and novels do not always agree on who held which throne at a given moment. The atlas describes these changes in broad terms only.",
+   "zh": "北方诸国是大陆北部众多人类王国的统称，其中包括泰莫利亚、瑞达尼亚、亚甸、科德温、科维尔与波维斯、莉瑞亚与利维亚，以及希达里斯。各国君主常为边界、贸易和旧怨争执，结成的同盟也很少长久。\n\n最大的外部威胁来自南方的帝国尼弗迦德。书籍与游戏中的战争，很大程度上取决于北方诸国能否搁置纷争，共同抵御它。这种团结始终不稳固，游戏中泰莫利亚、瑞达尼亚与尼弗迦德的利益常常朝不同方向拉扯。\n\n这一地区最好理解为一个不断变动的联盟，而非单一国家。边界、君主与效忠关系都会随时间改变，游戏与小说对某个时期究竟由谁执掌哪座王座，说法也不尽一致。本图鉴仅作概括性描述。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ]
+ },
+ "novigrad": {
+  "summary": {
+   "en": "The Free City of Novigrad, an independent northern city of merchants, guilds and religious power, governed apart from the kingdoms around it.",
+   "zh": "诺维格瑞自由市，北方独立城市，由商人、行会与宗教势力共同影响，不隶属周边各王国。"
+  },
+  "body": {
+   "en": "The Free City of Novigrad is an independent city in the north, governed apart from the kingdoms around it. Its power rests with merchants, guilds and a council, and it is known as a centre of trade in the games.\n\nReligious authority is also strong in Novigrad. The sources describe the city as a place where faith and politics are closely bound, and where the church and its institutions have a visible presence in public life.\n\nThe city is shown in the games as crowded, commercially driven and divided by its own factions. The atlas does not describe the city’s exact population or its internal offices, since the sources differ on these details and the games change them over time.",
+   "zh": "诺维格瑞自由市是北方一座独立的城市，不隶属周边的任何王国。它的权力主要掌握在商人、行会与议会手中，在游戏中被视为重要的贸易中心。\n\n宗教势力在城中同样强大。资料中，这座城市是信仰与政治紧密相连的地方，教会及其机构在公共生活中有着显著的存在感。\n\n游戏中的诺维格瑞人口稠密、商业活跃，并因内部派系而分裂。由于资料对这些细节说法不一，且游戏中的设定随时间有所变化，本图鉴不给出城市的确切人口或内部官职。"
+  },
+  "sources": [
+   "tw3",
+   "tw3-hos"
+  ]
+ },
+ "novigrad-city": {
+  "summary": {
+   "en": "Novigrad is the great port and main city of the Free City of Novigrad, run by its own council rather than a king.",
+   "zh": "诺维格瑞是诺维格瑞自由市的主要城市与大港口，由议会而非国王管理。"
+  },
+  "body": {
+   "en": "Novigrad is the main city of the Free City of Novigrad and one of the great ports of the Northern Kingdoms. It stands on the Pontar river near its mouth. The city is not ruled by a king; it is run by its own council, and the Church of the Eternal Fire holds great influence there. Its trade draws merchants from many lands, and its crowded streets hold a mixed population of humans and other races, which has led to tension over non-humans. Novigrad is one of the largest and most important settings in the games.",
+   "zh": "诺维格瑞是诺维格瑞自由市的主要城市，也是北方诸国的大港口之一，位于庞特河近河口处。这里不由国王统治，而是由本城的议会管理，永恒之火教会在城中有很大影响力。城市商业繁荣，来自各地的商人云集，街巷中有人类和其他种族混居，非人种族因此常有摩擦。诺维格瑞是游戏中最重要的场景之一。"
+  },
+  "sources": [
+   "tw3",
+   "saga"
+  ]
+ },
+ "oxenfurt": {
+  "summary": {
+   "en": "Oxenfurt is a Redanian city best known for its university, the Oxenfurt Academy, a centre of learning in the northern lands.",
+   "zh": "奥克森福特是雷德尼亚的城市，以奥克森福特学院这一北方学术中心闻名。"
+  },
+  "body": {
+   "en": "Oxenfurt is a city in Redania, best known for its university, the Oxenfurt Academy, which draws scholars, students and bards from across the Continent. The academy is one of the most respected centres of learning in the northern lands, and the city has a reputation for lectures, libraries and a lively student life. Oxenfurt’s surroundings are part of the Hearts of Stone story, which takes the player through the area near the city and Novigrad. The city’s importance comes mainly from the academy.",
+   "zh": "奥克森福特是雷德尼亚的一座城市，以奥克森福特学院闻名。学院吸引着来自大陆各地的学者、学生与吟游诗人，是北方地区最受推崇的学术中心之一，城中有讲座、图书馆和热闹的学生生活。城市周边是《石之心》资料片的故事区域，该区域靠近诺维格瑞。城市的重要性主要来自学院。"
+  },
+  "sources": [
+   "tw3",
+   "tw3-hos"
+  ]
+ },
+ "pont-vanis": {
+  "summary": {
+   "en": "Pont Vanis is a city in Kovir whose name suggests a crossing, though its layout and history are little recorded.",
+   "zh": "庞特·瓦尼斯是科维尔的城市，名字暗示渡口，但布局与历史记载很少。"
+  },
+  "body": {
+   "en": "Pont Vanis is a city in Kovir, listed by the atlas among the cities of the Kovir and Poviss realm. Its name includes the word pont, meaning bridge, which suggests a crossing, but the sources do not confirm one. The city’s layout, its history and its population are little recorded, and the entry does not supply them. What can be said with confidence is its place in Kovir and the name itself, and nothing more is claimed here.",
+   "zh": "庞特·瓦尼斯是科维尔的一座城市，图集将其列为科维尔与波维斯的城镇之一。名字中的“庞特”意为桥，暗示这里有一处渡口或桥梁，但原作并未确认。关于它的布局、历史与人口，资料记载很少，本条目不做补充。能确认的只有它在科维尔的位置与名字，此外不作断言。"
+  },
+  "sources": [
+   "witcher-wiki",
+   "blood-of-elves"
+  ]
+ },
+ "redania": {
+  "summary": {
+   "en": "A northern kingdom with its capital at Tretogor, known for its political intrigue, its secret service and the university city of Oxenfurt.",
+   "zh": "北方王国，首都为崔托格，以政治阴谋、秘密情报机构与大学城奥克森福特著称。"
+  },
+  "body": {
+   "en": "Redania is a northern kingdom whose capital is Tretogor. It is known in the games and novels for its court politics, its intelligence services and a long rivalry with its neighbours. Its king in the games is Radovid V, whose reign is central to several of the plots of the Witcher 3.\n\nOxenfurt, the university city in Redania, is among the most important places in the kingdom. Its scholars and academic life give the realm a reputation for learning that sits alongside its reputation for scheming.\n\nRedania’s relations with Nilfgaard, and its role in the wars of the north, are told differently in the novels and the games. Where those accounts disagree, the atlas notes the difference rather than choosing one account silently.",
+   "zh": "瑞达尼亚是北方的一个王国，首都为崔托格。在游戏与小说中，它以宫廷政治、情报机构以及与邻国长期的对立而闻名。游戏中它的国王是拉多维德五世，其统治是《巫师3》多条剧情的核心。\n\n位于瑞达尼亚境内的大学城奥克森福特，是王国中最重要的地方之一。那里的学者与学术生活，让这个王国在以阴谋著称的同时，也拥有学识之邦的声誉。\n\n瑞达尼亚与尼弗迦德的关系，以及它在北方战争中的角色，在小说与游戏中的讲述并不相同。两种说法不一致时，本图鉴会注明差异，而不会无声地择取其一。"
+  },
+  "sources": [
+   "tw2",
+   "tw3",
+   "tw3-hos"
+  ]
+ },
+ "rivia": {
+  "summary": {
+   "en": "A town on the lake of Loc Eskalott whose name Geralt bears; the anti-nonhuman riot there in 1268 ends the novels.",
+   "zh": "艾斯卡洛特湖畔的城镇，杰洛特以此为名；1268 年那里的反非人类暴乱是小说的终章。"
+  },
+  "body": {
+   "en": "Rivia is a town of the kingdom of Lyria and Rivia, standing on the shore of the lake Loc Eskalott. Geralt took the name “of Rivia” as a young witcher to sound more trustworthy, and only in *Baptism of Fire* does Queen Meve make it his by right.\n\nIn the last chapters of *The Lady of the Lake* Geralt and his companions come to Rivia after the war. A riot against non-humans breaks out in the town, and in trying to stop it Geralt is gravely wounded; the novels leave what happens next open. The games pick up the story with Geralt alive.\n\nThe atlas places Rivia on the southern shore of Loc Eskalott.",
+   "zh": "利维亚是莉瑞亚与利维亚王国的一座城镇，坐落在艾斯卡洛特湖畔。杰洛特年轻时为了显得更可信，自称“利维亚的杰洛特”；直到《火之洗礼》中，米薇女王才让他名正言顺。\n\n《湖中女士》的最后几章，杰洛特与同伴在战后来到利维亚。城中爆发针对非人类的暴乱，杰洛特出手制止时身受重伤；小说对此后的事不作交代，游戏则延续了杰洛特仍在世的故事。\n\n本图集将利维亚置于艾斯卡洛特湖南岸。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "lady-of-the-lake"
+  ]
+ },
+ "skellige": {
+  "summary": {
+   "en": "An archipelago of rocky islands far out at sea, home to seafaring clans whose culture centres on ships, feasts, oaths and fierce independence.",
+   "zh": "位于远海的岩石群岛，居民为航海氏族，文化围绕战船、宴席、誓言与坚定的独立精神。"
+  },
+  "body": {
+   "en": "The Skellige Isles are an archipelago of islands in the sea west of the mainland. Their people are seafarers organised into clans, and their culture centres on ships, feasts, oaths and song. Ard Skellig, the largest island, is the political heart of the group.\n\nThe islanders are known for their independence and their boldness in war. In the games they are often drawn into the affairs of the northern realms, sometimes as allies and sometimes as rivals, and they are shown as a people proud of their own customs and hospitality.\n\nThe atlas describes the islands only in broad terms. The exact political structure, the number of clans and the details of their alliances vary between sources, and those differences are not settled here.",
+   "zh": "史凯利杰群岛是位于大陆之外寒冷海域中的一组岛屿。岛民以氏族为单位组织起来，以航海为生，文化围绕战船、宴席、誓言与歌谣展开。最大的大史凯利杰岛是群岛的政治中心。\n\n岛民以独立自主和作战时的勇猛著称。在游戏中，他们常被卷入北方诸国的事务，有时是盟友，有时是对手，同时也以其独特的习俗与好客传统示人。\n\n本图鉴只作概括描述。各资料对政治结构、氏族数量以及结盟细节的说法并不一致，这些差异在此不作定论。"
+  },
+  "sources": [
+   "tw2",
+   "tw3"
+  ]
+ },
+ "sodden": {
+  "summary": {
+   "en": "The lands of Upper and Lower Sodden on the north bank of the Yaruga, where the North stopped Nilfgaard in 1263.",
+   "zh": "雅鲁加河北岸的上索登与下索登，1263 年北方在此挡住了尼弗迦德。"
+  },
+  "body": {
+   "en": "Sodden is the country on the north bank of the Yaruga, divided into Upper and Lower Sodden, between Brokilon, Temeria and the river. As the first Northern land across the river from Cintra it bore the first blows of Nilfgaard’s wars.\n\nIn 1263, after Cintra fell, two battles were fought here. In the second, on Sodden Hill, the armies of the North and a group of mages stopped the Nilfgaardian advance; fourteen of the mages died and are remembered as the Fourteen of the Hill. Sodden was fought over again in 1267–1268.\n\nThe atlas draws Upper and Lower Sodden as one region bounded by the Yaruga and the Ina.",
+   "zh": "索登是雅鲁加河北岸的一片土地，分为上索登与下索登，夹在布洛克莱昂、泰莫利亚与河流之间。作为与辛特拉隔河相望的第一片北方土地，它首当其冲地承受了尼弗迦德战争的打击。\n\n1263 年辛特拉陷落后，此地先后发生两场战役。第二场在索登山上，北方军队与一群术士挡住了尼弗迦德的推进；十四名术士阵亡，被人们铭记为“山丘十四人”。1267—1268 年间，索登再度成为战场。\n\n本图集将上下索登绘为一个区域，以雅鲁加河与伊纳河为界。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "baptism-of-fire",
+   "saga"
+  ]
+ },
+ "sodden-hill": {
+  "summary": {
+   "en": "The hill where Northern armies and mages halted Nilfgaard in 1263; fourteen mages fell there.",
+   "zh": "1263 年北方军队与术士挡住尼弗迦德的山丘，十四名术士在此阵亡。"
+  },
+  "body": {
+   "en": "Sodden Hill is the site of the second battle of Sodden in 1263, the battle that stopped Nilfgaard’s first advance into the North. Mages fought there alongside the armies, and the battle was won at a heavy price: fourteen mages died, and a monument on the hill bears their names.\n\nThe sorceress Triss Merigold was at first counted among the dead and is still sometimes called the Fourteenth of the Hill, though she survived. Yennefer also fought there. The battle and its dead are remembered through the novels as the moment the mages stood with the North.",
+   "zh": "索登山是 1263 年第二次索登战役的战场，这场战役阻止了尼弗迦德对北方的第一次推进。术士与军队并肩作战，胜利代价惨重：十四名术士阵亡，山上的纪念碑刻着他们的名字。\n\n女术士特莉丝·梅莉葛德起初被算作阵亡者之一，至今仍有人称她为“山丘第十四人”，尽管她幸存了下来；叶奈法也曾参战。在小说中，这场战役及其亡者被铭记为术士与北方站在一起的时刻。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "spikeroog": {
+  "summary": {
+   "en": "Spikeroog is an island of the Skellige archipelago, listed by the atlas as one of its regions.",
+   "zh": "斯派克罗格岛是史凯利杰群岛的一座岛屿，地图将其列为群岛中的一个地区。"
+  },
+  "body": {
+   "en": "Spikeroog is an island of the Skellige archipelago, a group of seafaring islands off the Continent’s western coast. The atlas lists it as a region of its own within the group, alongside Ard Skellig and An Skellig. Like the other islands, it belongs to the archipelago’s maritime world of fishing, trade and voyages. This entry does not describe its settlements, rulers or history, since the sources used here do not give reliable detail. Its size and exact position within the group are not stated in the atlas.",
+   "zh": "斯派克罗格岛是史凯利杰群岛的一座岛屿，这一群海岛位于大陆西岸外海。地图将它与大史凯利杰岛、安·史凯利杰岛一样，列为群岛中独立的一个地区。与其他岛屿相同，它属于群岛以渔业、贸易和航海为核心的海上世界。由于现有资料缺乏可靠细节，本条目不描述其聚落、统治者与历史，地图也未说明它的面积与在群岛中的确切位置。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "temeria": {
+  "summary": {
+   "en": "A northern kingdom with its capital at Vizima, a land of towns and farms whose king and people feature in the first wars of the north.",
+   "zh": "北方王国，首都为维吉玛，多为城镇与农田，其国王与百姓在北方早期的战争中有着重要角色。"
+  },
+  "body": {
+   "en": "Temeria is a northern kingdom whose capital is Vizima. It is a land of towns, farms and villages, and it appears throughout the games and novels as one of the main northern realms. Its king in the games is Foltest, whose court and decisions shape much of the early story.\n\nTemeria is also home to towns such as Maribor, Flotsam and White Orchard. The sources show its people as hardworking and loyal to their land, and the kingdom is often drawn into the wars of the north alongside its neighbours.\n\nThe atlas does not give the exact borders of Temeria or the dates of its various rulers, since these vary between the games and the novels. The entry describes only the broad character of the kingdom.",
+   "zh": "泰莫利亚是北方的一个王国，首都为维吉玛。这里多为城镇、农田与村落，在游戏与小说中都是北方的主要王国之一。游戏中它的国王是福尔泰斯特，其宫廷与决策塑造了许多早期剧情。\n\n泰莫利亚境内还有马里波、弗罗依堡与白果园等城镇。资料中，它的百姓勤劳，忠于家乡，王国也常常与邻国一同卷入北方的战争。\n\n由于泰莫利亚的确切边界及历代统治者的在位年代在游戏与小说中有所出入，本图鉴不作具体给出，只描述这一王国的大致性格。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ]
+ },
+ "thanedd": {
+  "summary": {
+   "en": "A small island off the Redanian coast by Gors Velen, home of the school of Aretuza and scene of the mages’ coup of 1267.",
+   "zh": "戈尔斯·维伦外海、瑞达尼亚沿岸的小岛，艾瑞图萨学院所在地，也是 1267 年术士政变的发生地。"
+  },
+  "body": {
+   "en": "Thanedd is a small island off the coast of Redania, reached from the city of Gors Velen. It belongs to the mages rather than to any king: the school of Aretuza stands on it, and its palace of Garstang hosted the great gatherings of the Brotherhood of Sorcerers.\n\nIn the novels a conclave on Thanedd ends in violence. Mages who had secretly sided with Nilfgaard, led by Vilgefortz, clash with mages loyal to the Northern kings, and Redanian agents arrest the conspirators. During the fighting Ciri escapes through a portal in the tower of Tor Lara and is thrown far into the desert. The Brotherhood never recovers, and Nilfgaard’s second war on the North begins at the same moment.\n\nThe atlas draws Thanedd as its own small region because the island stood apart from Redania’s ordinary government.",
+   "zh": "萨内德是瑞达尼亚沿海的一座小岛，由戈尔斯·维伦城渡海可达。岛屿属于术士而非任何国王：艾瑞图萨学院坐落于此，岛上的加斯唐宫（Garstang）则是术士兄弟会召开大会的地方。\n\n小说中，萨内德的一次集会以流血收场。以维尔格弗茨（Vilgefortz）为首、暗中投靠尼弗迦德的术士，与效忠北方诸王的术士爆发冲突，瑞达尼亚特工趁势逮捕了阴谋者。混战中，希里经托尔·拉拉塔（Tor Lara）的传送门逃离，被抛到遥远的沙漠之中。术士兄弟会自此一蹶不振，尼弗迦德的第二次北伐也在同一时刻展开。\n\n由于这座岛独立于瑞达尼亚的日常治理之外，本图集将其单独绘为一个小区域。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "toussaint": {
+  "summary": {
+   "en": "A wine-growing duchy beyond the Amell, a vassal of Nilfgaard famed for chivalry and festivals, ruled by Duchess Anna Henrietta.",
+   "zh": "阿梅尔山另一侧的葡萄酒公国，尼弗迦德的附庸，以骑士精神与节庆闻名，由安娜·亨利叶塔女公爵统治。"
+  },
+  "body": {
+   "en": "Toussaint is a small duchy of vineyards and castles, a vassal of the Nilfgaardian Empire that runs its own affairs. Its court at Beauclair lives by the ideals of knight-errantry, tournaments and wine, and the land looks to outsiders like a fairy tale.\n\nIn *The Lady of the Lake* Geralt’s company spends a winter in Toussaint, where he is taken into the duchess’s service and becomes the lover of the sorceress Fringilla Vigo. In *Blood and Wine* he returns at the invitation of Duchess Anna Henrietta to hunt a beast killing knights of the duchy, and ends the story with a vineyard of his own.\n\nThe atlas groups Toussaint with the imperial provinces because of its vassal status; its exact position beyond the mountains is the editors’ approximation.",
+   "zh": "陶森特是一个满是葡萄园与城堡的小公国，名义上是尼弗迦德帝国的附庸，实际自理内政。博克莱尔的宫廷崇尚游侠骑士精神、比武与美酒，在外人眼中宛如童话。\n\n《湖中女士》中，杰洛特一行在陶森特度过了一个冬天，他受雇于女公爵，并成为女术士芙琳吉拉·维歌（Fringilla Vigo）的情人。在《血与酒》中，他应安娜·亨利叶塔女公爵之邀重返陶森特，追捕一头残杀公国骑士的怪兽，并在故事结尾拥有了自己的葡萄园。\n\n由于其附庸地位，本图集将陶森特归入帝国诸省；它在山脉另一侧的确切位置为编者近似。"
+  },
+  "sources": [
+   "lady-of-the-lake",
+   "tw3-bw"
+  ]
+ },
+ "tretogor": {
+  "summary": {
+   "en": "Tretogor is a city in Redania, generally regarded as the seat of the Redanian crown and court.",
+   "zh": "崔托格是雷德尼亚的城市，通常被视为雷德尼亚王室与宫廷所在地。"
+  },
+  "body": {
+   "en": "Tretogor is a city in Redania, generally regarded as the seat of the Redanian crown. In the games it is associated with the court, and it is a place where the Redanian government is seen at work. The atlas places it within the Redanian realm alongside Oxenfurt and Gors Velen. Most details of its streets, its population and its history are not recorded in the sources used here, so this entry keeps to what is stated. The city’s place in the wider politics of Redania is best read in the games.",
+   "zh": "崔托格是雷德尼亚的一座城市，通常被视为雷德尼亚王室的所在地。它在游戏中与王权和宫廷联系在一起，是人们看到雷德尼亚政府运作的地方。本图集把它归入雷德尼亚，与奥克森福特和戈尔斯·维伦并列。城中街道、人口与历史的细节，本条目所用资料中未有记载，因此只写可以确认的部分。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "undvik": {
+  "summary": {
+   "en": "Undvik is an island of the Skellige archipelago, listed by the atlas as one of the regions of the group.",
+   "zh": "恩德维克岛是史凯利杰群岛的一座岛屿，地图将其列为群岛中的一个地区。"
+  },
+  "body": {
+   "en": "Undvik is an island of the Skellige archipelago, a group of seafaring islands off the Continent’s western coast. The atlas lists it as one of the regions of the group. Like the other islands, it belongs to the archipelago’s maritime world of fishing, trade and voyages across the sea. This entry does not describe its settlements, rulers or history, since the sources used here do not give reliable detail on them. The island’s size, its landscape and its exact place within the group are not stated here.",
+   "zh": "恩德维克岛是史凯利杰群岛的一座岛屿，这一群海岛位于大陆西岸外海。地图将它列为群岛中的一个地区。与其他岛屿相同，它属于群岛以渔业、贸易和跨海航行为核心的海上世界。由于现有资料缺乏可靠的细节，本条目不描述其聚落、统治者与历史，也不说明该岛的面积、地貌以及在群岛中的确切位置。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "velen": {
+  "summary": {
+   "en": "Velen, a war-scarred northern land of marshes and ruined villages, shaped by the conflicts that swept the region and left it deserted.",
+   "zh": "威伦，北方一片饱受战火创伤的土地，有沼泽与废弃村落，曾因冲突席卷而变得人烟稀少。"
+  },
+  "body": {
+   "en": "Velen is a northern land of marshes, fields and ruined villages. It is shown in the games as a place scarred by war, where many settlements have been abandoned and where the people who remain live with the memory of the conflicts that swept through the region.\n\nThe land is best known in the sources for its ruined state and for the hardship of its people. Its political standing has been contested, and its villages and fortifications have changed hands in the wars of the north.\n\nBecause the map is approximate and the sources describe the region differently over time, the atlas does not give exact borders or sizes for Velen. The entry describes only its broad character and the traces the wars have left on it.",
+   "zh": "威伦是北方的一片土地，遍布沼泽、田野与废墟村落。游戏中，它是一处饱受战火创伤的地方，许多聚落已被遗弃，留下的居民仍生活在那场席卷全境的冲突阴影之中。\n\n资料中，这片土地最为人知的是它的破败与居民的艰辛。它的政治归属曾经存在争议，其村庄与防御工事也在北方的战争中数次易手。\n\n由于地图仅为示意，且资料对该地区的描述随时间有所不同，本图鉴不给出威伦的精确边界或面积。此条目只描述其大致性格，以及战争留下的痕迹。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "vengerberg": {
+  "summary": {
+   "en": "The capital of Aedirn and the birthplace of the sorceress Yennefer.",
+   "zh": "亚甸首都，女术士叶奈法的出生地。"
+  },
+  "body": {
+   "en": "Vengerberg is the capital of the kingdom of Aedirn and the seat of its kings. Its best-known daughter is Yennefer, who carries the city in her name; in the novels she grew up there before being taken to Aretuza.\n\nWhen Nilfgaard invades Aedirn in 1267 the city is taken along with the rest of the kingdom, and the war leaves it ruined. The games return to Aedirn and its broken crown in *Assassins of Kings*, after King Demavend’s murder.\n\nThe sources give little description of the city itself.",
+   "zh": "温格堡是亚甸王国的首都、历代国王的驻地。它最著名的女儿是叶奈法，她的名字里就带着这座城；小说中，她在被送往艾瑞图萨之前就在这里长大。\n\n1267 年尼弗迦德入侵亚甸，温格堡随全国一同沦陷，在战火中化为废墟。游戏《刺客之王》在德马维国王遇刺后，又回到了亚甸及其破碎的王权。\n\n出处对这座城市本身着墨不多。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt",
+   "tw2"
+  ]
+ },
+ "verden": {
+  "summary": {
+   "en": "A coastal kingdom north of the Yaruga’s mouth, bordering Brokilon, whose king sends Geralt to the dryads.",
+   "zh": "雅鲁加河口以北的沿海王国，与布洛克莱昂接壤，其国王曾派杰洛特出使树精。"
+  },
+  "body": {
+   "en": "Verden lies on the coast north of the mouth of the Yaruga, with Cidaris to the north and the forest of Brokilon on its eastern side. Its quarrels with the dryads over the forest’s edge are an old story.\n\nIn *The Sword of Destiny* King Ervyll of Verden sends Geralt into Brokilon with an ultimatum for Queen Eithné, after the dryads killed Verden’s woodcutters. During the second war, in the novels, Verden passes under Nilfgaard’s control as the Northern defence on the coast collapses.\n\nThe atlas draws Verden as a coastal strip between Cidaris and the Yaruga.",
+   "zh": "维登位于雅鲁加河口以北的海岸，北邻希达里斯，东侧是布洛克莱昂森林。它与树精为森林边缘的争执由来已久。\n\n短篇《命运之剑》中，树精杀死了维登的伐木工，维登国王埃尔维尔（Ervyll）遂派杰洛特带着最后通牒进入布洛克莱昂面见艾思娜女王。小说中，第二次战争期间北方海岸防线崩溃，维登落入尼弗迦德掌控。\n\n本图集将维登绘为希达里斯与雅鲁加河之间的一条沿海地带。"
+  },
+  "sources": [
+   "sword-of-destiny",
+   "saga"
+  ]
+ },
+ "vergen": {
+  "summary": {
+   "en": "A dwarf-built fortress town in Upper Aedirn that defends its freedom against Kaedwen in Assassins of Kings.",
+   "zh": "上亚甸由矮人筑造的要塞城镇，在《刺客之王》中抵抗科德温、捍卫自由。"
+  },
+  "body": {
+   "en": "Vergen is a town in Upper Aedirn built into the rock by dwarves and lived in by humans, dwarves and elves together. In *Assassins of Kings* it becomes the centre of a short-lived free state led by Saskia, called the Dragonslayer, who rallies the people of the valley against King Henselt of Kaedwen after Aedirn’s king is murdered.\n\nThe town is known in the game for its walls and its mixed population, and for the siege that one of the game’s paths leads to. How its fortunes end depends on the player’s choices, and later games say little about it.",
+   "zh": "维尔根是上亚甸的一座城镇，由矮人凿石而建，人类、矮人与精灵共居其中。在《刺客之王》中，它成为一个短命自由邦的中心：亚甸国王遇刺后，被称为“屠龙者”的萨斯奇亚（Saskia）在此号召河谷百姓抵抗科德温国王汉塞特。\n\n这座城镇在游戏中以城墙和多族混居著称，游戏的一条路线还会导向对它的围攻。其最终命运取决于玩家的选择，后续作品对它着墨甚少。"
+  },
+  "sources": [
+   "tw2"
+  ]
+ },
+ "vicovaro": {
+  "summary": {
+   "en": "Vicovaro is a province of the Nilfgaardian Empire in the south, mentioned only in passing, with little recorded.",
+   "zh": "维可瓦罗是尼弗迦德帝国南方的一个省份，资料中仅略有提及，所知甚少。"
+  },
+  "body": {
+   "en": "Vicovaro is a province of the Nilfgaardian Empire, and the atlas places it among the southern provinces. The sources name it only in passing, and little is recorded of its land, its people or its rulers. This entry does not describe its geography, products or customs, which are not known with enough confidence to state.",
+   "zh": "维可瓦罗是尼弗迦德帝国的一个省份，地图将它归入南方诸省。资料中仅略有提及，关于它的土地、居民和统治者几乎没有记载。因此本条目不描述它的地理、物产或风俗，这些内容目前都不足以可靠地陈述。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ]
+ },
+ "vizima": {
+  "summary": {
+   "en": "Vizima is the capital of Temeria and seat of its royal court, a major setting in the first and third games.",
+   "zh": "维吉玛是泰莫利亚的首都与王室宫廷所在地，是第一和第三部游戏的重要场景。"
+  },
+  "body": {
+   "en": "Vizima is the capital of Temeria, the northern kingdom, and the seat of its royal court. The city is a major setting in the first and third games, where it appears as a royal capital with a castle, a city council and a busy population. It is central to the political events of the north, and this entry keeps to the basic facts: the city’s role, the house that rules it and its place in the northern wars. The games show much more detail than this summary attempts to give.",
+   "zh": "维吉玛是北方王国泰莫利亚的首都，也是王室宫廷的所在地。它是第一和第三部游戏的重要场景，以王家都城的面貌出现，有城堡、城市议会与热闹的人口。它与北方的政治事件密切相关。本条目只写基本事实：城市的地位、统治它的王室，以及它在北方战争中的角色。游戏中的细节远比这里所写的更丰富。"
+  },
+  "sources": [
+   "tw1",
+   "tw3"
+  ]
+ },
+ "white-orchard": {
+  "summary": {
+   "en": "White Orchard is a small Temerian town near the border of Velen, and the starting village of The Witcher 3.",
+   "zh": "白果园是靠近威伦边境的一座泰莫利亚小镇，也是《巫师3》的开场村落。"
+  },
+  "body": {
+   "en": "White Orchard is a small town in Temeria, close to the borders of Velen. It is best known as the village where The Witcher 3: Wild Hunt begins, and it is the place where the story first brings Geralt into the troubles of the region.\n\nThe town is a modest rural settlement. Its people live by farming and local trade, and it sits in the uneasy zone between the Temerian crown and the lands affected by the wars.\n\nBeyond its role at the start of the game, little else about its history is recorded with confidence. The entry therefore keeps to its location and its place in the story.",
+   "zh": "白果园是靠近威伦边境的一座泰莫利亚小镇。它以《巫师3：狂猎》的开场村落而闻名，故事正是从这里开始，把杰洛特带入该地区的麻烦之中。\n\n小镇是一个朴素的乡村聚落，居民以务农和本地贸易为生，位于泰莫利亚王室与受战争影响的地区之间的不安定地带。\n\n除了它在游戏开头的作用，其他历史记载很少能够确认，因此本条目仅限于它的位置及其在故事中的地位。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "zerrikania": {
+  "summary": {
+   "en": "Zerrikania is a desert land beyond the Blue Mountains, with a culture distinct from the northern kingdoms and little recorded politics.",
+   "zh": "泽瑞坎尼亚是蓝山以东的沙漠之地，文化与北方诸国不同，政治记载稀少。"
+  },
+  "body": {
+   "en": "Zerrikania is a desert land in the east of the Continent, lying beyond the Blue Mountains. Its people and their customs differ from those of the northern kingdoms, and the sources describe it as a distant realm with a distinct culture. Contact with the west is limited in the stories, so little of its politics or geography is recorded here. This entry keeps to what the atlas grouping and the sources support, and leaves out rulers, cities and customs that cannot be confirmed.",
+   "zh": "泽瑞坎尼亚是大陆东部的沙漠之地，位于蓝山以东。它的人民与风俗和北方诸国大不相同，原作将其描写为一个遥远、有独特文化的国度。故事中它与西方的往来有限，因此关于其政治与地理，记载不多。本条目只保留图集分组和原作能支持的内容，不写无法确认的统治者、城市与习俗。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "witcher-wiki"
+  ]
+ }
+}

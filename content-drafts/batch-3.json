@@ -1,0 +1,359 @@
+{
+ "etolia": {
+  "summary": {
+   "en": "Etolia is one of the Nilfgaardian Empire’s southern provinces; the sources mention it only in passing.",
+   "zh": "伊托利亚是尼弗迦德帝国的南方省份之一，原作仅顺带提及。"
+  },
+  "body": {
+   "en": "Etolia is one of the provinces of the Nilfgaardian Empire and belongs to the southern provinces grouped in this atlas. It appears in the sources only in passing, as part of the imperial map rather than as a setting in its own right. Little is recorded about its towns, its rulers or its landscape, and this entry does not fill those gaps with guesses. Anyone reading about the empire’s southern provinces should treat Etolia as a name on the map, with its place in imperial politics known only in outline.",
+   "zh": "伊托利亚是尼弗迦德帝国的省份之一，在本图集中归入帝国南部诸省。它在原作与游戏中只是顺带提及，作为帝国版图的一部分出现，而非独立的故事舞台。关于它的城镇、统治者与地貌，现有记载极少，本条目不做补充，以免凭空推测。"
+  },
+  "sources": [
+   "saga",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "Any specific scene or event in which Etolia is named",
+   "Its rulers, towns, population and landscape"
+  ]
+ },
+ "blue-mountains": {
+  "summary": {
+   "en": "The Blue Mountains form a long range in the east of the Continent, a boundary between the western realms and the lands beyond.",
+   "zh": "蓝山是大陆东部的长山脉，划分西方诸国与山外之地。"
+  },
+  "body": {
+   "en": "The Blue Mountains form a long range in the east of the Continent, marking a boundary between the western realms and the lands beyond. In this atlas they are the gateway to the east, and the territories past them, such as Zerrikania, are grouped under the same heading. The atlas map is approximate, so the range’s exact course, passes and peaks are not described. In the sources the mountains are mostly a distant frontier rather than a place the story spends much time in, and this entry keeps to that.",
+   "zh": "蓝山是大陆东部的一道长山脉，是西方诸国与山外之地之间的界线。本图集把它当作通往东方的门户，越过山脉的地区（如泽瑞坎尼亚）也归于同一组。由于地图只是示意，本条目不描述山脉的确切走向、山口和峰顶。在原作中，蓝山更多是遥远的边界，而不是故事长期停留的场所。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "The exact course, passes and peaks of the range",
+   "Which realms border the range on each side"
+  ]
+ },
+ "zerrikania": {
+  "summary": {
+   "en": "Zerrikania is a desert land beyond the Blue Mountains, with a culture distinct from the northern kingdoms and little recorded politics.",
+   "zh": "泽瑞坎尼亚是蓝山以东的沙漠之地，文化与北方诸国不同，政治记载稀少。"
+  },
+  "body": {
+   "en": "Zerrikania is a desert land in the east of the Continent, lying beyond the Blue Mountains. Its people and their customs differ from those of the northern kingdoms, and the sources describe it as a distant realm with a distinct culture. Contact with the west is limited in the stories, so little of its politics or geography is recorded here. This entry keeps to what the atlas grouping and the sources support, and leaves out rulers, cities and customs that cannot be confirmed.",
+   "zh": "泽瑞坎尼亚是大陆东部的沙漠之地，位于蓝山以东。它的人民与风俗和北方诸国大不相同，原作将其描写为一个遥远、有独特文化的国度。故事中它与西方的往来有限，因此关于其政治与地理，记载不多。本条目只保留图集分组和原作能支持的内容，不写无法确认的统治者、城市与习俗。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "Its rulers, the title of its leader, and its cities",
+   "Specific customs attributed to its people"
+  ]
+ },
+ "beyond-the-mountains": {
+  "summary": {
+   "en": "The atlas’s grouping for the eastern lands past the Blue Mountains that are not named separately on the map.",
+   "zh": "图集对蓝山以东未在地图上单独命名地区的分组。"
+  },
+  "body": {
+   "en": "Lands beyond the Blue Mountains is the atlas’s grouping for the eastern territories that lie past the range and are not named separately on the map. Their extent, peoples and rulers are not described in the sources in any detail. The entry exists so that readers can place the eastern lands behind the mountains, while the separate entries for the Blue Mountains and Zerrikania cover the parts that are named. Nothing beyond the atlas’s grouping is claimed here.",
+   "zh": "蓝山以东诸地是图集为越过山脉的东部领土设立的分组，这些地区在地图上没有单独命名。原作对其范围、民族与统治者都没有详细描写。本条目只是让读者知道山脉以东还有哪些土地；有名字的地区见蓝山与泽瑞坎尼亚两条。除图集分组外，这里不做其他断言。"
+  },
+  "sources": [
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "Its extent, its peoples and its rulers"
+  ]
+ },
+ "great-sea": {
+  "summary": {
+   "en": "The Great Sea is the ocean on whose waters the Skellige Isles lie, listed in the atlas among the waters.",
+   "zh": "大海是史凯利杰群岛所在的海洋，图集将其列为水域。"
+  },
+  "body": {
+   "en": "The Great Sea is the large ocean on whose waters the Skellige Isles lie. The atlas lists it among the waters rather than as a realm with rulers. Its exact extent and its shape are not described on the approximate map. In the sources it is mainly the open water that carries ships between the islands and the Continent’s coastal towns, and it is the setting for much of Skellige’s seafaring life.",
+   "zh": "大海是一片广阔的海洋，史凯利杰群岛就位于其水域之中。本图集将它列为水域，而非拥有统治者的王国。地图只是示意，它的确切范围与轮廓没有标出。在原作中，它主要是往来于群岛与大陆沿海城镇之间的航路，也是史凯利杰航海生活的背景。"
+  },
+  "sources": [
+   "tw3"
+  ],
+  "uncertain": [
+   "Its exact extent and shoreline",
+   "Its position relative to the Continent’s other coasts"
+  ]
+ },
+ "lake-vizima": {
+  "summary": {
+   "en": "Lake Vizima is a lake near Vizima, the Temerian capital, listed by the atlas among the waters.",
+   "zh": "维兹玛湖是位于泰莫利亚首都维吉玛附近的湖泊。"
+  },
+  "body": {
+   "en": "Lake Vizima is a lake near Vizima, the capital of Temeria, and the atlas lists it among the waters. Its shores, size and the uses people make of it are not detailed in the sources, and the approximate map does not give its exact outline. The lake’s link to Vizima is the main thing this entry can say with confidence, along with the fact that it is a named water feature of the Temerian heartland. Anything about its fish, ferries or legends has been left out.",
+   "zh": "维兹玛湖是位于泰莫利亚首都维吉玛附近的湖泊，本图集将其归入水域。原作中对其岸线、大小与用途描写有限，地图也只给出近似轮廓。本条目能确认的主要是它与维吉玛的位置关系，以及它是泰莫利亚腹地一处有名字的水域。关于湖中的鱼、渡船或传说，本条目都未写入。"
+  },
+  "sources": [
+   "tw1",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "Its size, its shoreline and its exact distance from Vizima",
+   "Fish, ferries, legends or other uses of the lake"
+  ]
+ },
+ "loc-eskalott": {
+  "summary": {
+   "en": "Loc Eskalott is a lake named in the sources, listed in the atlas among the waters; its details are largely unrecorded.",
+   "zh": "艾斯卡洛特湖是原作中提到的湖泊，图集将其列为水域，细节记载很少。"
+  },
+  "body": {
+   "en": "Loc Eskalott is a lake named in the sources and listed by the atlas among the waters. Its location, size and shores are not described in detail in the games or the novels, and the approximate map does not fix its outline. The name follows the pattern of other lake names in the sources, and that is about the most that can be said with confidence. This entry does not describe its surroundings, its history or any events set on its shores, since those are not established here.",
+   "zh": "艾斯卡洛特湖是原作中提到的一处湖泊，本图集将其归入水域。原作对它的位置、大小与岸线描写不多，地图也未确定其轮廓。它的名字与原作中其他湖泊名的构成方式相似，这是可以确认的主要内容。本条目不描写周围环境、历史或发生在湖畔的事件，因为这些在此无从确认。"
+  },
+  "sources": [
+   "tw2",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "Its location, size and shoreline",
+   "Its history and any events set on its shores",
+   "The meaning of its name"
+  ]
+ },
+ "novigrad-city": {
+  "summary": {
+   "en": "Novigrad is the great port and main city of the Free City of Novigrad, run by its own council rather than a king.",
+   "zh": "诺维格瑞是诺维格瑞自由市的主要城市与大港口，由议会而非国王管理。"
+  },
+  "body": {
+   "en": "Novigrad is the main city of the Free City of Novigrad and one of the great ports of the Northern Kingdoms. It stands on the Pontar river near its mouth. The city is not ruled by a king; it is run by its own council, and the Church of the Eternal Fire holds great influence there. Its trade draws merchants from many lands, and its crowded streets hold a mixed population of humans and other races, which has led to tension over non-humans. Novigrad is one of the largest and most important settings in the games.",
+   "zh": "诺维格瑞是诺维格瑞自由市的主要城市，也是北方诸国的大港口之一，位于庞特河近河口处。这里不由国王统治，而是由本城的议会管理，永恒之火教会在城中有很大影响力。城市商业繁荣，来自各地的商人云集，街巷中有人类和其他种族混居，非人种族因此常有摩擦。诺维格瑞是游戏中最重要的场景之一。"
+  },
+  "sources": [
+   "tw3",
+   "saga"
+  ],
+  "uncertain": [
+   "The exact structure of the council and the roles of the guilds",
+   "Specific events in the city’s history"
+  ]
+ },
+ "oxenfurt": {
+  "summary": {
+   "en": "Oxenfurt is a Redanian city best known for its university, the Oxenfurt Academy, a centre of learning in the northern lands.",
+   "zh": "奥克森福特是雷德尼亚的城市，以奥克森福特学院这一北方学术中心闻名。"
+  },
+  "body": {
+   "en": "Oxenfurt is a city in Redania, best known for its university, the Oxenfurt Academy, which draws scholars, students and bards from across the Continent. The academy is one of the most respected centres of learning in the northern lands, and the city has a reputation for lectures, libraries and a lively student life. Oxenfurt’s surroundings are part of the Hearts of Stone story, which takes the player through the area near the city and Novigrad. The city’s importance comes mainly from the academy.",
+   "zh": "奥克森福特是雷德尼亚的一座城市，以奥克森福特学院闻名。学院吸引着来自大陆各地的学者、学生与吟游诗人，是北方地区最受推崇的学术中心之一，城中有讲座、图书馆和热闹的学生生活。城市周边是《石之心》资料片的故事区域，该区域靠近诺维格瑞。城市的重要性主要来自学院。"
+  },
+  "sources": [
+   "tw3",
+   "tw3-hos"
+  ],
+  "uncertain": [
+   "The academy’s curriculum and internal organisation",
+   "The city’s population and its ruling arrangements"
+  ]
+ },
+ "tretogor": {
+  "summary": {
+   "en": "Tretogor is a city in Redania, generally regarded as the seat of the Redanian crown and court.",
+   "zh": "崔托格是雷德尼亚的城市，通常被视为雷德尼亚王室与宫廷所在地。"
+  },
+  "body": {
+   "en": "Tretogor is a city in Redania, generally regarded as the seat of the Redanian crown. In the games it is associated with the court, and it is a place where the Redanian government is seen at work. The atlas places it within the Redanian realm alongside Oxenfurt and Gors Velen. Most details of its streets, its population and its history are not recorded in the sources used here, so this entry keeps to what is stated. The city’s place in the wider politics of Redania is best read in the games.",
+   "zh": "崔托格是雷德尼亚的一座城市，通常被视为雷德尼亚王室的所在地。它在游戏中与王权和宫廷联系在一起，是人们看到雷德尼亚政府运作的地方。本图集把它归入雷德尼亚，与奥克森福特和戈尔斯·维伦并列。城中街道、人口与历史的细节，本条目所用资料中未有记载，因此只写可以确认的部分。"
+  },
+  "sources": [
+   "tw3"
+  ],
+  "uncertain": [
+   "Its exact status as capital or seat in the novels compared with the games",
+   "Its streets, population and history"
+  ]
+ },
+ "gors-velen": {
+  "summary": {
+   "en": "Gors Velen is a city the atlas lists in Redania, linked by name to the nearby region of Velen.",
+   "zh": "戈尔斯·维伦是图集列为雷德尼亚的城市，名字与附近的维伦地区相连。"
+  },
+  "body": {
+   "en": "Gors Velen is a city that the atlas lists in Redania. Its name links it with the nearby region of Velen, and the games set it in the land around that region. Beyond its location and its name, the sources recorded here say little about its history, population or government, and this entry does not assign it a ruler or describe its economy. Readers who want more about the surrounding land should look at the entry for Velen instead.",
+   "zh": "戈尔斯·维伦是图集列为雷德尼亚的一座城市。它的名字与附近的维伦地区相连，游戏把它设在该地区周边的土地上。除了位置与名字，本条目所用资料对其历史、人口与政府记载很少，也不为它指定统治者或描述经济。想了解周边土地，请参阅威伦条目。"
+  },
+  "sources": [
+   "tw3"
+  ],
+  "uncertain": [
+   "Its allegiance and status, since the atlas groups it under Redania",
+   "Its history, population, ruler and economy"
+  ]
+ },
+ "aretuza": {
+  "summary": {
+   "en": "Aretuza is the sorceresses’ school on Thanedd island, a centre of the Lodge’s power and the site of the Thanedd coup.",
+   "zh": "艾瑞图萨是萨内德岛上的女术士学院，是术士团力量的中心，也是萨内德政变的发生地。"
+  },
+  "body": {
+   "en": "Aretuza is the school of sorceresses on the island of Thanedd, where the Lodge of Sorceresses trained women in magic. Its students and teachers include some of the best-known sorceresses of the Continent, and the school was a centre of the Lodge’s power. The island and its school were the scene of the Thanedd coup, in which many sorceresses and their supporters were killed or scattered. That event is among the most important parts of the school’s history. Details of its daily life are not recorded in the sources used here.",
+   "zh": "艾瑞图萨是萨内德岛上的女术士学院，女术士团在此培养施法者。这里培养出不少大陆知名的术士，是女术士团力量的中心之一。岛上的学院也是萨内德政变的发生地，许多女术士及其支持者在那次事件中被杀或四散，这是学院历史上最重要的一段。学院的日常生活细节，本条目所用资料中未有记载。"
+  },
+  "sources": [
+   "tw3",
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "The school’s daily life and curriculum",
+   "The exact number of people killed in the coup"
+  ]
+ },
+ "lan-exeter": {
+  "summary": {
+   "en": "Lan Exeter is a city in Kovir, one of the Kovir and Poviss realm’s cities; the sources say little about it.",
+   "zh": "兰·埃克塞特是科维尔的城市之一，原作对其记载很少。"
+  },
+  "body": {
+   "en": "Lan Exeter is a city in Kovir, the realm the atlas groups with Poviss in the northern kingdoms. Kovir is an established realm of the north, and Lan Exeter is one of its named cities. The sources say little more about the city itself, such as its population, its rulers or its streets, so those details are left out here. This entry is kept short to avoid inventing a history that is not recorded, and readers should treat its place on the map as the only firm fact.",
+   "zh": "兰·埃克塞特是科维尔的一座城市，图集将科维尔与波维斯归为北方诸国中的同一组。科维尔是北方的一个既定王国，兰·埃克塞特是其中有名字的城市之一。关于这座城市本身，如人口、统治者与街道，资料中记载很少，因此本条目不做补充，以免虚构历史。读者应当把它在地图上的位置视为唯一确定的事实。"
+  },
+  "sources": [
+   "witcher-wiki",
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "The specific source passage that names Lan Exeter",
+   "Its population, rulers and streets",
+   "Any craft, industry or trade it is known for"
+  ]
+ },
+ "pont-vanis": {
+  "summary": {
+   "en": "Pont Vanis is a city in Kovir whose name suggests a crossing, though its layout and history are little recorded.",
+   "zh": "庞特·瓦尼斯是科维尔的城市，名字暗示渡口，但布局与历史记载很少。"
+  },
+  "body": {
+   "en": "Pont Vanis is a city in Kovir, listed by the atlas among the cities of the Kovir and Poviss realm. Its name includes the word pont, meaning bridge, which suggests a crossing, but the sources do not confirm one. The city’s layout, its history and its population are little recorded, and the entry does not supply them. What can be said with confidence is its place in Kovir and the name itself, and nothing more is claimed here.",
+   "zh": "庞特·瓦尼斯是科维尔的一座城市，图集将其列为科维尔与波维斯的城镇之一。名字中的“庞特”意为桥，暗示这里有一处渡口或桥梁，但原作并未确认。关于它的布局、历史与人口，资料记载很少，本条目不做补充。能确认的只有它在科维尔的位置与名字，此外不作断言。"
+  },
+  "sources": [
+   "witcher-wiki",
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "Whether a bridge or crossing is actually recorded at the city",
+   "Its layout, history, population and rulers"
+  ]
+ },
+ "ard-carraigh": {
+  "summary": {
+   "en": "Ard Carraigh is the principal city of Kaedwen, the mountainous kingdom that is home to the witchers’ fortress.",
+   "zh": "阿德·卡瑞是科德温的主要城市，这座山地王国境内有猎魔人的堡垒。"
+  },
+  "body": {
+   "en": "Ard Carraigh is the principal city of Kaedwen, a mountainous kingdom in the north of the Continent. Kaedwen is known for its highlands and forested mountains, and the city is the main seat of its government in the sources. The kingdom is also home to Kaer Morhen, the witchers’ fortress, which lies in its mountains. The sources give the city a central place in the kingdom’s affairs, but its court, population and history are not recorded in detail, so those are left out.",
+   "zh": "阿德·卡瑞是科德温的主要城市，科德温是大陆北部的山地王国。这里以高地与林木茂密的山地著称，据原作所述，这座城市也是王国政府的主要所在。王国境内的群山之中，还有猎魔人的堡垒凯尔·莫罕。原作赋予这座城市王国事务的中心地位，但宫廷、人口与历史的细节记载不多，本条目不做补充。"
+  },
+  "sources": [
+   "tw1",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "Whether it is the formal capital in every source",
+   "Its court, population and history"
+  ]
+ },
+ "ban-ard": {
+  "summary": {
+   "en": "Ban Ard is a town in Kaedwen, the mountainous kingdom whose principal city is Ard Carraigh; few details are recorded.",
+   "zh": "班·阿德是科德温的城镇，科德温是以阿德·卡瑞为主城的山地王国，细节记载很少。"
+  },
+  "body": {
+   "en": "Ban Ard is a town in Kaedwen, the mountainous kingdom in the north whose principal city is Ard Carraigh. The atlas places it in Kaedwen, and the sources name it as one of the realm’s settlements. Its size, population and any role in the kingdom’s government or wars are not recorded here, so the entry does not describe them. Readers who want to know about Kaedwen as a whole should start with the entry for its main city and the fortress of Kaer Morhen in its mountains.",
+   "zh": "班·阿德是科德温的一座城镇，科德温是北方的山地王国，主城为阿德·卡瑞。图集将其归于科德温，原作也将其列为该王国的聚落之一。它的规模、人口，以及在王国政府或战争中的角色，本条目所用资料未有记载，因此不作描述。想了解科德温整体，请参阅阿德·卡瑞与凯尔·莫罕两条。"
+  },
+  "sources": [
+   "witcher-wiki",
+   "tw1"
+  ],
+  "uncertain": [
+   "Which game or novel names it, and in what context",
+   "Any events set in the town"
+  ]
+ },
+ "kaer-morhen": {
+  "summary": {
+   "en": "Kaer Morhen is the mountain fortress in Kaedwen where witchers trained, and where Geralt was trained.",
+   "zh": "凯尔·莫罕是科德温山中的堡垒，猎魔人在此接受训练，杰洛特也在此受训。"
+  },
+  "body": {
+   "en": "Kaer Morhen is the fortress of the witchers, set high in the mountains of Kaedwen. It was the place where young witchers were trained, and the stronghold to which witchers returned between their journeys. The fortress has been the home of a small community of witchers rather than of a court. In the games, Geralt’s own training and his return to the fortress are part of the story, and the place is tied closely to the Wolf School and its history.",
+   "zh": "凯尔·莫罕是猎魔人的堡垒，坐落在科德温的高山之中。这里是培养年轻猎魔人的地方，也是猎魔人游历之间返回的据点。它更像是一小群猎魔人的家，而非宫廷。在游戏中，杰洛特的训练与他重返此地是故事的一部分，这里与狼之学派及其历史联系紧密。"
+  },
+  "sources": [
+   "tw1",
+   "tw3"
+  ],
+  "uncertain": [
+   "The exact number of witchers living there at any one time",
+   "The detailed layout of the fortress"
+  ]
+ },
+ "vengerberg": {
+  "summary": {
+   "en": "Vengerberg is a major city of Aedirn, a northern kingdom, linked in the sources to the Aedirnian court.",
+   "zh": "温格堡是北方王国亚甸的大城，原作将其与亚甸宫廷联系在一起。"
+  },
+  "body": {
+   "en": "Vengerberg is a major city of Aedirn, a northern kingdom that appears in the wars and politics of the games. The sources connect the city with the Aedirnian court, which gives it a central place in that realm. Its walls, streets and population are not described in the sources used here, so this entry does not describe them. The city’s role is best read alongside the entries for Aedirn and Vergen, which set out its wider context.",
+   "zh": "温格堡是北方王国亚甸的一座大城，亚甸在游戏的战争与政治中有重要角色。原作将这座城市与亚甸宫廷联系在一起，使其在该王国中占据核心位置。城墙、街道与人口，本条目所用资料中未有记载，因此不作描述。想了解它的整体背景，可参阅亚甸与维尔根两条。"
+  },
+  "sources": [
+   "tw2",
+   "thronebreaker"
+  ],
+  "uncertain": [
+   "Whether it is Aedirn’s formal capital",
+   "Its walls, streets and population"
+  ]
+ },
+ "vergen": {
+  "summary": {
+   "en": "Vergen is a town in Aedirn that appears in the second game, set in a northern kingdom caught up in local troubles.",
+   "zh": "维尔根是亚甸的城镇，出现在第二部游戏中，这片北方王国深陷地方纷争。"
+  },
+  "body": {
+   "en": "Vergen is a town in Aedirn, the northern kingdom whose wider region is the setting of the second Witcher game. The sources describe it as a settlement caught up in the troubles of Aedirn and its neighbours, rather than as one of the realm’s great cities. Its population, its layout and its rulers are not recorded here, and the events that take place there in the game are left out of this summary because they are not needed to place it on the atlas.",
+   "zh": "维尔根是亚甸的一座城镇，亚甸是北方的王国。第二部游戏的故事即发生在这一带。原作将它描写为卷入亚甸与邻国纷争的聚落，而非王国的大城市。城镇的人口、布局与统治者未有记载，游戏中在此发生的事件也不在本条目中列出，因为它们对于确定其在图集中的位置并非必要。"
+  },
+  "sources": [
+   "tw2",
+   "thronebreaker"
+  ],
+  "uncertain": [
+   "Its population, layout and rulers",
+   "Its exact relationship to the main cities of Aedirn"
+  ]
+ },
+ "vizima": {
+  "summary": {
+   "en": "Vizima is the capital of Temeria and seat of its royal court, a major setting in the first and third games.",
+   "zh": "维吉玛是泰莫利亚的首都与王室宫廷所在地，是第一和第三部游戏的重要场景。"
+  },
+  "body": {
+   "en": "Vizima is the capital of Temeria, the northern kingdom, and the seat of its royal court. The city is a major setting in the first and third games, where it appears as a royal capital with a castle, a city council and a busy population. It is central to the political events of the north, and this entry keeps to the basic facts: the city’s role, the house that rules it and its place in the northern wars. The games show much more detail than this summary attempts to give.",
+   "zh": "维吉玛是北方王国泰莫利亚的首都，也是王室宫廷的所在地。它是第一和第三部游戏的重要场景，以王家都城的面貌出现，有城堡、城市议会与热闹的人口。它与北方的政治事件密切相关。本条目只写基本事实：城市的地位、统治它的王室，以及它在北方战争中的角色。游戏中的细节远比这里所写的更丰富。"
+  },
+  "sources": [
+   "tw1",
+   "tw3"
+  ],
+  "uncertain": [
+   "Which ruler holds Vizima in each game, and after the wars",
+   "Specific dates of events in the city"
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "northern-kingdoms": [
+  "exact borders between the northern kingdoms at any given date",
+  "which ruler held which throne after the Northern Wars"
+ ],
+ "skellige": [
+  "the number and names of the clans",
+  "the exact political structure of the archipelago"
+ ],
+ "imperial-north": [
+  "the internal administration of each province",
+  "the exact status of Toussaint relative to the empire"
+ ],
+ "imperial-south": [
+  "the rulers and economies of the minor southern provinces"
+ ],
+ "east": [
+  "the exact extent of the eastern lands",
+  "the rulers and cities beyond the Blue Mountains"
+ ],
+ "kovir": [
+  "the borders of Poviss",
+  "the rulers of Poviss",
+  "the precise relationship between Kovir and Poviss"
+ ],
+ "hengfors-league": [
+  "its members",
+  "its rulers or governing institutions",
+  "its exact extent"
+ ],
+ "redania": [
+  "the precise borders of Redania in each source",
+  "the dates of Radovid V’s reign"
+ ],
+ "novigrad": [
+  "the exact population of the city",
+  "the internal offices and their holders"
+ ],
+ "kaedwen": [
+  "the names of Kaedwen’s rulers at different times",
+  "the internal government of the kingdom"
+ ],
+ "temeria": [
+  "the exact borders of Temeria",
+  "the dates of its rulers"
+ ],
+ "velen": [
+  "the exact borders of Velen",
+  "its political status over time"
+ ],
+ "mahakam": [
+  "the internal rule of Mahakam",
+  "the names of its leaders"
+ ],
+ "cidaris": [
+  "the government of Cidaris",
+  "the exact borders of the land",
+  "the rulers of Cidaris"
+ ],
+ "ard-skellig": [
+  "Rulers and specific historical events of Ard Skellig",
+  "Exact size of the island"
+ ],
+ "an-skellig": [
+  "Settlements, rulers and history of An Skellig",
+  "Exact position and size"
+ ],
+ "spikeroog": [
+  "Settlements, rulers and history of Spikeroog",
+  "Size and exact position within the group"
+ ],
+ "undvik": [
+  "Settlements, rulers and history of Undvik",
+  "Size, landscape and exact position"
+ ],
+ "faroe": [
+  "Settlements, rulers and history of Faroe",
+  "Size, landscape and exact position"
+ ],
+ "hindarsfjall": [
+  "Landscape, settlements, rulers and history of Hindarsfjall",
+  "Size and exact position"
+ ],
+ "ebbing": [
+  "Geography, products and customs of Ebbing",
+  "Rulers of Ebbing"
+ ],
+ "metinna": [
+  "Geography, products and customs of Metinna",
+  "Rulers of Metinna"
+ ],
+ "mag-turga": [
+  "Geography, products and customs of Mag Turga",
+  "Rulers of Mag Turga"
+ ],
+ "maecht": [
+  "Geography, products and customs of Maecht",
+  "Rulers of Maecht"
+ ],
+ "nazair": [
+  "Geography, products and customs of Nazair",
+  "Rulers of Nazair"
+ ],
+ "geso": [
+  "Geography, products and customs of Geso",
+  "Rulers of Geso"
+ ],
+ "nilfgaard": [
+  "Population, customs and geography of Nilfgaard"
+ ],
+ "vicovaro": [
+  "Geography, products and customs of Vicovaro",
+  "Rulers of Vicovaro"
+ ],
+ "gemmera": [
+  "Geography, products and customs of Gemmera",
+  "Rulers of Gemmera"
+ ],
+ "etolia": [
+  "Any specific scene or event in which Etolia is named",
+  "Its rulers, towns, population and landscape"
+ ],
+ "blue-mountains": [
+  "The exact course, passes and peaks of the range",
+  "Which realms border the range on each side"
+ ],
+ "zerrikania": [
+  "Its rulers, the title of its leader, and its cities",
+  "Specific customs attributed to its people"
+ ],
+ "beyond-the-mountains": [
+  "Its extent, its peoples and its rulers"
+ ],
+ "great-sea": [
+  "Its exact extent and shoreline",
+  "Its position relative to the Continent’s other coasts"
+ ],
+ "lake-vizima": [
+  "Its size, its shoreline and its exact distance from Vizima",
+  "Fish, ferries, legends or other uses of the lake"
+ ],
+ "novigrad-city": [
+  "The exact structure of the council and the roles of the guilds",
+  "Specific events in the city’s history"
+ ],
+ "oxenfurt": [
+  "The academy’s curriculum and internal organisation",
+  "The city’s population and its ruling arrangements"
+ ],
+ "tretogor": [
+  "Its exact status as capital or seat in the novels compared with the games",
+  "Its streets, population and history"
+ ],
+ "lan-exeter": [
+  "The specific source passage that names Lan Exeter",
+  "Its population, rulers and streets",
+  "Any craft, industry or trade it is known for"
+ ],
+ "pont-vanis": [
+  "Whether a bridge or crossing is actually recorded at the city",
+  "Its layout, history, population and rulers"
+ ],
+ "kaer-morhen": [
+  "The exact number of witchers living there at any one time",
+  "The detailed layout of the fortress"
+ ],
+ "vizima": [
+  "Which ruler holds Vizima in each game, and after the wars",
+  "Specific dates of events in the city"
+ ],
+ "maribor": [
+  "Its walls, rulers and trade.",
+  "Its specific role in the wars."
+ ],
+ "white-orchard": [
+  "Its population and history before the game.",
+  "The names of its local rulers or officials."
+ ],
+ "flotsam": [
+  "Its government and population.",
+  "Events in the town beyond the game."
+ ],
+ "cidaris-city": [
+  "Its buildings and districts.",
+  "The names of its rulers and events."
+ ],
+ "brugge-city": [
+  "Its buildings and population.",
+  "The names of its lords."
+ ],
+ "city-of-golden-towers": [
+  "The names of the emperors.",
+  "The details of the city’s streets and court institutions."
+ ]
+}

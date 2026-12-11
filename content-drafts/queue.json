@@ -1,0 +1,551 @@
+[
+ [
+  {
+   "id": "northern-kingdoms",
+   "en": "The Northern Kingdoms",
+   "zh": "北方诸国",
+   "type": "macro-region"
+  },
+  {
+   "id": "skellige",
+   "en": "The Skellige Isles",
+   "zh": "史凯利杰群岛",
+   "type": "macro-region"
+  },
+  {
+   "id": "imperial-north",
+   "en": "Imperial provinces north of the Amell",
+   "zh": "阿梅尔山以北的帝国诸省",
+   "type": "macro-region"
+  },
+  {
+   "id": "imperial-south",
+   "en": "Nilfgaard and the southern provinces",
+   "zh": "尼弗迦德本土与南方诸省",
+   "type": "macro-region"
+  },
+  {
+   "id": "east",
+   "en": "The Blue Mountains and the east",
+   "zh": "蓝山与东方",
+   "type": "macro-region"
+  },
+  {
+   "id": "kovir",
+   "en": "Kovir and Poviss",
+   "zh": "科维尔与波维斯",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "hengfors-league",
+   "en": "Hengfors League",
+   "zh": "亨佛斯联盟",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "redania",
+   "en": "Redania",
+   "zh": "瑞达尼亚",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "novigrad",
+   "en": "Free City of Novigrad",
+   "zh": "诺维格瑞自由市",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "thanedd",
+   "en": "Thanedd",
+   "zh": "萨内德岛",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "kaedwen",
+   "en": "Kaedwen",
+   "zh": "科德温",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "aedirn",
+   "en": "Aedirn",
+   "zh": "亚甸",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "dol-blathanna",
+   "en": "Dol Blathanna",
+   "zh": "多尔·布雷坦纳",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "temeria",
+   "en": "Temeria",
+   "zh": "泰莫利亚",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "velen",
+   "en": "Velen",
+   "zh": "威伦",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "mahakam",
+   "en": "Mahakam",
+   "zh": "玛哈坎",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "lyria-and-rivia",
+   "en": "Lyria and Rivia",
+   "zh": "莉瑞亚与利维亚",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "kerack",
+   "en": "Kerack",
+   "zh": "克拉克",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "cidaris",
+   "en": "Cidaris",
+   "zh": "希达里斯",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "verden",
+   "en": "Verden",
+   "zh": "维登",
+   "type": "region",
+   "group": "northern-kingdoms"
+  }
+ ],
+ [
+  {
+   "id": "brugge",
+   "en": "Brugge",
+   "zh": "布鲁格",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "brokilon",
+   "en": "Brokilon",
+   "zh": "布洛克莱昂",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "sodden",
+   "en": "Sodden",
+   "zh": "索登",
+   "type": "region",
+   "group": "northern-kingdoms"
+  },
+  {
+   "id": "ard-skellig",
+   "en": "Ard Skellig",
+   "zh": "大史凯利杰岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "an-skellig",
+   "en": "An Skellig",
+   "zh": "安·史凯利杰岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "spikeroog",
+   "en": "Spikeroog",
+   "zh": "斯派克罗格岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "undvik",
+   "en": "Undvik",
+   "zh": "恩德维克岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "faroe",
+   "en": "Faroe",
+   "zh": "法罗岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "hindarsfjall",
+   "en": "Hindarsfjall",
+   "zh": "欣达斯菲尔岛",
+   "type": "region",
+   "group": "skellige"
+  },
+  {
+   "id": "cintra",
+   "en": "Cintra",
+   "zh": "辛特拉",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "ebbing",
+   "en": "Ebbing",
+   "zh": "艾宾",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "metinna",
+   "en": "Metinna",
+   "zh": "梅特纳",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "mag-turga",
+   "en": "Mag Turga",
+   "zh": "玛格图尔加",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "maecht",
+   "en": "Maecht",
+   "zh": "梅克特",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "nazair",
+   "en": "Nazair",
+   "zh": "纳扎尔",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "geso",
+   "en": "Geso",
+   "zh": "格索",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "toussaint",
+   "en": "Toussaint",
+   "zh": "陶森特",
+   "type": "region",
+   "group": "imperial-north"
+  },
+  {
+   "id": "nilfgaard",
+   "en": "Nilfgaard",
+   "zh": "尼弗迦德",
+   "type": "region",
+   "group": "imperial-south"
+  },
+  {
+   "id": "vicovaro",
+   "en": "Vicovaro",
+   "zh": "维可瓦罗",
+   "type": "region",
+   "group": "imperial-south"
+  },
+  {
+   "id": "gemmera",
+   "en": "Gemmera",
+   "zh": "杰玛拉",
+   "type": "region",
+   "group": "imperial-south"
+  }
+ ],
+ [
+  {
+   "id": "etolia",
+   "en": "Etolia",
+   "zh": "伊托利亚",
+   "type": "region",
+   "group": "imperial-south"
+  },
+  {
+   "id": "blue-mountains",
+   "en": "Blue Mountains",
+   "zh": "蓝山",
+   "type": "region",
+   "group": "east"
+  },
+  {
+   "id": "zerrikania",
+   "en": "Zerrikania",
+   "zh": "泽瑞坎尼亚",
+   "type": "region",
+   "group": "east"
+  },
+  {
+   "id": "beyond-the-mountains",
+   "en": "Lands beyond the Blue Mountains",
+   "zh": "蓝山以东诸地",
+   "type": "region",
+   "group": "east"
+  },
+  {
+   "id": "great-sea",
+   "en": "Great Sea",
+   "zh": "大海",
+   "type": "sea",
+   "group": "waters"
+  },
+  {
+   "id": "lake-vizima",
+   "en": "Lake Vizima",
+   "zh": "维兹玛湖",
+   "type": "sea",
+   "group": "waters"
+  },
+  {
+   "id": "loc-eskalott",
+   "en": "Loc Eskalott",
+   "zh": "艾斯卡洛特湖",
+   "type": "sea",
+   "group": "waters"
+  },
+  {
+   "id": "novigrad-city",
+   "en": "Novigrad",
+   "zh": "诺维格瑞",
+   "type": "metropolis",
+   "region": "novigrad"
+  },
+  {
+   "id": "oxenfurt",
+   "en": "Oxenfurt",
+   "zh": "奥克森福特",
+   "type": "city",
+   "region": "redania"
+  },
+  {
+   "id": "tretogor",
+   "en": "Tretogor",
+   "zh": "崔托格",
+   "type": "city",
+   "region": "redania"
+  },
+  {
+   "id": "gors-velen",
+   "en": "Gors Velen",
+   "zh": "戈尔斯·维伦",
+   "type": "city",
+   "region": "redania"
+  },
+  {
+   "id": "aretuza",
+   "en": "Aretuza",
+   "zh": "艾瑞图萨",
+   "type": "landmark",
+   "region": "thanedd"
+  },
+  {
+   "id": "lan-exeter",
+   "en": "Lan Exeter",
+   "zh": "兰·埃克塞特",
+   "type": "city",
+   "region": "kovir"
+  },
+  {
+   "id": "pont-vanis",
+   "en": "Pont Vanis",
+   "zh": "庞特·瓦尼斯",
+   "type": "city",
+   "region": "kovir"
+  },
+  {
+   "id": "ard-carraigh",
+   "en": "Ard Carraigh",
+   "zh": "阿德·卡瑞",
+   "type": "city",
+   "region": "kaedwen"
+  },
+  {
+   "id": "ban-ard",
+   "en": "Ban Ard",
+   "zh": "班·阿德",
+   "type": "town",
+   "region": "kaedwen"
+  },
+  {
+   "id": "kaer-morhen",
+   "en": "Kaer Morhen",
+   "zh": "凯尔·莫罕",
+   "type": "fortress",
+   "region": "kaedwen"
+  },
+  {
+   "id": "vengerberg",
+   "en": "Vengerberg",
+   "zh": "温格堡",
+   "type": "city",
+   "region": "aedirn"
+  },
+  {
+   "id": "vergen",
+   "en": "Vergen",
+   "zh": "维尔根",
+   "type": "town",
+   "region": "aedirn"
+  },
+  {
+   "id": "vizima",
+   "en": "Vizima",
+   "zh": "维吉玛",
+   "type": "city",
+   "region": "temeria"
+  }
+ ],
+ [
+  {
+   "id": "maribor",
+   "en": "Maribor",
+   "zh": "马里波",
+   "type": "city",
+   "region": "temeria"
+  },
+  {
+   "id": "ellander",
+   "en": "Ellander",
+   "zh": "艾兰德",
+   "type": "town",
+   "region": "temeria"
+  },
+  {
+   "id": "white-orchard",
+   "en": "White Orchard",
+   "zh": "白果园",
+   "type": "town",
+   "region": "temeria"
+  },
+  {
+   "id": "flotsam",
+   "en": "Flotsam",
+   "zh": "弗罗依堡",
+   "type": "town",
+   "region": "temeria"
+  },
+  {
+   "id": "brenna",
+   "en": "Brenna",
+   "zh": "布雷纳",
+   "type": "landmark",
+   "region": "temeria"
+  },
+  {
+   "id": "crows-perch",
+   "en": "Crow’s Perch",
+   "zh": "乌鸦窝",
+   "type": "fortress",
+   "region": "velen"
+  },
+  {
+   "id": "rivia",
+   "en": "Rivia",
+   "zh": "利维亚",
+   "type": "town",
+   "region": "lyria-and-rivia"
+  },
+  {
+   "id": "lyria",
+   "en": "Lyria",
+   "zh": "莉瑞亚",
+   "type": "city",
+   "region": "lyria-and-rivia"
+  },
+  {
+   "id": "kerack-city",
+   "en": "Kerack",
+   "zh": "克拉克城",
+   "type": "city",
+   "region": "kerack"
+  },
+  {
+   "id": "cidaris-city",
+   "en": "Cidaris",
+   "zh": "希达里斯城",
+   "type": "city",
+   "region": "cidaris"
+  },
+  {
+   "id": "nastrog",
+   "en": "Nastrog",
+   "zh": "纳斯特罗格堡",
+   "type": "fortress",
+   "region": "verden"
+  },
+  {
+   "id": "brugge-city",
+   "en": "Brugge",
+   "zh": "布鲁格城",
+   "type": "city",
+   "region": "brugge"
+  },
+  {
+   "id": "duen-canell",
+   "en": "Duén Canell",
+   "zh": "杜恩·卡奈尔",
+   "type": "landmark",
+   "region": "brokilon"
+  },
+  {
+   "id": "sodden-hill",
+   "en": "Sodden Hill",
+   "zh": "索登山",
+   "type": "landmark",
+   "region": "sodden"
+  },
+  {
+   "id": "kaer-trolde",
+   "en": "Kaer Trolde",
+   "zh": "凯尔·卓尔德",
+   "type": "fortress",
+   "region": "ard-skellig"
+  },
+  {
+   "id": "cintra-city",
+   "en": "Cintra",
+   "zh": "辛特拉城",
+   "type": "city",
+   "region": "cintra"
+  },
+  {
+   "id": "beauclair",
+   "en": "Beauclair",
+   "zh": "博克莱尔",
+   "type": "city",
+   "region": "toussaint"
+  },
+  {
+   "id": "city-of-golden-towers",
+   "en": "City of the Golden Towers",
+   "zh": "金塔之城",
+   "type": "metropolis",
+   "region": "nilfgaard"
+  }
+ ]
+]
