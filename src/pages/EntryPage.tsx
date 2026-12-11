@@ -1,6 +1,7 @@
 // One entry: the outline item at once, then the full item (reader text and evidence) from its chunk.
 import { useEffect, useState } from 'react'
 import type { Claim, ContentEntity, ContentPack } from '@dajiaohuang/orbcraft/content'
+import { placementLabel } from '@dajiaohuang/orbcraft/content/model'
 import { loadChunkOf, loadOutline, type Outline } from '../content'
 import { pick, useLang, useT, type Text } from '../i18n'
 import { Link } from '../link'
@@ -44,7 +45,7 @@ export default function EntryPage({ id }: { id: string }) {
     <article className="page entry">
       <p className="crumbs"><Link to="/entries">{t('Entries', '条目')}</Link>{parent && <> › <Link to={`/entries/${parent.id}`}>{pick(parent.name as Text, lang)}</Link></>}</p>
       <h1>{pick(full.name as Text, lang)} <span className="sub">{pick(full.name as Text, lang === 'zh' ? 'en' : 'zh')}</span></h1>
-      <p className="kind">{pick(TYPE[full.type], lang)}{full.places?.[0] && full.type !== 'macro-region' && <> · <Link to={`/?focus=${full.id}`}>{t('on the map', '在地图上')}</Link></>}</p>
+      <p className="kind">{pick(TYPE[full.type], lang)}{full.places?.[0] && full.type !== 'macro-region' && <> · <Link to={`/?focus=${full.id}`}>{t('on the map', '在地图上')}</Link></>}{full.places?.[0]?.placement && full.type !== 'macro-region' && <span className="sub">{t(` (position: ${placementLabel(full.places[0].placement.basis, 'en').toLowerCase()}, the editors’ drawing)`, `（位置：${placementLabel(full.places[0].placement.basis, 'zh')}，编者绘制）`)}</span>}</p>
       {full.summary && <p className="lede">{pick(full.summary as Text, lang)}</p>}
       {full.body ? <Markdown text={pick(full.body as Text, lang)} /> : chunk ? <p className="note">{t('The full text of this entry is still to be written.', '本条目正文尚待撰写。')}</p> : null}
       {children.length > 0 && <section><h2>{t('Includes', '包括')}</h2><ul className="tags">{children.map(c => <li key={c.id}><Link to={`/entries/${c.id}`}>{pick(c.name as Text, lang)}</Link></li>)}</ul></section>}

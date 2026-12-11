@@ -44,7 +44,9 @@ export const continentProfile: ContentProfile = {
   ],
 }
 
-export const continentWorld = defineWorld({
+/** The world's options; scripts/build-content.ts adds Orbcraft's modelProfile to them for validation. */
+export const continentWorldOptions = {
   id: 'the-continent', title: { en: 'The Continent', zh: '大陆' }, nature: 'fictional', frames, primaryFrame: 'continent',
   time: northernReckoning, profiles: [continentProfile], notice: NOTICE,
-})
+} satisfies Parameters<typeof defineWorld>[0]
+export const continentWorld = defineWorld(continentWorldOptions)

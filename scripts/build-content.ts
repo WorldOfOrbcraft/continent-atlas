@@ -11,18 +11,24 @@ import {
   splitContentPack, validateContentPack, worldPackFields,
   type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type NameRecord,
 } from '@dajiaohuang/orbcraft/content'
-import { decodeRegionTopology, topologyToLayers, regionLabelPoint } from '@dajiaohuang/orbcraft/content'
+import { decodeRegionTopology, defineWorld, topologyToLayers, regionLabelPoint, type Placement } from '@dajiaohuang/orbcraft/content'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 import { GROUPS, PLACES, REGIONS, type Named } from '../data/geography'
 import { CHRONICLE } from '../data/chronicle'
 import { SOURCES, SOURCE_IDS } from '../data/sources'
 import { CUSTOMARY_ZH } from '../data/names'
 import { planeToGlobe } from '../src/world/frames'
-import { continentWorld, yearToAxis } from '../src/world/world'
+import { continentWorldOptions, yearToAxis } from '../src/world/world'
 
 export interface DraftEntry {
   summary?: { en: string; zh: string }; body?: { en: string; zh: string }; sources?: string[]; uncertain?: string[]
 }
 const check = process.argv.includes('--check')
+// Validated with Orbcraft's model profile too (placements, locators, name verification, text policy), so the model
+// fields are checked; the site itself loads only the world's own profile.
+const continentWorld = defineWorld({ ...continentWorldOptions, profiles: [...continentWorldOptions.profiles, modelProfile] })
+/** Every position on the map was drawn by the editors from relative descriptions (claim-map-editorial). */
+const EDITORS_DRAWING: Placement = { basis: 'inferred', claims: ['claim-map-editorial'] }
 const entries: Record<string, DraftEntry> = existsSync('data/entries.json') ? JSON.parse(readFileSync('data/entries.json', 'utf8')) : {}
 
 const claims: Claim[] = [
@@ -60,7 +66,7 @@ const [regionLayer, groupLayer] = topologyToLayers(topology)
 const labelOf = new Map([...regionLayer.regions, ...groupLayer.regions].map(region => [region.id, regionLabelPoint(region)?.point]))
 const at = (id: string) => {
   const point = labelOf.get(id)
-  return point ? [{ kind: 'place' as const, position: [Number(point[0].toFixed(4)), Number(point[1].toFixed(4))] as [number, number], frame: 'continent' }] : []
+  return point ? [{ kind: 'place' as const, position: [Number(point[0].toFixed(4)), Number(point[1].toFixed(4))] as [number, number], frame: 'continent', placement: EDITORS_DRAWING }] : []
 }
 
 const relations: ContentRelation[] = []
@@ -77,7 +83,7 @@ const entities: ContentEntity[] = [
   ...PLACES.map(place => {
     partOf(place.id, place.region)
     const position = planeToGlobe(place.at)
-    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'continent' }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
+    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'continent', placement: EDITORS_DRAWING }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
   }),
 ]
 
@@ -116,7 +122,7 @@ const pack: ContentPack = {
 
 const problems = validateContentPack(pack, { registry: continentWorld.registry } as never)
 if (problems.length) { console.error([...new Set(problems.map(p => p.message.replace(/[a-z-]+ (is not|for) /, "X $1 ")))].slice(0, 30)); throw Error(`build-content: ${problems.length} problems`) }
-const audit = auditContentPack(pack)
+const audit = auditContentPack(pack, { registry: continentWorld.registry })
 
 const groupOfRegion = new Map(REGIONS.map(region => [region.id, region.group]))
 const chunkOf = ({ kind, id }: { kind: string; id: string }): string | null | undefined => {
