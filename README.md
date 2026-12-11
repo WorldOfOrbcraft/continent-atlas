@@ -29,4 +29,4 @@ bun run size         # first-screen JS + CSS at Brotli 11 against the 160 KB bud
 folders vercel.json routes (`.bin` included), serves the build by its vercel.json and runs the smoke test.
 
 Data: `data/geography.ts` (seeds, coast, places, lines), `data/chronicle.ts`, `data/entries.json` (merged drafts),
-`data/corrections.json` (editors' rewrites). Notes: `docs/`.
+`data/corrections.json` (editors' rewrites). Notes: `docs/` (the Orbcraft 0.17.0 inventory: `docs/orbcraft-0170.md`).

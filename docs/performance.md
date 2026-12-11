@@ -1,3 +1,46 @@
+# Performance (2026-12-11, Orbcraft 0.17.0)
+
+Before = the 0.15.9 build (commit ac26cc9) precompressed as it was deployed (js, css, json; `.bin` gzipped in the
+build); after = this build with `orbcraft-site precompress`. Each served by its own vercel.json (`serveVercel`).
+
+## Sizes
+
+| | before | after |
+| --- | ---: | ---: |
+| first screen JS + CSS, Brotli 11 (`bun run size`) | 102,716 B | 107,690 B (budget 163,840) |
+| `MapPage-*.js` raw | 109,536 B | 123,723 B (labels, interact, pick) |
+| atlas + lines as sent | 31,164 + 5,602 B gzip | 25,119 + 4,678 B Brotli 11 |
+| `dist` after the build | 755,856 B, 28 files | 798,175 B, 28 files |
+| `dist` precompressed | 955,282 B, 53 files | 1,033,037 B, 55 files |
+
+`orbcraft-site` has no first-screen size command in 0.17.0 (library need 4), so `scripts/first-screen-size.ts`
+stays; its total equals what the phone run counts as script (100 → 105 KB transferred JS on `/`).
+
+## Phone (`orbcraft-phone-perf`, mobile preset: 412 × 823 at 1.75, 4× CPU, 150 ms RTT, 1.6 Mbps)
+
+Builds measured in alternation, one browser at a time; medians.
+
+| route | FCP before / after | LCP before / after | map first frame before / after | TBT before / after | KB before / after |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `/` (4 rounds × 3) | 474 / 476 | 1,378 / 1,380 | 1,655 / 1,648 | 570 / 761 | 152.1 / 150.5 |
+| `/entries/novigrad-city` (3 × 3) | 472 / 472 | 1,708 / 1,716 | — | 93 / 99 | 104.5 / 104.9 |
+| `/chronicle` (3 × 3) | 472 / 468 | 1,612 / 1,612 | — | 153 / 173 | 88.3 / 88.6 |
+
+The entry and chronicle rows were taken before the last two map commits (they do not touch those routes). The
+extra blocking time on `/` is the label layout's setup (the macro-regions' anchors need the layers decoded again:
+library need 3) and the larger map chunk; the first frame and LCP are unchanged. Working the 42 regions' anchors out
+at mount cost +150 ms to the first frame, so they wait for the detailed view.
+
+## Interaction (a local Playwright harness, not committed: drag 60 steps + 10 wheel steps on the detailed view, 1280 × 860, 4× CPU)
+
+| | median frame | p90 frame | max |
+| --- | ---: | ---: | ---: |
+| before (2 runs) | 16.7 ms | 183–200 ms | 217–233 ms |
+| after (2 runs) | 16.7–16.8 ms | 217 ms | 233–250 ms |
+
+The labels of every kind are laid out each frame; graticule candidates come from 5° lines (with 1° lines p90 was
+250–267 ms). The same 14-step gesture sequence selects the same things before and after.
+
 # Performance (2026-12-11, first version)
 
 Budget: first-screen JS + CSS at Brotli 11 ≤ 160 KB; phone LCP ≤ 2.5 s.

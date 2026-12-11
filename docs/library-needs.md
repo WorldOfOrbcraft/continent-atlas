@@ -1,13 +1,40 @@
-# Library needs found while building the first version
+# Library needs
 
-1. **Parallel datings in the outline.** `outlineContentPack` drops `ContentEvent.datings` (as evidence), so a
-   chronicle that shows disputed years side by side has to load the full chronicle chunk. An option to keep
-   `datings` (they are short) would let the first view show them. Site workaround: ChroniclePage reads them from the
-   chunk.
-2. **Moving a plane layer onto a sphere.** Long straight edges (a map's neat-line) become single long great-circle
-   arcs when a plane partition is moved onto a globe, and `checkRegionTopology` then finds crossings. A
-   `transformRegionLayer(layer, fn, { maxSegment })` that densifies shared edges identically before transforming would
-   replace the site's `densify()` in scripts/build-map.ts.
-3. **Seed partitions with fixed pieces.** Like toril-atlas, the site builds its partition from editor-placed seeds
-   (d3-delaunay + polygon-clipping). Islands must be fixed pieces outside the Voronoi step. A library
-   `seedPartition({ regions, mask, fixed })` would remove two dev dependencies and ~40 lines from each fantasy atlas.
+## Met by Orbcraft 0.16.0 / 0.17.0 (2026-12-11)
+
+The three needs of the first version are met: parallel datings in outlines (`outlineContentPack({datings: true})`;
+not used, the chronicle needs its chunk anyway), moving a plane layer onto a sphere (`transformRegionLayer`), and
+seed partitions with fixed pieces and composite masks (`seedPartition`). See docs/orbcraft-0170.md.
+
+## Open (found while adopting 0.17.0)
+
+Written as general capabilities, not as patches for this site.
+
+1. **Label candidates on a view that clips to its canvas.** `labelProjector` (./labels) reads every position a d3
+   projection's clipping cuts away as hidden. Projections made for a viewport (`createProjection`, `mountMapView`,
+   `mountCameraView`) clip to the canvas, so a graticule line is never seen leaving it and
+   `graticuleLabelRequests` makes no edge candidates; region anchors just off the canvas are dropped the same way.
+   Hidden should mean "beyond the clip angle / on the far side", while positions off the canvas still project
+   (an option, or the default for the generators that take `extent`). Also `LabelProjection`'s `stream` type does
+   not accept d3's `GeoProjection`, so every page passing a d3 projection needs a cast. Site workaround:
+   `labelProjection()` in src/pages/MapPage.tsx (13 lines).
+2. **Arcs that do not depend on where rings start.** `buildRegionTopology` ends an arc at every ring's first vertex,
+   so the same partition written with other ring starts gives other arcs, other levels of detail and other bytes
+   (here 116 → 135 arcs after moving to `seedPartition`, whose ring starts differ from polygon-clipping's). Arcs
+   should end only at junctions (or the library should offer one canonical ring start for partitions it makes).
+   Site workaround: a ring-start rule in scripts/build-map.ts (18 lines).
+3. **Region label anchors from the painter.** A page that lays out region labels with `regionLabelAnchors` needs the
+   regions' geometry, so it decodes the layers again with `topologyToLayers` although the region painter holds them.
+   A painter method giving each region's anchors (computed once, at the painter's detail) would serve every atlas
+   that puts region labels into `layoutLabels`.
+4. **A first-screen budget in the site kit.** `orbcraft-site` has no post-build size check; the site keeps
+   scripts/first-screen-size.ts, which reads its own inline route-preload table. A budget over what a route preloads
+   (from the Vite manifest and the built HTML) belongs beside `firstScreenGuard`.
+5. **Route preloads as a bundler plugin.** vite.config.ts writes an inline script that starts the route's chunks and
+   the map's data as preloads before the shell runs (about 40 lines); the same need exists in every atlas with
+   per-page chunks. A `/bundler` plugin taking the routes and the data to preload per route would replace it, and
+   need 4 could read its table.
+6. **Phone measurement through the deployed rules.** `orbcraft-phone-perf --dist` serves files with `.br` beside
+   them, not the `-br` folders that `precompressAssets` writes, so measuring a site as deployed takes
+   `serveVercel` plus `--url`. A `--site` flag (or `orbcraft-site perf`) that serves by the site's vercel.json would
+   make it one command.
