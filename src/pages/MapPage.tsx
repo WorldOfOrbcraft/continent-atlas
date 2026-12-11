@@ -2,12 +2,16 @@
 // plane's anchor, so the editors' plane is shown undistorted. The globe and other projections show the same data on
 // the assumed globe; switching keeps the scale at the centre (matchZoom).
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { createProjection, matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
+import type { GeoProjection } from 'd3-geo'
+import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import type { RegionInfo } from '@dajiaohuang/orbcraft/content'
 import { graticule, graticuleLabels } from '@dajiaohuang/orbcraft/guides'
+import { layoutLabels } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
+import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
-import { mountMapView, prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
+import { prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
+import { mapCameras, mountCameraView } from '@dajiaohuang/orbcraft/view/interact'
 import type { ContentEntity } from '@dajiaohuang/orbcraft/content'
 import { loadOutline, type Outline } from '../content'
 import { pick, useLang, useT, type Lang } from '../i18n'
@@ -60,7 +64,7 @@ export default function MapPage() {
   const [selected, setSelected] = useState<Selection | null>(null)
   const [error, setError] = useState<string | null>(null)
   const state = useRef({ lang, projection, selected, hovered: null as string | null, camera: null as Camera | null })
-  const view = useRef<ReturnType<typeof mountMapView> | null>(null)
+  const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
   state.current.lang = lang
   state.current.selected = selected
 
@@ -84,24 +88,40 @@ export default function MapPage() {
     const groupIds = painters ? (atlas!.topology.layers[1].regions.map(r => r.id)) : []
     const nameOf = (region: RegionInfo, l: Lang) => pick(region.name as { en: string; zh: string }, l)
     const graticuleLines = graticule({ step: [5, 5], precision: 1 })
-    let screenPlaces: { id: string; x: number; y: number }[] = []
+    let screenPlaces: { id: string; x: number; y: number; r: number }[] = []
+    let shown: GeoProjection | null = null
     let drawn = false
-    const mounted = view.current = mountMapView(host.current, {
+    const s0 = state.current
+    if (!s0.camera) {
+      const rect = host.current.getBoundingClientRect()
+      const zoom = fitZoom(rect.width, rect.height)
+      const focus = new URLSearchParams(location.search).get('focus')
+      const at = focus ? outline.byId.get(focus)?.places?.[0]?.position : undefined
+      s0.camera = at ? { longitude: at[0], latitude: at[1], zoom: zoom + 1.4 } : { longitude: PLANE_ON_GLOBE[0], latitude: PLANE_ON_GLOBE[1], zoom }
+    }
+    // Places first (within 9 px of a dot's centre), then the region under the pointer.
+    const regionAt: Picker<{ id: string; kind: Selection['kind'] }> = (p, tolerance) => {
+      const hit = shown && regionPicker(painters.regions, shown)(p, tolerance)
+      return hit ? { ...hit, item: { id: hit.item.id, kind: 'region' } } : null
+    }
+    const pickAt = (pixel: [number, number]) => {
+      if (!shown) return null
+      const pickers: Picker<{ id: string; kind: Selection['kind'] }>[] = [
+        (p, tolerance) => {
+          const hit = pickPoint(screenPlaces, p, tolerance)
+          return hit && { ...hit, item: { id: hit.item.id, kind: 'place' } }
+        },
+        regionAt,
+      ]
+      return pickFirst(pickers, pixel, 9)?.item ?? null
+    }
+    const mounted = view.current = mountCameraView(host.current, {
       input: canvas.current,
-      getState: () => {
-        const s = state.current
-        if (!s.camera) {
-          const rect = host.current!.getBoundingClientRect()
-          const zoom = fitZoom(rect.width, rect.height)
-          const focus = new URLSearchParams(location.search).get('focus')
-          const at = focus ? outline?.byId.get(focus)?.places?.[0]?.position : undefined
-          s.camera = at ? { longitude: at[0], latitude: at[1], zoom: zoom + 1.4 } : { longitude: PLANE_ON_GLOBE[0], latitude: PLANE_ON_GLOBE[1], zoom }
-        }
-        return { camera: s.camera, projection: s.projection, zoomLimits: { min: 0.5, max: 10 } }
-      },
+      model: mapCameras(s0.projection), camera: s0.camera, limits: { min: 0.5, max: 10 },
       onCameraChange: camera => { state.current.camera = camera },
       render(frame) {
         const s = state.current, p = frame.projection, { width, height } = frame.viewport
+        shown = p
         if (!drawn) { drawn = true; performance.mark('map-drawn') }
         const ctx = prepareMapCanvas(canvas.current!, frame)
         const dark = matchMedia('(prefers-color-scheme: dark)').matches
@@ -142,55 +162,49 @@ export default function MapPage() {
           ctx.stroke(paths(line.geometry))
         }
         ctx.setLineDash([])
-        // Places, most important first; a label is left out where it would cover one placed before.
+        // Places, most important first; a label (east of its dot) is left out where it would cover one placed before.
         const visible = pointInView(p)
-        const boxes: number[][] = []
         screenPlaces = []
-        ctx.textBaseline = 'middle'
-        for (const place of places) {
-          if (place.rank > (detailed ? 3 : 1) || !visible(place.position)) continue
+        const fonts: string[] = [], texts: string[] = []
+        const requests = places.flatMap(place => {
+          if (place.rank > (detailed ? 3 : 1) || !visible(place.position)) return []
           const at = p(place.position)
-          if (!at) continue
+          if (!at) return []
           const [x, y] = at
-          screenPlaces.push({ id: place.entity.id, x, y })
-          const sel = s.selected?.id === place.entity.id
+          const font = `${place.rank === 0 ? '600 ' : ''}${place.rank === 0 ? 12.5 : 11}px system-ui, sans-serif`
+          const text = pick(place.entity.name as { en: string; zh: string }, s.lang)
+          ctx.font = font
+          const w = ctx.measureText(text).width
+          screenPlaces.push({ id: place.entity.id, x, y, r: place.rank === 0 ? 4.2 : place.rank === 3 ? 2.6 : 3.3 })
+          fonts.push(font); texts.push(text)
+          return [{ kind: 'point', width: w + 2, height: 14, candidates: [x + 7 + w / 2, y, 0], data: screenPlaces.length - 1 }]
+        })
+        const labelled = new Set(layoutLabels(requests, { gap: 0 }).map(label => label.request.data))
+        ctx.textBaseline = 'middle'
+        screenPlaces.forEach(({ id, x, y, r }, i) => {
+          const entity = outline.byId.get(id)!
           ctx.beginPath()
-          ctx.arc(x, y, place.rank === 0 ? 4.2 : place.rank === 3 ? 2.6 : 3.3, 0, Math.PI * 2)
-          ctx.fillStyle = sel ? '#b8322a' : place.entity.type === 'ruin' ? '#7d6c5c' : '#1f1a16'
+          ctx.arc(x, y, r, 0, Math.PI * 2)
+          ctx.fillStyle = s.selected?.id === id ? '#b8322a' : entity.type === 'ruin' ? '#7d6c5c' : '#1f1a16'
           ctx.fill()
           ctx.strokeStyle = '#fff'
           ctx.lineWidth = 1
           ctx.stroke()
-          const text = pick(place.entity.name as { en: string; zh: string }, s.lang)
-          ctx.font = `${place.rank === 0 ? '600 ' : ''}${place.rank === 0 ? 12.5 : 11}px system-ui, sans-serif`
-          const w = ctx.measureText(text).width, box = [x + 6, y - 7, x + 8 + w, y + 7]
-          if (boxes.some(b => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue
-          boxes.push(box)
+          if (!labelled.has(i)) return
+          ctx.font = fonts[i]
           ctx.lineWidth = 3
           ctx.strokeStyle = dark ? '#000000aa' : '#ffffffcc'
-          ctx.strokeText(text, x + 7, y)
+          ctx.strokeText(texts[i], x + 7, y)
           ctx.fillStyle = dark ? '#f1ece4' : '#1f1a16'
-          ctx.fillText(text, x + 7, y)
-        }
+          ctx.fillText(texts[i], x + 7, y)
+        })
       },
-      onPick: ([x, y]) => {
-        const near = screenPlaces.find(place => Math.hypot(place.x - x, place.y - y) < 9)
-        if (near) { setSelected({ id: near.id, kind: 'place' }); return }
-        const projection = currentProjection()
-        const region = projection && painters.regions.pick(projection, [x, y])
-        setSelected(region ? { id: region.id, kind: 'region' } : null)
-      },
+      onPick: pixel => setSelected(pickAt(pixel)),
       onHover: pixel => {
-        const projection = pixel && currentProjection()
-        const id = projection ? painters.regions.pick(projection, pixel!)?.id ?? null : null
+        const id = pixel ? regionAt(pixel, 0)?.item.id ?? null : null
         if (id !== state.current.hovered) { state.current.hovered = id; mounted.invalidate() }
       },
     })
-    const currentProjection = () => {
-      const rect = host.current?.getBoundingClientRect()
-      const camera = state.current.camera
-      return rect && camera ? createProjection(state.current.projection, camera, { width: rect.width, height: rect.height }) : null
-    }
     return () => { mounted.dispose(); view.current = null; (painters as { regions: RegionPainter }).regions.clear() }
   }, [painters, places, atlas, outline])
 
@@ -207,9 +221,9 @@ export default function MapPage() {
     if (s.camera) {
       const zoom = matchZoom(s.projection, id, s.camera)
       s.camera = { ...s.camera, zoom }
-      view.current?.setCamera(s.camera)
     }
     s.projection = id
+    if (s.camera) view.current?.controller.setModel(mapCameras(id), s.camera)
     setProjection(id)
     view.current?.invalidate()
   }
