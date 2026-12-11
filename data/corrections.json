@@ -1,0 +1,407 @@
+{
+ "thanedd": {
+  "summary": {
+   "en": "A small island off the Redanian coast by Gors Velen, home of the school of Aretuza and scene of the mages’ coup of 1267.",
+   "zh": "戈尔斯·维伦外海、瑞达尼亚沿岸的小岛，艾瑞图萨学院所在地，也是 1267 年术士政变的发生地。"
+  },
+  "body": {
+   "en": "Thanedd is a small island off the coast of Redania, reached from the city of Gors Velen. It belongs to the mages rather than to any king: the school of Aretuza stands on it, and its palace of Garstang hosted the great gatherings of the Brotherhood of Sorcerers.\n\nIn the novels a conclave on Thanedd ends in violence. Mages who had secretly sided with Nilfgaard, led by Vilgefortz, clash with mages loyal to the Northern kings, and Redanian agents arrest the conspirators. During the fighting Ciri escapes through a portal in the tower of Tor Lara and is thrown far into the desert. The Brotherhood never recovers, and Nilfgaard’s second war on the North begins at the same moment.\n\nThe atlas draws Thanedd as its own small region because the island stood apart from Redania’s ordinary government.",
+   "zh": "萨内德是瑞达尼亚沿海的一座小岛，由戈尔斯·维伦城渡海可达。岛屿属于术士而非任何国王：艾瑞图萨学院坐落于此，岛上的加斯唐宫（Garstang）则是术士兄弟会召开大会的地方。\n\n小说中，萨内德的一次集会以流血收场。以维尔格弗茨（Vilgefortz）为首、暗中投靠尼弗迦德的术士，与效忠北方诸王的术士爆发冲突，瑞达尼亚特工趁势逮捕了阴谋者。混战中，希里经托尔·拉拉塔（Tor Lara）的传送门逃离，被抛到遥远的沙漠之中。术士兄弟会自此一蹶不振，尼弗迦德的第二次北伐也在同一时刻展开。\n\n由于这座岛独立于瑞达尼亚的日常治理之外，本图集将其单独绘为一个小区域。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "aretuza": {
+  "summary": {
+   "en": "The school of magic for young women on the island of Thanedd, where many of the Continent’s best-known sorceresses were trained.",
+   "zh": "萨内德岛上专收年轻女子的魔法学院，大陆上许多著名女术士都在此受训。"
+  },
+  "body": {
+   "en": "Aretuza is the academy on Thanedd where girls with a talent for magic are trained to become sorceresses. Its counterpart for young men is the school of Ban Ard in Kaedwen. In the novels its rectoress is Tissaia de Vries, a strict teacher who believed that mages owed loyalty to their art rather than to kings; Yennefer of Vengerberg is among the women who studied there.\n\nThe school shares the island with Garstang, the palace where the Brotherhood of Sorcerers met, and the events of the Thanedd coup in 1267 played out around it. Students of Aretuza appear as onlookers to that night in the novels.\n\nThe Lodge of Sorceresses, founded after the coup, is a separate body and should not be confused with the school.",
+   "zh": "艾瑞图萨是萨内德岛上的学院，专门培养有魔法天赋的少女成为女术士；与之对应、招收少年的是科德温的班·阿德学院。小说中，学院院长是提萨亚·德·维瑞斯（Tissaia de Vries），她为人严厉，认为术士应忠于魔法而非国王；温格堡的叶奈法便曾在此求学。\n\n学院与术士兄弟会的会址加斯唐宫同在一岛，1267 年萨内德政变便在其周围上演，小说中艾瑞图萨的学生也目睹了那一夜。\n\n政变之后成立的女术士集会所是另一个组织，不应与这所学院混为一谈。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "gors-velen": {
+  "summary": {
+   "en": "A Redanian city on the coast facing Thanedd, the usual gateway to the mages’ island.",
+   "zh": "瑞达尼亚沿海城市，与萨内德岛隔海相望，是前往术士之岛的门户。"
+  },
+  "body": {
+   "en": "Gors Velen is a city on the coast of Redania, across a narrow stretch of water from the island of Thanedd. Anyone travelling to the school of Aretuza or to a gathering of mages at Garstang passes through it, and in the novels Yennefer and Ciri arrive at the island this way before the conclave of 1267.\n\nThe city lives partly from this traffic: mages, their guests and their servants come and go, and the city keeps a close eye on the island’s affairs.\n\nDespite the similar name, Gors Velen has nothing to do with Velen, the war-torn land south of Novigrad that appears in Wild Hunt.",
+   "zh": "戈尔斯·维伦是瑞达尼亚沿海的一座城市，与萨内德岛仅隔一道窄窄的海峡。前往艾瑞图萨学院或参加加斯唐宫术士集会的人都要经过这里；小说中，叶奈法与希里正是由此登岛，参加 1267 年的集会。\n\n城市在一定程度上依靠这种往来为生：术士、宾客与仆从络绎不绝，城里也密切关注着岛上的动静。\n\n尽管名字相近，戈尔斯·维伦与《狂猎》中诺维格瑞以南、饱受战火的威伦毫无关系。"
+  },
+  "sources": [
+   "time-of-contempt"
+  ]
+ },
+ "dol-blathanna": {
+  "summary": {
+   "en": "The Valley of Flowers, an old elven homeland at the foot of the Blue Mountains, made an elven realm under Nilfgaard’s protection during the wars.",
+   "zh": "“百花谷”，蓝山脚下的古老精灵故土，战争期间在尼弗迦德庇护下成为精灵国度。"
+  },
+  "body": {
+   "en": "Dol Blathanna, the Valley of Flowers, is a valley at the foot of the Blue Mountains that the elves count among their old homelands. Humans settled it and for a long time it lay within the realm of Aedirn, while the elves who remained were pushed up into the mountains.\n\nIn the short story *The Edge of the World* Geralt and Dandelion meet elves of the mountains near the valley’s edge, who live hungry and embittered above the lands they lost. During the second war, after Thanedd, the Emperor of Nilfgaard grants the valley to the elves as a realm of their own, with the sorceress Francesca Findabair as its queen; many humans flee.\n\nThe atlas draws Dol Blathanna as a small realm between Aedirn, Kaedwen and the mountains, following its position in the novels.",
+   "zh": "多尔·布雷坦纳意为“百花谷”，是蓝山脚下的一道山谷，被精灵视为古老故土之一。人类在此定居后，它长期归属亚甸王国，留下的精灵则被赶进了山里。\n\n短篇《世界尽头》中，杰洛特与丹德里恩在山谷边缘遇见了山中的精灵——他们在失去的土地之上忍饥挨饿、满怀怨愤。第二次战争期间、萨内德事变之后，尼弗迦德皇帝把山谷赐给精灵作为自己的国度，由女术士弗兰茜丝卡·芬达贝（Francesca Findabair）为女王，许多人类因此出逃。\n\n本图集依照小说中的方位，把多尔·布雷坦纳绘成亚甸、科德温与群山之间的一个小国。"
+  },
+  "sources": [
+   "last-wish",
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "aedirn": {
+  "summary": {
+   "en": "A Northern kingdom east of Temeria with its capital at Vengerberg, overrun by Nilfgaard in 1267 and fought over again in the games.",
+   "zh": "泰莫利亚以东的北方王国，首都温格堡；1267 年遭尼弗迦德攻占，在游戏中再度成为战场。"
+  },
+  "body": {
+   "en": "Aedirn lies east of Temeria and south of Kaedwen, reaching up the valley of the Pontar towards the Blue Mountains. Its capital is Vengerberg, the birthplace of the sorceress Yennefer. In the novels it is ruled by King Demavend III, one of the Northern kings who plot against Nilfgaard before the second war.\n\nWhen Nilfgaard strikes in 1267 Aedirn is among the first to fall: its army is broken, Vengerberg is taken, and Dol Blathanna is given to the elves. In *Assassins of Kings* Demavend is murdered, and Kaedwen’s King Henselt marches into Upper Aedirn, where the free town of Vergen resists him. *Thronebreaker* shows Aedirn earlier, during the first war.\n\nThe atlas keeps Upper and Lower Aedirn as one region.",
+   "zh": "亚甸位于泰莫利亚以东、科德温以南，沿庞塔尔河谷向蓝山延伸。首都温格堡是女术士叶奈法的出生地。小说中，亚甸由国王德马维三世（Demavend III）统治，他是在第二次战争前密谋对付尼弗迦德的北方君主之一。\n\n1267 年尼弗迦德发动进攻时，亚甸首当其冲：军队溃败，温格堡失陷，多尔·布雷坦纳被交给精灵。在《刺客之王》中，德马维遇刺身亡，科德温国王汉塞特（Henselt）挥军进入上亚甸，遭到自由城镇维尔根的抵抗。《王权的陨落》则描绘了第一次战争期间的亚甸。\n\n本图集将上亚甸与下亚甸合为一个区域。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "baptism-of-fire",
+   "tw2",
+   "thronebreaker"
+  ]
+ },
+ "vengerberg": {
+  "summary": {
+   "en": "The capital of Aedirn and the birthplace of the sorceress Yennefer.",
+   "zh": "亚甸首都，女术士叶奈法的出生地。"
+  },
+  "body": {
+   "en": "Vengerberg is the capital of the kingdom of Aedirn and the seat of its kings. Its best-known daughter is Yennefer, who carries the city in her name; in the novels she grew up there before being taken to Aretuza.\n\nWhen Nilfgaard invades Aedirn in 1267 the city is taken along with the rest of the kingdom, and the war leaves it ruined. The games return to Aedirn and its broken crown in *Assassins of Kings*, after King Demavend’s murder.\n\nThe sources give little description of the city itself.",
+   "zh": "温格堡是亚甸王国的首都、历代国王的驻地。它最著名的女儿是叶奈法，她的名字里就带着这座城；小说中，她在被送往艾瑞图萨之前就在这里长大。\n\n1267 年尼弗迦德入侵亚甸，温格堡随全国一同沦陷，在战火中化为废墟。游戏《刺客之王》在德马维国王遇刺后，又回到了亚甸及其破碎的王权。\n\n出处对这座城市本身着墨不多。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt",
+   "tw2"
+  ]
+ },
+ "vergen": {
+  "summary": {
+   "en": "A dwarf-built fortress town in Upper Aedirn that defends its freedom against Kaedwen in Assassins of Kings.",
+   "zh": "上亚甸由矮人筑造的要塞城镇，在《刺客之王》中抵抗科德温、捍卫自由。"
+  },
+  "body": {
+   "en": "Vergen is a town in Upper Aedirn built into the rock by dwarves and lived in by humans, dwarves and elves together. In *Assassins of Kings* it becomes the centre of a short-lived free state led by Saskia, called the Dragonslayer, who rallies the people of the valley against King Henselt of Kaedwen after Aedirn’s king is murdered.\n\nThe town is known in the game for its walls and its mixed population, and for the siege that one of the game’s paths leads to. How its fortunes end depends on the player’s choices, and later games say little about it.",
+   "zh": "维尔根是上亚甸的一座城镇，由矮人凿石而建，人类、矮人与精灵共居其中。在《刺客之王》中，它成为一个短命自由邦的中心：亚甸国王遇刺后，被称为“屠龙者”的萨斯奇亚（Saskia）在此号召河谷百姓抵抗科德温国王汉塞特。\n\n这座城镇在游戏中以城墙和多族混居著称，游戏的一条路线还会导向对它的围攻。其最终命运取决于玩家的选择，后续作品对它着墨甚少。"
+  },
+  "sources": [
+   "tw2"
+  ]
+ },
+ "lyria-and-rivia": {
+  "summary": {
+   "en": "A southern Northern kingdom on the Yaruga ruled by Queen Meve, who knighted Geralt “of Rivia” in the second war.",
+   "zh": "雅鲁加河畔的北方南部王国，由米薇女王统治；她在第二次战争中封杰洛特为“利维亚的”骑士。"
+  },
+  "body": {
+   "en": "Lyria and Rivia are two lands joined under one crown, lying south of Aedirn and reaching towards the Yaruga. Their queen is Meve, a widow known for her courage. When Nilfgaard overruns the kingdom in 1267 she does not surrender but gathers soldiers and fights on.\n\nIn *Baptism of Fire* Geralt’s company falls in with Meve’s army at a bridge on the Yaruga, and Geralt fights so well that the queen knights him there and then as “Geralt of Rivia” — a name he had long used without any right to it. *Thronebreaker* tells Meve’s own campaign from the first war.\n\nThe town of Rivia lies on the lake of Loc Eskalott; the riot there in 1268 closes the novels.",
+   "zh": "莉瑞亚与利维亚是同戴一顶王冠的两片国土，位于亚甸以南，延伸至雅鲁加河。女王米薇（Meve）是以勇气著称的寡妇。1267 年尼弗迦德攻占王国时，她没有投降，而是聚集兵马继续作战。\n\n《火之洗礼》中，杰洛特一行在雅鲁加河的一座桥边遇上米薇的军队，杰洛特奋战出色，女王当场册封他为“利维亚的杰洛特”——他其实早已自称这个名号，却从未有资格使用。《王权的陨落》讲述了米薇本人在第一次战争中的征战。\n\n利维亚城坐落在艾斯卡洛特湖畔，1268 年那里的暴乱为小说画上句号。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "lady-of-the-lake",
+   "thronebreaker"
+  ]
+ },
+ "rivia": {
+  "summary": {
+   "en": "A town on the lake of Loc Eskalott whose name Geralt bears; the anti-nonhuman riot there in 1268 ends the novels.",
+   "zh": "艾斯卡洛特湖畔的城镇，杰洛特以此为名；1268 年那里的反非人类暴乱是小说的终章。"
+  },
+  "body": {
+   "en": "Rivia is a town of the kingdom of Lyria and Rivia, standing on the shore of the lake Loc Eskalott. Geralt took the name “of Rivia” as a young witcher to sound more trustworthy, and only in *Baptism of Fire* does Queen Meve make it his by right.\n\nIn the last chapters of *The Lady of the Lake* Geralt and his companions come to Rivia after the war. A riot against non-humans breaks out in the town, and in trying to stop it Geralt is gravely wounded; the novels leave what happens next open. The games pick up the story with Geralt alive.\n\nThe atlas places Rivia on the southern shore of Loc Eskalott.",
+   "zh": "利维亚是莉瑞亚与利维亚王国的一座城镇，坐落在艾斯卡洛特湖畔。杰洛特年轻时为了显得更可信，自称“利维亚的杰洛特”；直到《火之洗礼》中，米薇女王才让他名正言顺。\n\n《湖中女士》的最后几章，杰洛特与同伴在战后来到利维亚。城中爆发针对非人类的暴乱，杰洛特出手制止时身受重伤；小说对此后的事不作交代，游戏则延续了杰洛特仍在世的故事。\n\n本图集将利维亚置于艾斯卡洛特湖南岸。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "lady-of-the-lake"
+  ]
+ },
+ "loc-eskalott": {
+  "summary": {
+   "en": "The lake by the town of Rivia, the setting of the novels’ last chapters.",
+   "zh": "利维亚城旁的湖泊，小说最后几章的舞台。"
+  },
+  "body": {
+   "en": "Loc Eskalott is the lake beside which the town of Rivia stands, in the kingdom of Lyria and Rivia. The novels’ final chapters take place on and around it: Geralt and his friends rest there after the war, and the riot that ends the saga breaks out in the town on its shore.\n\nThe name, like many on the Continent, has an elven ring, and the lake is tied in the novels to the legends of the Lady of the Lake that give the last book its title. The atlas draws it as a small lake with Rivia on its southern shore; its real size is not given in the sources.",
+   "zh": "艾斯卡洛特湖位于莉瑞亚与利维亚王国，利维亚城就建在湖边。小说的最后几章在湖上与湖畔展开：战后杰洛特与朋友们在此休憩，终结整部小说的暴乱也在湖畔城中爆发。\n\n与大陆上许多地名一样，这个名字带有精灵语色彩；小说还把这片湖与赋予最后一卷书名的“湖中女士”传说联系在一起。本图集将其绘为一个小湖，利维亚位于南岸；其实际大小出处并未给出。"
+  },
+  "sources": [
+   "lady-of-the-lake"
+  ]
+ },
+ "lyria": {
+  "summary": {
+   "en": "The chief city the atlas gives to the kingdom of Lyria and Rivia; the sources describe it only in passing.",
+   "zh": "本图集为莉瑞亚与利维亚王国标出的主要城市；出处对其仅一笔带过。"
+  },
+  "body": {
+   "en": "Lyria is the larger of the two lands of Queen Meve’s kingdom, and the atlas marks a city of the same name as its chief seat. Nilfgaard overruns the kingdom in 1267, and Meve’s fight to win it back runs through *Baptism of Fire*; *Thronebreaker* shows her court and lands earlier, in the first war.\n\nThe novels and games give the city little description of its own, so this entry says no more. Its position on the map is the editors’ placing within the kingdom.",
+   "zh": "莉瑞亚是米薇女王王国两片国土中较大的一片，本图集在此标出一座同名城市作为其主要驻地。1267 年尼弗迦德攻占王国，米薇夺回国土的战斗贯穿《火之洗礼》；《王权的陨落》则描绘了第一次战争时她的宫廷与领地。\n\n小说与游戏对这座城市本身描写甚少，故本条目不再多说。其地图位置为编者在王国范围内的安排。"
+  },
+  "sources": [
+   "baptism-of-fire",
+   "thronebreaker"
+  ]
+ },
+ "cintra": {
+  "summary": {
+   "en": "The kingdom at the mouth of the Yaruga ruled by Queen Calanthe, Ciri’s grandmother, until Nilfgaard took it in 1263.",
+   "zh": "雅鲁加河口的王国，由希里的外祖母卡兰瑟女王统治，1263 年被尼弗迦德攻占。"
+  },
+  "body": {
+   "en": "Cintra lies on the coast south of the mouth of the Yaruga, with the Amell mountains behind it and the Skellige Isles out at sea. Under Queen Calanthe, called the Lioness of Cintra, it was a small but proud kingdom with close ties to Skellige through her marriages.\n\nIts royal line matters to the whole saga. In *A Question of Price* Calanthe’s daughter Pavetta is betrothed to the cursed knight Duny, and Geralt claims an unknown reward — which turns out to be their child, Ciri. In 1263 Nilfgaard’s army comes over the passes, defeats Calanthe’s army at Marnadal, and storms the capital; the queen dies and Ciri escapes the burning city.\n\nCintra stays in imperial hands after the Peace of 1268, which is why the atlas files it with the provinces north of the Amell.",
+   "zh": "辛特拉位于雅鲁加河口以南的海岸，背靠阿梅尔山脉，外海是史凯利杰群岛。在被称为“辛特拉母狮”的卡兰瑟女王治下，它是一个小而骄傲的王国，并通过女王的婚姻与史凯利杰关系密切。\n\n辛特拉王室的血脉关系到整部传奇。短篇《价码问题》中，卡兰瑟的女儿帕薇塔与受诅咒的骑士敦尼订婚，杰洛特索要了一份未知的报酬——那就是他们的孩子希里。1263 年，尼弗迦德大军越过山口，在马尔纳达尔（Marnadal）击败卡兰瑟的军队并攻下都城；女王身亡，希里逃出了燃烧的城市。\n\n1268 年和约之后辛特拉仍归帝国，因此本图集把它归入阿梅尔山以北的帝国诸省。"
+  },
+  "sources": [
+   "last-wish",
+   "sword-of-destiny",
+   "blood-of-elves",
+   "saga"
+  ]
+ },
+ "cintra-city": {
+  "summary": {
+   "en": "The capital of Cintra, stormed and burned by Nilfgaard in 1263.",
+   "zh": "辛特拉首都，1263 年遭尼弗迦德攻陷焚毁。"
+  },
+  "body": {
+   "en": "The city of Cintra, at the mouth of the Yaruga, was the seat of Queen Calanthe’s court. The feast at which Pavetta’s betrothal is settled and Geralt claims the Law of Surprise takes place in its castle.\n\nIts fall in 1263 opens the saga: after the queen’s army is beaten, Nilfgaardian troops storm the city, the queen dies, and the massacre that follows becomes a memory that haunts Ciri. In the games Cintra remains under imperial rule.\n\nThe atlas places the city on the coast just south of the Yaruga’s mouth.",
+   "zh": "辛特拉城位于雅鲁加河口，是卡兰瑟女王宫廷的所在。帕薇塔订婚、杰洛特援引“意外律”的那场宴会就在城堡中举行。\n\n1263 年辛特拉的陷落揭开了整部传奇：女王的军队战败后，尼弗迦德军攻入城中，女王身亡，随后的屠城成为一直纠缠希里的记忆。在游戏中，辛特拉仍处于帝国统治之下。\n\n本图集将这座城置于雅鲁加河口以南的海岸。"
+  },
+  "sources": [
+   "last-wish",
+   "blood-of-elves",
+   "tw3"
+  ]
+ },
+ "toussaint": {
+  "summary": {
+   "en": "A wine-growing duchy beyond the Amell, a vassal of Nilfgaard famed for chivalry and festivals, ruled by Duchess Anna Henrietta.",
+   "zh": "阿梅尔山另一侧的葡萄酒公国，尼弗迦德的附庸，以骑士精神与节庆闻名，由安娜·亨利叶塔女公爵统治。"
+  },
+  "body": {
+   "en": "Toussaint is a small duchy of vineyards and castles, a vassal of the Nilfgaardian Empire that runs its own affairs. Its court at Beauclair lives by the ideals of knight-errantry, tournaments and wine, and the land looks to outsiders like a fairy tale.\n\nIn *The Lady of the Lake* Geralt’s company spends a winter in Toussaint, where he is taken into the duchess’s service and becomes the lover of the sorceress Fringilla Vigo. In *Blood and Wine* he returns at the invitation of Duchess Anna Henrietta to hunt a beast killing knights of the duchy, and ends the story with a vineyard of his own.\n\nThe atlas groups Toussaint with the imperial provinces because of its vassal status; its exact position beyond the mountains is the editors’ approximation.",
+   "zh": "陶森特是一个满是葡萄园与城堡的小公国，名义上是尼弗迦德帝国的附庸，实际自理内政。博克莱尔的宫廷崇尚游侠骑士精神、比武与美酒，在外人眼中宛如童话。\n\n《湖中女士》中，杰洛特一行在陶森特度过了一个冬天，他受雇于女公爵，并成为女术士芙琳吉拉·维歌（Fringilla Vigo）的情人。在《血与酒》中，他应安娜·亨利叶塔女公爵之邀重返陶森特，追捕一头残杀公国骑士的怪兽，并在故事结尾拥有了自己的葡萄园。\n\n由于其附庸地位，本图集将陶森特归入帝国诸省；它在山脉另一侧的确切位置为编者近似。"
+  },
+  "sources": [
+   "lady-of-the-lake",
+   "tw3-bw"
+  ]
+ },
+ "beauclair": {
+  "summary": {
+   "en": "The capital of Toussaint, a city of palaces, vineyards and tournaments and the setting of Blood and Wine.",
+   "zh": "陶森特首都，宫殿、葡萄园与比武之城，《血与酒》的舞台。"
+  },
+  "body": {
+   "en": "Beauclair is the seat of the dukes of Toussaint, a bright city of palaces climbing the hills above the Sansretour valley. The ducal court of Anna Henrietta sets its tone: tournaments, banquets and a cult of chivalry that the rest of the Continent finds charming or ridiculous by turns.\n\nIn *Blood and Wine* Beauclair is the centre of Geralt’s investigation into the murders of knights of the duchy, and the city itself comes under attack at the story’s climax. The wine of the surrounding vineyards is the duchy’s pride and its trade.",
+   "zh": "博克莱尔是陶森特公爵的驻地，一座宫殿层叠、沿山而上、俯瞰桑瑞图尔河谷的明亮城市。安娜·亨利叶塔的公爵宫廷定下了这里的基调：比武、盛宴，以及让大陆其他地方时而着迷、时而发笑的骑士崇拜。\n\n在《血与酒》中，博克莱尔是杰洛特调查公国骑士命案的中心，故事高潮时这座城市本身也遭到袭击。周围葡萄园出产的美酒是公国的骄傲，也是它的生意。"
+  },
+  "sources": [
+   "tw3-bw"
+  ]
+ },
+ "brokilon": {
+  "summary": {
+   "en": "The ancient forest of the dryads, closed to humans, between Brugge, Verden and Sodden; Geralt meets Ciri there.",
+   "zh": "布鲁格、维登与索登之间的古老森林，树精的家园，禁止人类进入；杰洛特在此遇见希里。"
+  },
+  "body": {
+   "en": "Brokilon is a great old forest ruled by the dryads under their queen Eithné. Its borders are defended with arrows: humans who come to cut timber or hunt rarely come back, and the neighbouring kingdoms — Brugge, Verden and the lands of Sodden — have fought it for generations without success.\n\nIn the story *The Sword of Destiny* Geralt goes to Brokilon as an envoy of King Ervyll of Verden and meets the young Ciri, who has run away into the forest. After the Thanedd coup, gravely injured, he is carried into Brokilon and nursed back to health there at the start of *Baptism of Fire*.\n\nThe dryads take in girls from outside and raise them as their own, which is how the forest survives.",
+   "zh": "布洛克莱昂是一片古老的大森林，由树精及其女王艾思娜（Eithné）统治。森林的边界以箭矢守护：进林伐木或打猎的人类很少能活着回来，周边王国——布鲁格、维登与索登诸地——与之争斗了好几代人，始终未能得手。\n\n短篇《命运之剑》中，杰洛特作为维登国王埃尔维尔（Ervyll）的使者前往布洛克莱昂，遇见了逃进森林的少女希里。萨内德政变后，身受重伤的杰洛特被带进布洛克莱昂，在《火之洗礼》开篇于林中养伤。\n\n树精会收养外来的女孩并把她们培养成树精，森林正是靠此延续。"
+  },
+  "sources": [
+   "sword-of-destiny",
+   "baptism-of-fire"
+  ]
+ },
+ "duen-canell": {
+  "summary": {
+   "en": "The heart of Brokilon, the dryads’ seat where Queen Eithné holds court.",
+   "zh": "布洛克莱昂的核心，树精女王艾思娜的居所。"
+  },
+  "body": {
+   "en": "Duén Canell is the heart of the forest of Brokilon, the place where the dryads’ queen Eithné lives and receives the few outsiders allowed so far in. In *The Sword of Destiny* Geralt is brought there with Ciri, and Eithné tries to make the girl stay and become a dryad.\n\nThe novels describe it as a place of great trees and healing waters rather than buildings. The atlas marks it near the middle of the forest; its exact position is the editors’ placing.",
+   "zh": "杜恩·卡奈尔是布洛克莱昂森林的核心，树精女王艾思娜的居所，只有极少数外人获准深入至此。短篇《命运之剑》中，杰洛特与希里被带到这里，艾思娜试图让女孩留下成为树精。\n\n小说把这里描写为巨树与疗愈之水的所在，而非建筑之地。本图集将其标在森林中部附近，具体位置为编者安排。"
+  },
+  "sources": [
+   "sword-of-destiny"
+  ]
+ },
+ "sodden": {
+  "summary": {
+   "en": "The lands of Upper and Lower Sodden on the north bank of the Yaruga, where the North stopped Nilfgaard in 1263.",
+   "zh": "雅鲁加河北岸的上索登与下索登，1263 年北方在此挡住了尼弗迦德。"
+  },
+  "body": {
+   "en": "Sodden is the country on the north bank of the Yaruga, divided into Upper and Lower Sodden, between Brokilon, Temeria and the river. As the first Northern land across the river from Cintra it bore the first blows of Nilfgaard’s wars.\n\nIn 1263, after Cintra fell, two battles were fought here. In the second, on Sodden Hill, the armies of the North and a group of mages stopped the Nilfgaardian advance; fourteen of the mages died and are remembered as the Fourteen of the Hill. Sodden was fought over again in 1267–1268.\n\nThe atlas draws Upper and Lower Sodden as one region bounded by the Yaruga and the Ina.",
+   "zh": "索登是雅鲁加河北岸的一片土地，分为上索登与下索登，夹在布洛克莱昂、泰莫利亚与河流之间。作为与辛特拉隔河相望的第一片北方土地，它首当其冲地承受了尼弗迦德战争的打击。\n\n1263 年辛特拉陷落后，此地先后发生两场战役。第二场在索登山上，北方军队与一群术士挡住了尼弗迦德的推进；十四名术士阵亡，被人们铭记为“山丘十四人”。1267—1268 年间，索登再度成为战场。\n\n本图集将上下索登绘为一个区域，以雅鲁加河与伊纳河为界。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "baptism-of-fire",
+   "saga"
+  ]
+ },
+ "sodden-hill": {
+  "summary": {
+   "en": "The hill where Northern armies and mages halted Nilfgaard in 1263; fourteen mages fell there.",
+   "zh": "1263 年北方军队与术士挡住尼弗迦德的山丘，十四名术士在此阵亡。"
+  },
+  "body": {
+   "en": "Sodden Hill is the site of the second battle of Sodden in 1263, the battle that stopped Nilfgaard’s first advance into the North. Mages fought there alongside the armies, and the battle was won at a heavy price: fourteen mages died, and a monument on the hill bears their names.\n\nThe sorceress Triss Merigold was at first counted among the dead and is still sometimes called the Fourteenth of the Hill, though she survived. Yennefer also fought there. The battle and its dead are remembered through the novels as the moment the mages stood with the North.",
+   "zh": "索登山是 1263 年第二次索登战役的战场，这场战役阻止了尼弗迦德对北方的第一次推进。术士与军队并肩作战，胜利代价惨重：十四名术士阵亡，山上的纪念碑刻着他们的名字。\n\n女术士特莉丝·梅莉葛德起初被算作阵亡者之一，至今仍有人称她为“山丘第十四人”，尽管她幸存了下来；叶奈法也曾参战。在小说中，这场战役及其亡者被铭记为术士与北方站在一起的时刻。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "brenna": {
+  "summary": {
+   "en": "The site in Temeria of the Battle of Brenna in 1268, the decisive Northern victory of the second war.",
+   "zh": "泰莫利亚境内 1268 年布雷纳之战的战场，第二次战争中北方的决定性胜利。"
+  },
+  "body": {
+   "en": "Brenna is the place in Temeria, near the fortress of Mayena, where the Battle of Brenna was fought in 1268. A Northern army under the Temerian constable Jan Natalis met the Nilfgaardian army of Menno Coehoorn, which had come north to relieve the siege of Mayena, and after a day of very heavy losses the Nilfgaardians were routed.\n\n*The Lady of the Lake* tells the battle in part through the eyes of a field surgeon and her helpers, and it is one of the bloodiest scenes in the novels. The victory led to the Peace of Cintra the same year.\n\nThe atlas marks the battlefield; the precise location is the editors’ placing.",
+   "zh": "布雷纳位于泰莫利亚，靠近马耶纳（Mayena）要塞，1268 年布雷纳之战在此打响。泰莫利亚统帅扬·纳塔利斯（Jan Natalis）率领的北方军队，迎战北上为马耶纳解围的门诺·库霍恩（Menno Coehoorn）所部尼弗迦德大军，经过一整天的惨重伤亡，尼弗迦德军溃败。\n\n《湖中女士》部分透过一位战地外科医生及其助手的视角讲述了这场战役，这是小说中最血腥的场面之一。此战的胜利促成了同年的辛特拉和约。\n\n本图集标出了战场位置，具体地点为编者安排。"
+  },
+  "sources": [
+   "lady-of-the-lake"
+  ]
+ },
+ "brugge": {
+  "summary": {
+   "en": "A small Northern kingdom on Brokilon’s northern edge, which bowed to Nilfgaard during the second war.",
+   "zh": "布洛克莱昂北缘的北方小国，在第二次战争中向尼弗迦德称臣。"
+  },
+  "body": {
+   "en": "Brugge is a small kingdom between Temeria and the forest of Brokilon, with Verden to the west and Sodden to the east. Like its neighbours it has long pressed against the dryads’ forest for timber and land.\n\nIn the novels, when Nilfgaard renews the war in 1267, Brugge’s king submits to the Empire rather than fight, and the kingdom comes under imperial control; it is one of the lands whose fate is settled again at the Peace of Cintra. The sources say little else about it.\n\nThe atlas places Brugge on the north side of Brokilon; its borders are the editors’ drawing.",
+   "zh": "布鲁格是夹在泰莫利亚与布洛克莱昂森林之间的小王国，西邻维登，东接索登。与邻国一样，它长期为了木材和土地蚕食树精的森林。\n\n小说中，1267 年尼弗迦德重启战端时，布鲁格国王选择向帝国称臣而非抵抗，王国落入帝国掌控；辛特拉和约再次决定了它的归属。出处对它的其他情况着墨甚少。\n\n本图集将布鲁格置于布洛克莱昂北侧，边界为编者所绘。"
+  },
+  "sources": [
+   "time-of-contempt",
+   "saga"
+  ]
+ },
+ "verden": {
+  "summary": {
+   "en": "A coastal kingdom north of the Yaruga’s mouth, bordering Brokilon, whose king sends Geralt to the dryads.",
+   "zh": "雅鲁加河口以北的沿海王国，与布洛克莱昂接壤，其国王曾派杰洛特出使树精。"
+  },
+  "body": {
+   "en": "Verden lies on the coast north of the mouth of the Yaruga, with Cidaris to the north and the forest of Brokilon on its eastern side. Its quarrels with the dryads over the forest’s edge are an old story.\n\nIn *The Sword of Destiny* King Ervyll of Verden sends Geralt into Brokilon with an ultimatum for Queen Eithné, after the dryads killed Verden’s woodcutters. During the second war, in the novels, Verden passes under Nilfgaard’s control as the Northern defence on the coast collapses.\n\nThe atlas draws Verden as a coastal strip between Cidaris and the Yaruga.",
+   "zh": "维登位于雅鲁加河口以北的海岸，北邻希达里斯，东侧是布洛克莱昂森林。它与树精为森林边缘的争执由来已久。\n\n短篇《命运之剑》中，树精杀死了维登的伐木工，维登国王埃尔维尔（Ervyll）遂派杰洛特带着最后通牒进入布洛克莱昂面见艾思娜女王。小说中，第二次战争期间北方海岸防线崩溃，维登落入尼弗迦德掌控。\n\n本图集将维登绘为希达里斯与雅鲁加河之间的一条沿海地带。"
+  },
+  "sources": [
+   "sword-of-destiny",
+   "saga"
+  ]
+ },
+ "kerack": {
+  "summary": {
+   "en": "A small coastal kingdom south of Novigrad, the setting of the novel Season of Storms.",
+   "zh": "诺维格瑞以南的沿海小国，小说《风暴季节》的舞台。"
+  },
+  "body": {
+   "en": "Kerack is one of the smallest Northern kingdoms, a strip of coast with a port city of the same name. *Season of Storms* is set largely there: Geralt is arrested in Kerack, loses his swords, and becomes entangled with the sorceress Lytta Neyd, called Coral, who lives in the city, and with the scheming court of its old king Belohun.\n\nThe kingdom matters more for its harbour and its trade than for its size. The saga novels mention it only in passing, and its later fate in the wars is not clearly told.\n\nThe atlas places Kerack between Velen and Cidaris on the coast.",
+   "zh": "克拉克是北方最小的王国之一，一片沿海地带，有一座同名港城。《风暴季节》大部分情节发生在这里：杰洛特在克拉克被捕、丢了佩剑，并卷入与城中女术士莉塔·奈德（Lytta Neyd，人称“珊瑚”）的纠葛，以及老国王贝洛洪（Belohun）宫廷的阴谋之中。\n\n这个王国的重要性在于港口与贸易，而非疆域。正传小说对它只是一笔带过，它在后来战争中的命运也没有明确交代。\n\n本图集将克拉克置于威伦与希达里斯之间的海岸。"
+  },
+  "sources": [
+   "season-of-storms"
+  ]
+ },
+ "kerack-city": {
+  "summary": {
+   "en": "The port city of the kingdom of Kerack, where most of Season of Storms takes place.",
+   "zh": "克拉克王国的港城，《风暴季节》大部分情节的发生地。"
+  },
+  "body": {
+   "en": "The city of Kerack is the capital and harbour of the small kingdom of the same name. In *Season of Storms* it is where Geralt is jailed on a false charge, where the sorceress Coral has her house, and where the intrigues around King Belohun’s succession play out.\n\nThe novel shows a busy port with a mixed population and a royal court more interested in money than in honour. The atlas places the city on the coast; the sources give no map.",
+   "zh": "克拉克城是同名小王国的首都与港口。在《风暴季节》中，杰洛特因诬告在此入狱，女术士珊瑚在城中有宅邸，围绕贝洛洪国王继承权的种种阴谋也在这里上演。\n\n小说描绘了一座繁忙的港口，居民混杂，王室宫廷对金钱的兴趣远胜荣誉。本图集将城市置于海岸，出处并未提供地图。"
+  },
+  "sources": [
+   "season-of-storms"
+  ]
+ },
+ "crows-perch": {
+  "summary": {
+   "en": "The fortress in Velen held by the Bloody Baron in Wild Hunt.",
+   "zh": "威伦的要塞，《狂猎》中血腥男爵的据点。"
+  },
+  "body": {
+   "en": "Crow’s Perch is a fortified manor in Velen, the seat of Philip Strenger, known as the Bloody Baron, who rules this part of the war-torn land in *Wild Hunt*. Geralt comes there looking for news of Ciri, and the baron’s help is bought at the price of finding his missing wife and daughter — one of the game’s best-known stories, which touches the crones of Crookback Bog.\n\nThe fortress stands on high ground and is one of the few places of order in Velen. Its fate after the baron’s story depends on the player’s choices.",
+   "zh": "乌鸦窝是威伦的一座设防庄园，是人称“血腥男爵”的菲利普·斯特伦格（Philip Strenger）的据点，他在《狂猎》中统治着这片饱受战火的土地的一角。杰洛特来此打听希里的消息，男爵开出的条件是找回他失踪的妻女——这是游戏中最著名的故事之一，还牵涉到驼背沼泽的老巫婆们。\n\n要塞建在高地上，是威伦少有的秩序之地。男爵的故事结束后它的命运取决于玩家的选择。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "kaer-trolde": {
+  "summary": {
+   "en": "The fortress on Ard Skellig that is the seat of the islands’ ruler in Wild Hunt.",
+   "zh": "大史凯利杰岛上的要塞，《狂猎》中群岛统治者的驻地。"
+  },
+  "body": {
+   "en": "Kaer Trolde is the stronghold of Ard Skellig, built on the coast of the largest island of the archipelago. In *Wild Hunt* it is the seat of Jarl Crach an Craite and the place where the clans gather to choose a new king or queen of the isles after King Bran’s death.\n\nThe fortress and its harbour are the political centre of Skellige; Ciri spent time on the isles as a child: her grandmother Calanthe’s second husband, Eist Tuirseach, was an islander.",
+   "zh": "凯尔·卓尔德是大史凯利杰岛的要塞，建在群岛最大岛屿的海岸上。在《狂猎》中，它是雅尔克拉茨·安·克莱特（Crach an Craite）的驻地，也是布兰国王死后各氏族聚会推举新王或新女王的地方。\n\n这座要塞及其港口是史凯利杰的政治中心；希里幼年曾在群岛生活：她外祖母卡兰瑟的第二任丈夫艾斯特·图尔塞克（Eist Tuirseach）便是岛民。"
+  },
+  "sources": [
+   "tw3"
+  ]
+ },
+ "ban-ard": {
+  "summary": {
+   "en": "A town of Kaedwen with the school of magic for young men, the counterpart of Aretuza.",
+   "zh": "科德温的城镇，设有男子魔法学院，与艾瑞图萨相对应。"
+  },
+  "body": {
+   "en": "Ban Ard is a town in Kaedwen best known for its academy of magic, where boys with the talent are trained to become sorcerers, as girls are at Aretuza on Thanedd. Many of the Northern mages in the novels came out of its school.\n\nIts name also appears in the history of the North’s politics, since meetings of the kings and mages were sometimes held in Kaedwen. The atlas places Ban Ard south-west of Ard Carraigh; the sources do not describe its streets.",
+   "zh": "班·阿德是科德温的一座城镇，以魔法学院闻名：这里培养有天赋的少年成为术士，正如萨内德岛的艾瑞图萨培养少女。小说中许多北方术士都出自这所学院。\n\n由于北方诸王与术士的会议有时在科德温举行，它的名字也出现在北方的政治史中。本图集将班·阿德置于阿德·卡瑞西南；出处并未描写它的街巷。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "time-of-contempt"
+  ]
+ },
+ "ard-carraigh": {
+  "summary": {
+   "en": "The capital of Kaedwen, seat of King Henselt.",
+   "zh": "科德温首都，汉塞特国王的驻地。"
+  },
+  "body": {
+   "en": "Ard Carraigh is the capital of Kaedwen. In the novels and in *Assassins of Kings* the kingdom is ruled by King Henselt, a hard, ambitious man who uses the war and Aedirn’s collapse to seize land across the border.\n\nArd Carraigh is the royal seat from which Kaedwen’s campaigns are directed. Kaer Morhen, the old witcher keep, lies in the mountains of the same kingdom, and the school of magic at Ban Ard is not far away.\n\nThe sources describe the city itself only briefly; its place on the map is the editors’.",
+   "zh": "阿德·卡瑞是科德温的首都。在小说和《刺客之王》中，王国由国王汉塞特统治，他强硬而野心勃勃，趁战争与亚甸崩溃之机越境夺地。\n\n阿德·卡瑞是指挥科德温历次征战的王都。古老的猎魔人要塞凯尔·莫罕位于同一王国的山中，班·阿德的魔法学院也相距不远。\n\n出处对城市本身着墨不多；其地图位置为编者安排。"
+  },
+  "sources": [
+   "blood-of-elves",
+   "tw2"
+  ]
+ },
+ "ellander": {
+  "summary": {
+   "en": "A Temerian town and principality, home of the temple of Melitele where Ciri was schooled by the priestess Nenneke.",
+   "zh": "泰莫利亚的城镇与公国，梅里泰莉神殿所在地，希里曾在此受女祭司南尼克教导。"
+  },
+  "body": {
+   "en": "Ellander is a town and principality in Temeria. It is best known in the novels for the temple of Melitele nearby, a sanctuary of the goddess of harvest and motherhood run by the priestess Nenneke, an old friend of Geralt.\n\nGeralt recovers at the temple in the frame story of *The Last Wish*, and in *Blood of Elves* he brings Ciri there to be taught reading, history and manners among the novices before Yennefer begins training her in magic.\n\nThe atlas places Ellander in southern Temeria; the sources give no precise map.",
+   "zh": "艾兰德是泰莫利亚的一座城镇与公国。在小说中，它最出名的是附近的梅里泰莉神殿——供奉丰收与母性女神的圣所，由杰洛特的老友、女祭司南尼克（Nenneke）主持。\n\n在《最后的愿望》的框架故事中，杰洛特在神殿养伤；《精灵之血》中，他把希里送到这里，让她在见习修女中学习读写、历史与礼仪，之后叶奈法才开始教她魔法。\n\n本图集将艾兰德置于泰莫利亚南部；出处并未给出精确地图。"
+  },
+  "sources": [
+   "last-wish",
+   "blood-of-elves"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "regions": 42,
+  "land": 39,
+  "water": 3,
+  "groups": 6,
+  "verticesBefore": 744,
+  "verticesAfter": 14040,
+  "arcs": 116,
+  "atlasBytes": 48670,
+  "linesBytes": 7066,
+  "stats": {
+    "regions": 42,
+    "polygons": 42,
+    "rings": 51,
+    "vertices": 15273,
+    "distinctVertices": 8226,
+    "distinctEdges": 8258,
+    "sharedEdges": 7015,
+    "bounds": [
+      -5.15453,
+      29.441016,
+      45.15453,
+      59.389126
+    ],
+    "depths": [
+      42
+    ]
+  }
+}

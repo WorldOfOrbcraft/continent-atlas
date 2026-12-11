@@ -1,0 +1,369 @@
+{
+ "northern-kingdoms": {
+  "summary": {
+   "en": "The northern realms of the Continent, a shifting patchwork of kingdoms, duchies and free cities whose rivalries often gave way to a common fear of Nilfgaard.",
+   "zh": "大陆北方的诸王国与公国，彼此时有争执，却常因惧怕尼弗迦德而暂时携手。"
+  },
+  "body": {
+   "en": "The Northern Kingdoms are the many human realms of the Continent’s north, among them Temeria, Redania, Aedirn, Kaedwen, Kovir and Poviss, Lyria and Rivia, and Cidaris. Their rulers often quarrelled over borders, trade and old grievances, and their alliances were rarely stable for long.\n\nThe great outside threat is Nilfgaard, the empire to the south. The wars in the books and games turn largely on whether the northern realms can set their rivalries aside long enough to face it together. Their unity is always uneasy, and the games show Temerian, Redanian and Nilfgaardian interests pulling in different directions.\n\nThe region is best understood as a shifting alliance rather than a single state. Borders, rulers and loyalties change over time, and the games and novels do not always agree on who held which throne at a given moment. The atlas describes these changes in broad terms only.",
+   "zh": "北方诸国是大陆北部众多人类王国的统称，其中包括泰莫利亚、瑞达尼亚、亚甸、科德温、科维尔与波维斯、莉瑞亚与利维亚，以及希达里斯。各国君主常为边界、贸易和旧怨争执，结成的同盟也很少长久。\n\n最大的外部威胁来自南方的帝国尼弗迦德。书籍与游戏中的战争，很大程度上取决于北方诸国能否搁置纷争，共同抵御它。这种团结始终不稳固，游戏中泰莫利亚、瑞达尼亚与尼弗迦德的利益常常朝不同方向拉扯。\n\n这一地区最好理解为一个不断变动的联盟，而非单一国家。边界、君主与效忠关系都会随时间改变，游戏与小说对某个时期究竟由谁执掌哪座王座，说法也不尽一致。本图鉴仅作概括性描述。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ],
+  "uncertain": [
+   "exact borders between the northern kingdoms at any given date",
+   "which ruler held which throne after the Northern Wars"
+  ]
+ },
+ "skellige": {
+  "summary": {
+   "en": "An archipelago of rocky islands far out at sea, home to seafaring clans whose culture centres on ships, feasts, oaths and fierce independence.",
+   "zh": "位于远海的岩石群岛，居民为航海氏族，文化围绕战船、宴席、誓言与坚定的独立精神。"
+  },
+  "body": {
+   "en": "The Skellige Isles are an archipelago of islands in the sea west of the mainland. Their people are seafarers organised into clans, and their culture centres on ships, feasts, oaths and song. Ard Skellig, the largest island, is the political heart of the group.\n\nThe islanders are known for their independence and their boldness in war. In the games they are often drawn into the affairs of the northern realms, sometimes as allies and sometimes as rivals, and they are shown as a people proud of their own customs and hospitality.\n\nThe atlas describes the islands only in broad terms. The exact political structure, the number of clans and the details of their alliances vary between sources, and those differences are not settled here.",
+   "zh": "史凯利杰群岛是位于大陆之外寒冷海域中的一组岛屿。岛民以氏族为单位组织起来，以航海为生，文化围绕战船、宴席、誓言与歌谣展开。最大的大史凯利杰岛是群岛的政治中心。\n\n岛民以独立自主和作战时的勇猛著称。在游戏中，他们常被卷入北方诸国的事务，有时是盟友，有时是对手，同时也以其独特的习俗与好客传统示人。\n\n本图鉴只作概括描述。各资料对政治结构、氏族数量以及结盟细节的说法并不一致，这些差异在此不作定论。"
+  },
+  "sources": [
+   "tw2",
+   "tw3"
+  ],
+  "uncertain": [
+   "the number and names of the clans",
+   "the exact political structure of the archipelago"
+  ]
+ },
+ "imperial-north": {
+  "summary": {
+   "en": "The provinces north of the Amell mountains that came under Nilfgaardian rule as the empire expanded, many of them former kingdoms with their own lingering histories.",
+   "zh": "阿梅尔山以北的诸省，随帝国扩张并入尼弗迦德统治，许多曾是独立王国，仍保留着各自的历史。"
+  },
+  "body": {
+   "en": "The imperial provinces north of the Amell are the parts of the Continent that came under Nilfgaardian rule as the empire grew. Several were once independent kingdoms or duchies, and their names still carry that history. Cintra is the best known example in the sources, while most of the others are named only in passing.\n\nFor the atlas, the important point is political rather than geographical. These lands are governed from the empire, and their people live under imperial law while often keeping much of their older identity. Toussaint, a duchy with a distinct history, is also grouped here.\n\nThe map is approximate, so no exact borders or sizes are given. Where the novels and games differ about a province’s status, the individual entries say so.",
+   "zh": "阿梅尔山以北的帝国诸省，是随着帝国版图扩张而落入尼弗迦德统治的大陆土地。其中数处原为独立的王国或公国，地名至今仍保留着那段历史。辛特拉是资料中最著名的例子，其余多数省份只是顺带提及。\n\n对本图鉴而言，重要的是政治归属而非地理位置。这些土地由帝国派员治理，居民生活在帝国法律之下，却往往保留着许多旧有的认同。陶森特是一个历史独特的公国，也归入此类。\n\n地图仅为示意，因此这里不给出精确的边界与面积。若小说与游戏对某个省份的地位说法不同，各条目会分别注明。"
+  },
+  "sources": [
+   "tw1",
+   "tw3",
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "the internal administration of each province",
+   "the exact status of Toussaint relative to the empire"
+  ]
+ },
+ "imperial-south": {
+  "summary": {
+   "en": "Nilfgaard, the empire of the south, and its southern provinces, a realm of gold-trimmed power and imperial ambition that dominates the wars of the north.",
+   "zh": "南方帝国尼弗迦德及其南方诸省，以金色辉煌的权势与扩张野心主导着北方的战争。"
+  },
+  "body": {
+   "en": "The southern group is led by Nilfgaard, the empire that threatens the northern realms throughout the sagas and games. Its imperial ambitions drive most of the large conflicts of the Continent, and its armies and politics set the terms for much of what happens to the north.\n\nBeside Nilfgaard itself lie a few southern provinces, including Vicovaro, Gemmera and Etolia. These are mentioned only in passing in the sources. What is known is that they are provinces of the empire, and little more is recorded about their rulers, economies or customs.\n\nNilfgaard’s capital is the City of the Golden Towers. The atlas gives no exact distances or sizes for the southern lands, since the map is approximate and the sources are limited.",
+   "zh": "南方诸地以尼弗迦德为首，这一帝国在整部系列小说与游戏中都对北方诸国构成威胁。它的扩张野心推动了大陆上的多数大规模冲突，其军队与政治深刻影响着北方的命运。\n\n除尼弗迦德本土外，南方还有数个省份，包括维可瓦罗、杰玛拉与伊托利亚。资料中对它们只是顺带提及。已知的是它们都是帝国的省份，至于其统治者、经济与风俗，记载很少。\n\n尼弗迦德的首都是金塔之城。由于地图仅为示意且资料有限，本图鉴不给出南方各地的精确距离或面积。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3",
+   "blood-of-elves"
+  ],
+  "uncertain": [
+   "the rulers and economies of the minor southern provinces"
+  ]
+ },
+ "east": {
+  "summary": {
+   "en": "The Blue Mountains and the lands beyond them, a distant eastern frontier whose peoples and deserts appear in the sources mainly from afar.",
+   "zh": "蓝山及其以东的土地，是遥远的东方边疆，其民族与沙漠在资料中多只是远远地提及。"
+  },
+  "body": {
+   "en": "The east of the Continent is defined by the Blue Mountains, a great range that separates the familiar northern and southern lands from the lands beyond. The sources describe this eastern frontier mainly from a distance, and the people who live there are seen by most of the Continent as strangers.\n\nZerrikania, a land of deserts and its own customs, is the best known of the eastern realms in the sources. The lands beyond the Blue Mountains are otherwise described only in general terms, and their rulers, cities and history are rarely recorded in detail.\n\nBecause the map is approximate and the sources are scattered, the atlas does not describe the exact extent of the eastern lands or the distances between them. Readers should treat the east as a frontier of hearsay rather than a fully mapped region.",
+   "zh": "大陆东部以蓝山为界。蓝山是一道广阔的山脉，将熟悉的南北土地与山脉另一侧的世界隔开。资料中对这一东方边疆多是远观式的描述，生活在那里的人，在大陆多数人眼中都是陌生人。\n\n泽瑞坎尼亚是资料中东方诸地里最为人所知的一处，那里有沙漠与独特的习俗。蓝山以东的其他土地则只有笼统描述，其统治者、城市与历史很少有详细记载。\n\n由于地图仅为示意，资料又零散，本图鉴不描述东方诸地的确切范围或彼此间的距离。读者应将东方看作一块以传闻为主的边疆，而非完整测绘过的地区。"
+  },
+  "sources": [
+   "tw3",
+   "tw2"
+  ],
+  "uncertain": [
+   "the exact extent of the eastern lands",
+   "the rulers and cities beyond the Blue Mountains"
+  ]
+ },
+ "kovir": {
+  "summary": {
+   "en": "Kovir and Poviss, two neighbouring northern lands known in the sources for their wealth, trade and industrious, cosmopolitan cities.",
+   "zh": "科维尔与波维斯是两块相邻的北方土地，资料中以财富、贸易与勤勉而多元的城市著称。"
+  },
+  "body": {
+   "en": "Kovir and Poviss are two neighbouring lands in the north, usually named together in the sources. Kovir is the richer and more widely mentioned of the two, known for its trade, its merchants and its towns, which are described as busy and cosmopolitan.\n\nThe capital, Lan Exeter, is the best known Kovir city in the sources, and Pont Vanis, a city of canals, is another. Both reflect a land that values craft, commerce and engineering more than the old feudal courts of some of its neighbours.\n\nPoviss is less often described in detail. The atlas does not give its borders, its rulers or the exact nature of its ties to Kovir, since the sources differ on these points and little firm detail is recorded.",
+   "zh": "科维尔与波维斯是北方的两块相邻土地，资料中常将两者并提。科维尔的名声与记载都更多，以贸易、商人与城镇著称，其城镇被描述为繁忙而多元。\n\n首府兰·埃克塞特是资料中最为人知的科维尔城市，另有以运河闻名的庞特·瓦尼斯。两地都体现出一种重视手艺、商业与工程的风气，与某些邻国的旧式封建宫廷颇为不同。\n\n波维斯的细节记载较少。由于资料在这些问题上说法不一，且可靠细节不多，本图鉴不给出其边界、统治者以及与科维尔的确切关系。"
+  },
+  "sources": [
+   "tw3",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "the borders of Poviss",
+   "the rulers of Poviss",
+   "the precise relationship between Kovir and Poviss"
+  ]
+ },
+ "hengfors-league": {
+  "summary": {
+   "en": "The Hengfors League, a northern grouping named in the sources, of which little firm detail is recorded.",
+   "zh": "亨佛斯联盟，资料中提及的北方联盟，可靠记载很少。"
+  },
+  "body": {
+   "en": "The Hengfors League is a grouping in the northern lands that the sources name, but it is not described in much detail. It appears as a league of communities rather than a single kingdom, and it is best treated as a minor entity in the wider northern picture.\n\nThe atlas does not know its members, its rulers or its exact extent, and it does not guess at its institutions. Anything beyond the bare fact of its existence would risk inventing detail the sources do not give.\n\nReaders who want more should consult the games and novels directly, since the summaries here are deliberately limited. The entry will be revised if clearer and firmer information becomes available.",
+   "zh": "亨佛斯联盟是资料中提及的北方一个联合体，但记载并不详细。它更像是若干社群结成的联盟，而非单一王国，在整体北方格局中应视为次要的存在。\n\n本图鉴不知道它的成员、统治者或确切范围，也不对其制度作出猜测。若超出其存在本身，便可能编造资料中并无的细节。\n\n希望深入了解的读者，应直接查阅游戏与小说，因为这里的概述刻意保持克制。若日后有更清楚可靠的资料，本条目将予以修订。"
+  },
+  "sources": [
+   "tw3"
+  ],
+  "uncertain": [
+   "its members",
+   "its rulers or governing institutions",
+   "its exact extent"
+  ]
+ },
+ "redania": {
+  "summary": {
+   "en": "A northern kingdom with its capital at Tretogor, known for its political intrigue, its secret service and the university city of Oxenfurt.",
+   "zh": "北方王国，首都为崔托格，以政治阴谋、秘密情报机构与大学城奥克森福特著称。"
+  },
+  "body": {
+   "en": "Redania is a northern kingdom whose capital is Tretogor. It is known in the games and novels for its court politics, its intelligence services and a long rivalry with its neighbours. Its king in the games is Radovid V, whose reign is central to several of the plots of the Witcher 3.\n\nOxenfurt, the university city in Redania, is among the most important places in the kingdom. Its scholars and academic life give the realm a reputation for learning that sits alongside its reputation for scheming.\n\nRedania’s relations with Nilfgaard, and its role in the wars of the north, are told differently in the novels and the games. Where those accounts disagree, the atlas notes the difference rather than choosing one account silently.",
+   "zh": "瑞达尼亚是北方的一个王国，首都为崔托格。在游戏与小说中，它以宫廷政治、情报机构以及与邻国长期的对立而闻名。游戏中它的国王是拉多维德五世，其统治是《巫师3》多条剧情的核心。\n\n位于瑞达尼亚境内的大学城奥克森福特，是王国中最重要的地方之一。那里的学者与学术生活，让这个王国在以阴谋著称的同时，也拥有学识之邦的声誉。\n\n瑞达尼亚与尼弗迦德的关系，以及它在北方战争中的角色，在小说与游戏中的讲述并不相同。两种说法不一致时，本图鉴会注明差异，而不会无声地择取其一。"
+  },
+  "sources": [
+   "tw2",
+   "tw3",
+   "tw3-hos"
+  ],
+  "uncertain": [
+   "the precise borders of Redania in each source",
+   "the dates of Radovid V’s reign"
+  ]
+ },
+ "novigrad": {
+  "summary": {
+   "en": "The Free City of Novigrad, an independent northern city of merchants, guilds and religious power, governed apart from the kingdoms around it.",
+   "zh": "诺维格瑞自由市，北方独立城市，由商人、行会与宗教势力共同影响，不隶属周边各王国。"
+  },
+  "body": {
+   "en": "The Free City of Novigrad is an independent city in the north, governed apart from the kingdoms around it. Its power rests with merchants, guilds and a council, and it is known as a centre of trade in the games.\n\nReligious authority is also strong in Novigrad. The sources describe the city as a place where faith and politics are closely bound, and where the church and its institutions have a visible presence in public life.\n\nThe city is shown in the games as crowded, commercially driven and divided by its own factions. The atlas does not describe the city’s exact population or its internal offices, since the sources differ on these details and the games change them over time.",
+   "zh": "诺维格瑞自由市是北方一座独立的城市，不隶属周边的任何王国。它的权力主要掌握在商人、行会与议会手中，在游戏中被视为重要的贸易中心。\n\n宗教势力在城中同样强大。资料中，这座城市是信仰与政治紧密相连的地方，教会及其机构在公共生活中有着显著的存在感。\n\n游戏中的诺维格瑞人口稠密、商业活跃，并因内部派系而分裂。由于资料对这些细节说法不一，且游戏中的设定随时间有所变化，本图鉴不给出城市的确切人口或内部官职。"
+  },
+  "sources": [
+   "tw3",
+   "tw3-hos"
+  ],
+  "uncertain": [
+   "the exact population of the city",
+   "the internal offices and their holders"
+  ]
+ },
+ "thanedd": {
+  "summary": {
+   "en": "Thanedd, an island off the coast of the north, home to Aretuza, the academy of sorceresses, and the scene of a deadly coup against the mages gathered there.",
+   "zh": "萨内德岛，位于北方海岸外，岛上有女法师学院艾瑞图萨，也是针对聚集于此的法师的一场致命政变之地。"
+  },
+  "body": {
+   "en": "Thanedd is an island in the north that holds Aretuza, the academy of sorceresses. The academy is one of the great centres of magical learning on the Continent, and the island is closely tied to the affairs of the mages.\n\nThanedd is best known in the sources for a coup there, in which many mages gathered on the island were killed. The event has deep consequences for the mages and for the political balance of the northern realms, and its causes and participants are presented differently across the games and novels.\n\nBecause the accounts differ on who planned the coup and how it was carried out, the atlas describes only the outline. Readers should look to the individual sources for the details of that event.",
+   "zh": "萨内德岛位于北方，岛上有女法师学院艾瑞图萨。该学院是大陆上重要的魔法学府之一，这座岛也与法师们的事务紧密相连。\n\n资料中，萨内德岛最为人知的是岛上发生的一场政变，许多聚集于此的法师在变故中丧生。这一事件对法师群体以及北方诸国的政治平衡都有深远影响，而其起因与参与者，在游戏与小说中的表述各不相同。\n\n由于各种说法在谁策划了政变以及如何实施上并不一致，本图鉴只描述大致轮廓。想了解细节的读者，应查阅相关原始资料。"
+  },
+  "sources": [
+   "tw3",
+   "tw2"
+  ],
+  "uncertain": [
+   "who planned the coup and its full chain of events",
+   "the number of mages killed"
+  ]
+ },
+ "kaedwen": {
+  "summary": {
+   "en": "A northern kingdom of hardy people and cold mountains, home to the fortress of Kaer Morhen and the capital Ard Carraigh.",
+   "zh": "北方王国，居民坚韧，多高山严寒，境内有凯尔·莫罕要塞，首都为阿德·卡瑞。"
+  },
+  "body": {
+   "en": "Kaedwen is a northern kingdom known for its hardy people and its cold mountains. Its capital is Ard Carraigh, and the fortress of Kaer Morhen, the stronghold of the witchers, lies in its mountains and is one of the most important places in the sagas.\n\nThe kingdom’s character is shaped by its harsh land. Its people are described as durable and independent, and its rulers have had to contend with the difficult terrain as well as with their neighbours.\n\nKaer Morhen is treated in its own entry. Here the atlas describes only the broad character of the kingdom, since the sources give limited detail on its government and the names of its rulers at different times.",
+   "zh": "科德温是北方的一个王国，以坚韧的居民和寒冷的山地著称。首府为阿德·卡瑞，猎魔人的据点凯尔·莫罕便坐落于其山区，是系列作品中最重要的地点之一。\n\n严酷的土地塑造了这个王国的性格。资料中，这里的人民坚韧而独立，统治者既要应对艰险的地形，也要应对邻国。\n\n凯尔·莫罕另有专门条目。此处仅概括这一王国的大致性格，因为资料对其政府及不同时期统治者的名字记载有限。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ],
+  "uncertain": [
+   "the names of Kaedwen’s rulers at different times",
+   "the internal government of the kingdom"
+  ]
+ },
+ "aedirn": {
+  "summary": {
+   "en": "A northern kingdom with its capital at Vengerberg, long at odds with Temeria and shaped by the wars that tested the northern realms.",
+   "zh": "北方王国，首都为温格堡，长期与泰莫利亚对立，并在考验北方诸国的战争中深受影响。"
+  },
+  "body": {
+   "en": "Aedirn is a northern kingdom whose capital is Vengerberg. It is known in the games and novels for its long rivalry with Temeria and for its role in the wars that tested the northern realms. Vergen, a town in Aedirn, is also named in the sources.\n\nThe kingdom is also associated with the elves of Dol Blathanna, a neighbouring land whose history is closely tied to the north. The sources show Aedirn’s politics as shaped by these neighbours, by its own nobles and by the pressure of the wars.\n\nThe names of Aedirn’s rulers at particular times differ across the games, and the atlas does not give them here. Readers should check the individual sources for the reigns of its kings.",
+   "zh": "亚甸是一个北方王国，首都为温格堡。它在游戏与小说中以同泰莫利亚的长期对立，以及在考验北方诸国的战争中的角色而著称。亚甸境内的维尔根也在资料中有所提及。\n\n这个王国还与邻地多尔·布雷坦纳的精灵有所关联，后者的历史与北方紧密相连。资料中，亚甸的政治受到这些邻居、本国贵族以及战争压力的共同塑造。\n\n亚甸不同时期统治者的名字在各游戏中有所出入，本图鉴不在此列出。想了解其国王在位情况的读者，应查阅相应的原始资料。"
+  },
+  "sources": [
+   "tw2",
+   "thronebreaker"
+  ],
+  "uncertain": [
+   "the names and reigns of Aedirn’s kings",
+   "the exact borders with Temeria"
+  ]
+ },
+ "dol-blathanna": {
+  "summary": {
+   "en": "Dol Blathanna, the elven land of forests and marshes in the north, whose people have a long and often troubled history with the human kingdoms.",
+   "zh": "多尔·布雷坦纳，北方的精灵之地，有森林与沼泽，其居民与人类王国有着漫长而多波折的历史。"
+  },
+  "body": {
+   "en": "Dol Blathanna is an elven land in the north, known for its forests and marshes. Its people are elves, and their history is closely bound to the human kingdoms around them, which have often treated them with suspicion or outright hostility.\n\nThe sources describe Dol Blathanna as a place of old memory, where the elves keep their own customs and traditions. The land has also been caught up in the rivalries of its human neighbours, and its status within the wider political picture has shifted over time.\n\nThe atlas does not describe its exact borders or the names of its elven leaders, since the sources differ and the details are not firmly recorded. The entry gives only the broad character of the land and its people.",
+   "zh": "多尔·布雷坦纳是北方的一片精灵之地，以森林与沼泽著称。这里的居民是精灵，其历史与周围的人类王国紧密相连，而人类王国常以猜忌甚至敌意对待他们。\n\n资料中，多尔·布雷坦纳是一个承载古老记忆的地方，精灵在此保留着自己的习俗与传统。这片土地也被卷入了人类邻国的争斗之中，其在整体政治格局中的地位随时间有所变化。\n\n由于资料说法不一，且细节记载并不牢靠，本图鉴不描述其确切边界或精灵领袖的名字。此条目只给出这片土地与其居民的大致性格。"
+  },
+  "sources": [
+   "tw2",
+   "tw3"
+  ],
+  "uncertain": [
+   "the exact borders of Dol Blathanna",
+   "the names of its elven leaders"
+  ]
+ },
+ "temeria": {
+  "summary": {
+   "en": "A northern kingdom with its capital at Vizima, a land of towns and farms whose king and people feature in the first wars of the north.",
+   "zh": "北方王国，首都为维吉玛，多为城镇与农田，其国王与百姓在北方早期的战争中有着重要角色。"
+  },
+  "body": {
+   "en": "Temeria is a northern kingdom whose capital is Vizima. It is a land of towns, farms and villages, and it appears throughout the games and novels as one of the main northern realms. Its king in the games is Foltest, whose court and decisions shape much of the early story.\n\nTemeria is also home to towns such as Maribor, Flotsam and White Orchard. The sources show its people as hardworking and loyal to their land, and the kingdom is often drawn into the wars of the north alongside its neighbours.\n\nThe atlas does not give the exact borders of Temeria or the dates of its various rulers, since these vary between the games and the novels. The entry describes only the broad character of the kingdom.",
+   "zh": "泰莫利亚是北方的一个王国，首都为维吉玛。这里多为城镇、农田与村落，在游戏与小说中都是北方的主要王国之一。游戏中它的国王是福尔泰斯特，其宫廷与决策塑造了许多早期剧情。\n\n泰莫利亚境内还有马里波、弗罗依堡与白果园等城镇。资料中，它的百姓勤劳，忠于家乡，王国也常常与邻国一同卷入北方的战争。\n\n由于泰莫利亚的确切边界及历代统治者的在位年代在游戏与小说中有所出入，本图鉴不作具体给出，只描述这一王国的大致性格。"
+  },
+  "sources": [
+   "tw1",
+   "tw2",
+   "tw3"
+  ],
+  "uncertain": [
+   "the exact borders of Temeria",
+   "the dates of its rulers"
+  ]
+ },
+ "velen": {
+  "summary": {
+   "en": "Velen, a war-scarred northern land of marshes and ruined villages, shaped by the conflicts that swept the region and left it deserted.",
+   "zh": "威伦，北方一片饱受战火创伤的土地，有沼泽与废弃村落，曾因冲突席卷而变得人烟稀少。"
+  },
+  "body": {
+   "en": "Velen is a northern land of marshes, fields and ruined villages. It is shown in the games as a place scarred by war, where many settlements have been abandoned and where the people who remain live with the memory of the conflicts that swept through the region.\n\nThe land is best known in the sources for its ruined state and for the hardship of its people. Its political standing has been contested, and its villages and fortifications have changed hands in the wars of the north.\n\nBecause the map is approximate and the sources describe the region differently over time, the atlas does not give exact borders or sizes for Velen. The entry describes only its broad character and the traces the wars have left on it.",
+   "zh": "威伦是北方的一片土地，遍布沼泽、田野与废墟村落。游戏中，它是一处饱受战火创伤的地方，许多聚落已被遗弃，留下的居民仍生活在那场席卷全境的冲突阴影之中。\n\n资料中，这片土地最为人知的是它的破败与居民的艰辛。它的政治归属曾经存在争议，其村庄与防御工事也在北方的战争中数次易手。\n\n由于地图仅为示意，且资料对该地区的描述随时间有所不同，本图鉴不给出威伦的精确边界或面积。此条目只描述其大致性格，以及战争留下的痕迹。"
+  },
+  "sources": [
+   "tw3"
+  ],
+  "uncertain": [
+   "the exact borders of Velen",
+   "its political status over time"
+  ]
+ },
+ "mahakam": {
+  "summary": {
+   "en": "Mahakam, the mountain realm of the dwarves in the north, with a proud and independent people whose history has been shaped by mining and the mountains.",
+   "zh": "玛哈坎，北方矮人的山地王国，居民骄傲而独立，历史受采矿与山脉影响深远。"
+  },
+  "body": {
+   "en": "Mahakam is the mountain realm of the dwarves in the north. Its people are dwarves, and their history is shaped by the mountains they live in, by mining and by a strong sense of their own independence.\n\nThe sources describe the dwarves of Mahakam as proud and self-reliant, with their own customs, halls and crafts. They are often on the edges of the wider politics of the north, and they do not always share the goals of the human kingdoms around them.\n\nThe atlas does not describe the internal rule of Mahakam or the names of its leaders, since the sources give limited and sometimes differing detail. The entry describes only the broad character of the realm and its people.",
+   "zh": "玛哈坎是北方矮人的山地王国。这里的居民是矮人，其历史受到他们所居住的山脉、采矿传统以及强烈独立意识的影响。\n\n资料中，玛哈坎的矮人骄傲而自立，有自己的习俗、大厅与工艺。他们常处于北方政治的边缘，也不一定与周围的人类王国有相同的目标。\n\n由于资料记载有限且有时相互矛盾，本图鉴不描述玛哈坎的内部统治或其领袖的名字。此条目只概述这一王国与其居民的大致性格。"
+  },
+  "sources": [
+   "thronebreaker",
+   "tw2"
+  ],
+  "uncertain": [
+   "the internal rule of Mahakam",
+   "the names of its leaders"
+  ]
+ },
+ "lyria-and-rivia": {
+  "summary": {
+   "en": "The twin northern kingdoms of Lyria and Rivia, whose queen Meve led a united defence in the north during the wars against Nilfgaard.",
+   "zh": "北方双王国莉瑞亚与利维亚，女王梅芙在对抗尼弗迦德的战争中领导北方的联合防御。"
+  },
+  "body": {
+   "en": "Lyria and Rivia are a pair of northern kingdoms, usually named together in the sources. Rivia is a town and Lyria a city, and the two lands share a ruler and a common fate in the wars of the north.\n\nThe sources show Queen Meve as the ruler whose leadership shapes the region. Her courage and her difficult choices in the wars against Nilfgaard are a central part of the story in the Thronebreaker game.\n\nThe atlas does not describe the exact borders of the two kingdoms or their dates in detail, as the sources differ on these points. The entry sticks to the broad outline of their shared history.",
+   "zh": "莉瑞亚与利维亚是一对北方王国，资料中常将两者并提。利维亚是一座小镇，莉瑞亚是一座城市，两地共享同一位统治者，并在北方的战争中有着共同的命运。\n\n资料中，梅芙女王的领导塑造了这一地区。她在对抗尼弗迦德的战争中的勇气与艰难抉择，是《王座破碎者》游戏故事的核心部分。\n\n由于资料在两国确切边界与年代上说法不一，本图鉴不作细致描述，只保留两国共同历史的大致轮廓。"
+  },
+  "sources": [
+   "thronebreaker",
+   "tw2"
+  ],
+  "uncertain": [
+   "the exact borders of Lyria and Rivia",
+   "the exact dates of the queen’s reign"
+  ]
+ },
+ "kerack": {
+  "summary": {
+   "en": "Kerack, a northern land with its city of the same name, known from the sources for its own political life and its part in the wars of the north.",
+   "zh": "克拉克，北方的一片土地，同名城市是其中心，资料中以其独立的政治生活与在北方战争中的角色著称。"
+  },
+  "body": {
+   "en": "Kerack is a northern land whose main city shares its name. The sources, especially the Season of Storms, describe it as a place with its own political life and its own role in the wars of the north.\n\nThe city of Kerack is the centre of the land, and its affairs are described in relation to its neighbours. Its relations with the wider northern kingdoms are often shown as cautious and shifting, rather than settled.\n\nBecause the sources give limited and sometimes differing detail about its rulers and borders, the atlas does not describe them here. The entry gives only the broad character of the land and its city.",
+   "zh": "克拉克是北方的一片土地，其主要城市同名。资料，尤其是《风暴之季》，将其描述为拥有自身政治生活、并在北方战争中扮演一定角色的地方。\n\n克拉克城是这片土地的中心，其事务往往要放在与邻国的关系中来理解。它与北方诸王国的关系，资料中多呈现为谨慎而不断变化的状态，而非稳定不变。\n\n由于资料对其统治者与边界的记载有限且有时矛盾，本图鉴不在此描述。此条目只给出这片土地与其城市的大致性格。"
+  },
+  "sources": [
+   "season-of-storms"
+  ],
+  "uncertain": [
+   "the rulers of Kerack",
+   "the exact borders of the land"
+  ]
+ },
+ "cidaris": {
+  "summary": {
+   "en": "Cidaris, a northern land with its city of the same name, mentioned in the sources as one of the realms that took part in the wars of the north.",
+   "zh": "希达里斯，北方的一片土地，同名城市是其中心，资料中提及其为参与北方战争的诸地之一。"
+  },
+  "body": {
+   "en": "Cidaris is a northern land whose city shares its name. The sources name it among the realms of the north, and it appears in the wider story of the wars against Nilfgaard, though its role is described only in outline.\n\nThe land is usually presented as one of several northern realms with its own rulers and interests. Its relations with its neighbours are shaped by the same pressures that affected the wider region, including the threat from the south.\n\nBecause the sources give little firm detail about its government, borders or rulers, the atlas does not describe these here. The entry sticks to what can be said with confidence about the land and its place in the north.",
+   "zh": "希达里斯是北方的一片土地，同名城市是其中心。资料将其列为北方诸地之一，它也出现在对抗尼弗迦德的战争的大背景之中，不过其角色只有粗略的描述。\n\n这片土地通常被视为拥有自身统治者与利益的若干北方诸地之一。它与邻国的关系，同样受到影响整个地区的压力所塑造，其中包括来自南方的威胁。\n\n由于资料对其政府、边界与统治者记载甚少，本图鉴不在此描述。此条目只写下对这片土地及其在北方所处位置能够确定的部分。"
+  },
+  "sources": [
+   "tw3",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "the government of Cidaris",
+   "the exact borders of the land",
+   "the rulers of Cidaris"
+  ]
+ },
+ "verden": {
+  "summary": {
+   "en": "Verden, a northern land whose fortress of Nastrog appears in the sources, though little firm detail is recorded about its rulers or borders.",
+   "zh": "维登，北方的一片土地，资料中提及其纳斯特罗格堡，但关于统治者与边界的可靠记载很少。"
+  },
+  "body": {
+   "en": "Verden is a northern land, and its fortress of Nastrog is named in the sources. The fortress gives the land a military character, and it is a place that the wider wars of the north have touched.\n\nBeyond that, little firm detail is recorded. The sources do not give a clear picture of the land’s government, its borders or the names of its rulers, and the atlas does not fill those gaps with guesses.\n\nReaders who want more should consult the individual sources directly. The entry will be revised if clearer information becomes available, and for now it describes only what can be said with confidence.",
+   "zh": "维登是北方的一片土地，资料中提及其纳斯特罗格堡。这座要塞赋予该地一种军事色彩，也是北方战争波及过的地方。\n\n除此之外，可靠的细节记载很少。资料没有清楚地描绘这片土地的政府、边界或统治者的名字，本图鉴也不以猜测填补这些空白。\n\n希望深入了解的读者，应直接查阅相应的原始资料。若日后有更清楚的资料，本条目将予以修订，目前仅描述能够确定的内容。"
+  },
+  "sources": [
+   "tw3",
+   "witcher-wiki"
+  ],
+  "uncertain": [
+   "the government of Verden",
+   "the rulers of Verden",
+   "the exact borders of Verden"
+  ]
+ }
+}
