@@ -120,7 +120,7 @@ const pack: ContentPack = {
   sources: SOURCES, claims, entities, relations, events,
 }
 
-const problems = validateContentPack(pack, { registry: continentWorld.registry } as never)
+const problems = validateContentPack(pack, { registry: continentWorld.registry })
 if (problems.length) { console.error([...new Set(problems.map(p => p.message.replace(/[a-z-]+ (is not|for) /, "X $1 ")))].slice(0, 30)); throw Error(`build-content: ${problems.length} problems`) }
 const audit = auditContentPack(pack, { registry: continentWorld.registry })
 

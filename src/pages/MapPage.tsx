@@ -6,7 +6,7 @@ import type { GeoProjection } from 'd3-geo'
 import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import { topologyToLayers } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
-import { graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelProjection, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
+import { graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
@@ -51,23 +51,6 @@ const shade = (hex: string, id: string) => {
 /** Where a place's label may go round its dot, in order of preference. */
 const PLACE_LABEL_POSITIONS = ['e', 'w', 'ne', 'se', 'nw', 'sw', 'n', 's'] as const
 const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2, ruin: 2, town: 3, landmark: 3 }
-/**
- * The projection for label candidates: positions off the canvas still project (the graticule's edge candidates are
- * found where a line leaves the canvas), positions beyond the clip angle (the far side of a globe) do not. The view's
- * own projection clips to the canvas, which ./labels reads as hidden.
- */
-function labelProjection(p: GeoProjection): LabelProjection {
-  const angle = p.clipAngle?.(), [lambda, phi] = p.rotate(), rad = Math.PI / 180
-  const c = [Math.cos(-phi * rad) * Math.cos(-lambda * rad), Math.cos(-phi * rad) * Math.sin(-lambda * rad), Math.sin(-phi * rad)]
-  return ([lon, lat]) => {
-    if (angle) {
-      const k = Math.cos(lat * rad), dot = k * Math.cos(lon * rad) * c[0] + k * Math.sin(lon * rad) * c[1] + Math.sin(lat * rad) * c[2]
-      if (Math.acos(Math.min(1, Math.max(-1, dot))) / rad > angle) return null
-    }
-    const q = p([lon, lat])
-    return q && Number.isFinite(q[0]) && Number.isFinite(q[1]) ? q : null
-  }
-}
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.96 / 27), Math.log2(height * 0.96 / 20)))
 
 interface Selection { id: string; kind: 'region' | 'place' }
@@ -187,17 +170,16 @@ export default function MapPage() {
           const candidates = pointLabelCandidates(x, y, w + 2, 14, { offset: 6, positions: PLACE_LABEL_POSITIONS })
           return [{ kind: 'point', width: w + 2, height: 14, candidates, data: { text, font, place: screenPlaces.length - 1 } }]
         })
-        const project = labelProjection(p)
         const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
         ctx.font = regionFont
         const regionRequests = regionLabels(detailed ? 0 : 1).flatMap((region): LabelRequest<Label>[] => {
           if (!detailed && region.kind === 'water') return []
           const text = pick(region.name, s.lang), width = ctx.measureText(text).width + 4, height = 16
-          const candidates = regionLabelCandidates(region.anchors, project, width, height, { minSize: detailed ? 46 : 60 })
+          const candidates = regionLabelCandidates(region.anchors, p, width, height, { minSize: detailed ? 46 : 60, offCanvas: true })
           return candidates.length ? [{ kind: 'region', priority: region.anchors[0]?.distance ?? 0, width, height, candidates, data: { text, font: regionFont } }] : []
         })
         ctx.font = '10px system-ui, sans-serif'
-        const graticuleRequests = graticuleLabelRequests(graticuleLabelLines, project, {
+        const graticuleRequests = graticuleLabelRequests(graticuleLabelLines, p, {
           measure: text => [ctx.measureText(text).width + 4, 12], extent: [[0, 0], [width, height]], lineCost: Infinity,
         }).map(request => ({ ...request, data: { text: request.data!.text, font: '10px system-ui, sans-serif' } }))
         const dots = screenPlaces.map(({ x, y, r }) => [x - r - 1, y - r - 1, x + r + 1, y + r + 1] as const)

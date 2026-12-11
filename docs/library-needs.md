@@ -38,3 +38,7 @@ Written as general capabilities, not as patches for this site.
    them, not the `-br` folders that `precompressAssets` writes, so measuring a site as deployed takes
    `serveVercel` plus `--url`. A `--site` flag (or `orbcraft-site perf`) that serves by the site's vercel.json would
    make it one command.
+
+## Orbcraft 0.20.0 (2026-12-12)
+- Done by 0.20: `labelProjection()` (the off-canvas label projector) is gone; `graticuleLabelRequests` with `extent` and `regionLabelCandidates({offCanvas: true})` take the projection itself.
+- Still open: region label anchors from the painter (need 3, library #171, not done in 0.20), so MapPage still decodes the layers with `topologyToLayers`; a first-screen budget and route preloads in the site kit (needs 4, 5).

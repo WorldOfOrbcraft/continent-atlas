@@ -5,8 +5,8 @@
   "groups": 6,
   "verticesBefore": 744,
   "verticesAfter": 14040,
-  "arcs": 116,
-  "atlasBytes": 48670,
+  "arcs": 105,
+  "atlasBytes": 48540,
   "linesBytes": 7066,
   "stats": {
     "regions": 42,
