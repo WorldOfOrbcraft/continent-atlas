@@ -120,6 +120,8 @@ export default function MapPage() {
     if (!painters || !regionLabels || !outline || !host.current || !canvas.current) return
     const groupIds = painters ? (atlas!.topology.layers[1].regions.map(r => r.id)) : []
     const graticuleLines = graticule({ step: [5, 5], precision: 1 })
+    // The labels only need where each line crosses the canvas edge: a coarser copy of the lines is enough.
+    const graticuleLabelLines = graticule({ step: [5, 5], precision: 5 })
     let screenPlaces: { id: string; x: number; y: number; r: number }[] = []
     let shown: GeoProjection | null = null
     let drawn = false
@@ -195,7 +197,7 @@ export default function MapPage() {
           return candidates.length ? [{ kind: 'region', priority: region.anchors[0]?.distance ?? 0, width, height, candidates, data: { text, font: regionFont } }] : []
         })
         ctx.font = '10px system-ui, sans-serif'
-        const graticuleRequests = graticuleLabelRequests(graticuleLines, project, {
+        const graticuleRequests = graticuleLabelRequests(graticuleLabelLines, project, {
           measure: text => [ctx.measureText(text).width + 4, 12], extent: [[0, 0], [width, height]], lineCost: Infinity,
         }).map(request => ({ ...request, data: { text: request.data!.text, font: '10px system-ui, sans-serif' } }))
         const dots = screenPlaces.map(({ x, y, r }) => [x - r - 1, y - r - 1, x + r + 1, y + r + 1] as const)
