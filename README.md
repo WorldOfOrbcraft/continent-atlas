@@ -10,7 +10,7 @@ RED's Witcher games (with Andrzej Sapkowski's novels as a factual reference).
 - Chronicle: dated events with the editors' confidence in each year and disputed years shown side by side.
 - Entries and search in both languages.
 
-Built with [Orbcraft](vendor/) 0.15.9, React and Vite.
+Built with [Orbcraft](vendor/) 0.17.0, React and Vite.
 
 ```sh
 bun install
@@ -19,7 +19,14 @@ bun run check        # typecheck, content, map and vercel.json up to date, tests
 bun run build
 bun run map:build    # after editing data/geography.ts
 bun run content:import && bun run content:build   # after new drafts in content-drafts/
+bun run precompress  # Brotli 11 copies of the build (orbcraft-site, as on the host)
+bun run site:check   # vercel.json against the build, .vercelignore, docs/licensing.md
+bun run smoke        # every route at desktop and phone size, served by vercel.json
+bun run size         # first-screen JS + CSS at Brotli 11 against the 160 KB budget
 ```
+
+`site.config.mjs` configures `orbcraft-site` (Orbcraft's site kit): it writes vercel.json, precompresses the
+folders vercel.json routes (`.bin` included), serves the build by its vercel.json and runs the smoke test.
 
 Data: `data/geography.ts` (seeds, coast, places, lines), `data/chronicle.ts`, `data/entries.json` (merged drafts),
 `data/corrections.json` (editors' rewrites). Notes: `docs/`.

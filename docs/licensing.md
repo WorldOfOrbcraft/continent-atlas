@@ -48,6 +48,16 @@ a mobile app.
   illustrative), and the assumed planet radius (editorial assumption) are labelled separately on each entry and on
   the About page.
 
+## robots.txt
+
+Checked 2026-12-11 (orbcraft 0.17.0 upgrade), with an ordinary client and no change of user agent; only the
+robots.txt files themselves were requested.
+
+| Source | robots.txt | Result | Use |
+| --- | --- | --- | --- |
+| CD PROJEKT RED, <https://www.cdprojektred.com/en/fan-content> | <https://www.cdprojektred.com/robots.txt> | allowed: the file reads "User-agent: GPTBot / Disallow: /" and nothing else; it names no other agent, no wildcard and no ai-train rule, so it does not refuse ClaudeBot | the policy page, quoted above |
+| The Witcher Wiki (Fandom), <https://witcher.fandom.com/> | <https://witcher.fandom.com/robots.txt> | unreadable: HTTP 403 (a bot challenge page) on 2026-12-11; not retried by other means | listed as a secondary reference beside primary works (20 entries, 5 chronicle events cite it); no text copied. No page of it was fetched in this check; until its robots.txt can be read, no further pages are fetched from it |
+
 ## Not covered
 
 - No Netflix series material is used (separate rights holder).
