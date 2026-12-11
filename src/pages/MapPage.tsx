@@ -4,9 +4,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { GeoProjection } from 'd3-geo'
 import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import type { RegionInfo } from '@dajiaohuang/orbcraft/content'
-import { graticule, graticuleLabels } from '@dajiaohuang/orbcraft/guides'
-import { layoutLabels } from '@dajiaohuang/orbcraft/labels'
+import { topologyToLayers } from '@dajiaohuang/orbcraft/content'
+import { graticule } from '@dajiaohuang/orbcraft/guides'
+import { graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelProjection, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
@@ -14,7 +14,7 @@ import { prepareMapCanvas } from '@dajiaohuang/orbcraft/view'
 import { mapCameras, mountCameraView } from '@dajiaohuang/orbcraft/view/interact'
 import type { ContentEntity } from '@dajiaohuang/orbcraft/content'
 import { loadOutline, type Outline } from '../content'
-import { pick, useLang, useT, type Lang } from '../i18n'
+import { pick, useLang, useT } from '../i18n'
 import { Link } from '../link'
 import { loadAtlas, type Atlas } from '../map/atlas'
 import { PLANE_ON_GLOBE } from '../world/frames'
@@ -48,10 +48,31 @@ const shade = (hex: string, id: string) => {
   return `#${ch(n >> 16)}${ch((n >> 8) & 255)}${ch(n & 255)}`
 }
 
+/** Where a place's label may go round its dot, in order of preference. */
+const PLACE_LABEL_POSITIONS = ['e', 'w', 'ne', 'se', 'nw', 'sw', 'n', 's'] as const
 const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2, ruin: 2, town: 3, landmark: 3 }
+/**
+ * The projection for label candidates: positions off the canvas still project (the graticule's edge candidates are
+ * found where a line leaves the canvas), positions beyond the clip angle (the far side of a globe) do not. The view's
+ * own projection clips to the canvas, which ./labels reads as hidden.
+ */
+function labelProjection(p: GeoProjection): LabelProjection {
+  const angle = p.clipAngle?.(), [lambda, phi] = p.rotate(), rad = Math.PI / 180
+  const c = [Math.cos(-phi * rad) * Math.cos(-lambda * rad), Math.cos(-phi * rad) * Math.sin(-lambda * rad), Math.sin(-phi * rad)]
+  return ([lon, lat]) => {
+    if (angle) {
+      const k = Math.cos(lat * rad), dot = k * Math.cos(lon * rad) * c[0] + k * Math.sin(lon * rad) * c[1] + Math.sin(lat * rad) * c[2]
+      if (Math.acos(Math.min(1, Math.max(-1, dot))) / rad > angle) return null
+    }
+    const q = p([lon, lat])
+    return q && Number.isFinite(q[0]) && Number.isFinite(q[1]) ? q : null
+  }
+}
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.96 / 27), Math.log2(height * 0.96 / 20)))
 
 interface Selection { id: string; kind: 'region' | 'place' }
+/** A label to lay out: its text and font, and for a place its index among the places drawn. */
+interface Label { text: string; font: string; place?: number }
 
 export default function MapPage() {
   const lang = useLang()
@@ -77,6 +98,11 @@ export default function MapPage() {
     regions: createRegionPainter(atlas.topology, { layer: 0, detail: atlas.detail }),
     groups: createRegionPainter(atlas.topology, { layer: 1, detail: atlas.detail }),
   }, [atlas])
+  // Where in each region (and macro-region) its label may go: the pole of inaccessibility, the centre of area, the
+  // other islands; the widest regions are labelled first.
+  const regionLabels = useMemo(() => atlas && topologyToLayers(atlas.topology).map(layer => layer.regions.map(region => ({
+    id: region.id, kind: region.kind, name: region.name as { en: string; zh: string }, anchors: regionLabelAnchors(region.geometry) as RegionLabelAnchor[],
+  }))), [atlas])
 
   const places = useMemo(() => (outline?.pack.entities ?? [])
     .filter(e => e.type in PLACE_RANK && e.places?.[0])
@@ -84,9 +110,8 @@ export default function MapPage() {
     .sort((a, b) => a.rank - b.rank), [outline])
 
   useEffect(() => {
-    if (!painters || !outline || !host.current || !canvas.current) return
+    if (!painters || !regionLabels || !outline || !host.current || !canvas.current) return
     const groupIds = painters ? (atlas!.topology.layers[1].regions.map(r => r.id)) : []
-    const nameOf = (region: RegionInfo, l: Lang) => pick(region.name as { en: string; zh: string }, l)
     const graticuleLines = graticule({ step: [5, 5], precision: 1 })
     let screenPlaces: { id: string; x: number; y: number; r: number }[] = []
     let shown: GeoProjection | null = null
@@ -132,41 +157,14 @@ export default function MapPage() {
         ctx.fill(paths({ type: 'Sphere' }))
         const zoom = frame.camera.zoom
         const detailed = zoom > fitZoom(width, height) + 0.6
-        painters.regions.draw(ctx, p, {
-          fill: region => shade(GROUP_FILL[String(region.attributes?.group ?? 'waters')] ?? '#ccc', region.id),
-          stroke: dark ? '#00000066' : '#5a4a3a55', strokeWidth: 0.7,
-          selected: s.selected?.kind === 'region' ? s.selected.id : null, hovered: s.hovered, selectedStroke: '#b8322a',
-          label: detailed ? region => nameOf(region, s.lang) : () => null,
-          labelMinSize: 46, font: `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif`, labelColor: '#2b2118',
-        })
-        painters.groups.outline(ctx, p, groupIds, { stroke: dark ? '#20160c' : '#4a3a2a', strokeWidth: 1.6 })
-        if (!detailed) painters.groups.draw(ctx, p, {
-          fill: () => null, strokeWidth: 0, label: region => region.kind === 'water' ? null : nameOf(region, s.lang),
-          labelMinSize: 60, font: `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`, labelColor: '#2b2118',
-        })
-        // Graticule of the assumed globe (body-fixed degrees, editorial placement).
-        ctx.strokeStyle = dark ? '#ffffff22' : '#00000022'
-        ctx.lineWidth = 0.6
-        for (const line of graticuleLines) ctx.stroke(paths(line))
-        ctx.fillStyle = dark ? '#cfd6de' : '#3d4650'
-        ctx.font = '10px system-ui, sans-serif'
-        for (const label of graticuleLabels(graticuleLines, { projection: p, minSpacingPx: 40, meridianLatitude: 56, parallelLongitude: 1 })) {
-          const at = p(label.position as [number, number])
-          if (at) ctx.fillText(label.text, at[0] + 2, at[1] - 2)
-        }
-        // Rivers and ranges.
-        for (const line of atlas!.lines) {
-          ctx.strokeStyle = line.kind === 'river' ? '#3f79a6' : '#6b5440'
-          ctx.lineWidth = line.kind === 'range' ? 3 : 1.4
-          ctx.setLineDash(line.kind === 'range' ? [1, 4] : [])
-          ctx.stroke(paths(line.geometry))
-        }
-        ctx.setLineDash([])
-        // Places, most important first; a label (east of its dot) is left out where it would cover one placed before.
+        // Labels, laid out together before anything is drawn: places (most important first; east of the dot when it
+        // fits, else round it), then regions (at the anchor that fits best) or macro-regions, then the graticule (just
+        // inside the canvas edge where each line leaves it; never on the far side of the globe). No label covers a dot
+        // or another label; one that finds no room is left out.
         const visible = pointInView(p)
         screenPlaces = []
         const fonts: string[] = [], texts: string[] = []
-        const requests = places.flatMap(place => {
+        const placeRequests = places.flatMap((place): LabelRequest<Label>[] => {
           if (place.rank > (detailed ? 3 : 1) || !visible(place.position)) return []
           const at = p(place.position)
           if (!at) return []
@@ -177,11 +175,45 @@ export default function MapPage() {
           const w = ctx.measureText(text).width
           screenPlaces.push({ id: place.entity.id, x, y, r: place.rank === 0 ? 4.2 : place.rank === 3 ? 2.6 : 3.3 })
           fonts.push(font); texts.push(text)
-          return [{ kind: 'point', width: w + 2, height: 14, candidates: [x + 7 + w / 2, y, 0], data: screenPlaces.length - 1 }]
+          const candidates = pointLabelCandidates(x, y, w + 2, 14, { offset: 6, positions: PLACE_LABEL_POSITIONS })
+          return [{ kind: 'point', width: w + 2, height: 14, candidates, data: { text, font, place: screenPlaces.length - 1 } }]
         })
-        const labelled = new Set(layoutLabels(requests, { gap: 0 }).map(label => label.request.data))
+        const project = labelProjection(p)
+        const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
+        ctx.font = regionFont
+        const regionRequests = regionLabels[detailed ? 0 : 1].flatMap((region): LabelRequest<Label>[] => {
+          if (!detailed && region.kind === 'water') return []
+          const text = pick(region.name, s.lang), width = ctx.measureText(text).width + 4, height = 16
+          const candidates = regionLabelCandidates(region.anchors, project, width, height, { minSize: detailed ? 46 : 60 })
+          return candidates.length ? [{ kind: 'region', priority: region.anchors[0]?.distance ?? 0, width, height, candidates, data: { text, font: regionFont } }] : []
+        })
+        ctx.font = '10px system-ui, sans-serif'
+        const graticuleRequests = graticuleLabelRequests(graticuleLines, project, {
+          measure: text => [ctx.measureText(text).width + 4, 12], extent: [[0, 0], [width, height]], lineCost: Infinity,
+        }).map(request => ({ ...request, data: { text: request.data!.text, font: '10px system-ui, sans-serif' } }))
+        const dots = screenPlaces.map(({ x, y, r }) => [x - r - 1, y - r - 1, x + r + 1, y + r + 1] as const)
+        const labels = layoutLabels<Label>([...placeRequests, ...regionRequests, ...graticuleRequests], { width, height, order: ['point', 'region', 'graticule'], keepOut: dots })
+        const placeLabel = new Map(labels.flatMap(label => label.request.data!.place === undefined ? [] : [[label.request.data!.place, label] as const]))
+        painters.regions.draw(ctx, p, {
+          fill: region => shade(GROUP_FILL[String(region.attributes?.group ?? 'waters')] ?? '#ccc', region.id),
+          stroke: dark ? '#00000066' : '#5a4a3a55', strokeWidth: 0.7,
+          selected: s.selected?.kind === 'region' ? s.selected.id : null, hovered: s.hovered, selectedStroke: '#b8322a',
+        })
+        painters.groups.outline(ctx, p, groupIds, { stroke: dark ? '#20160c' : '#4a3a2a', strokeWidth: 1.6 })
+        // Graticule of the assumed globe (body-fixed degrees, editorial placement).
+        ctx.strokeStyle = dark ? '#ffffff22' : '#00000022'
+        ctx.lineWidth = 0.6
+        for (const line of graticuleLines) ctx.stroke(paths(line))
+        // Rivers and ranges.
+        for (const line of atlas!.lines) {
+          ctx.strokeStyle = line.kind === 'river' ? '#3f79a6' : '#6b5440'
+          ctx.lineWidth = line.kind === 'range' ? 3 : 1.4
+          ctx.setLineDash(line.kind === 'range' ? [1, 4] : [])
+          ctx.stroke(paths(line.geometry))
+        }
+        ctx.setLineDash([])
         ctx.textBaseline = 'middle'
-        screenPlaces.forEach(({ id, x, y, r }, i) => {
+        screenPlaces.forEach(({ id, x, y, r }) => {
           const entity = outline.byId.get(id)!
           ctx.beginPath()
           ctx.arc(x, y, r, 0, Math.PI * 2)
@@ -190,14 +222,24 @@ export default function MapPage() {
           ctx.strokeStyle = '#fff'
           ctx.lineWidth = 1
           ctx.stroke()
-          if (!labelled.has(i)) return
+        })
+        ctx.textAlign = 'center'
+        for (const [i, label] of placeLabel) {
           ctx.font = fonts[i]
           ctx.lineWidth = 3
           ctx.strokeStyle = dark ? '#000000aa' : '#ffffffcc'
-          ctx.strokeText(texts[i], x + 7, y)
+          ctx.strokeText(texts[i], label.x, label.y)
           ctx.fillStyle = dark ? '#f1ece4' : '#1f1a16'
-          ctx.fillText(texts[i], x + 7, y)
-        })
+          ctx.fillText(texts[i], label.x, label.y)
+        }
+        for (const { request, x, y } of labels) {
+          const { text, font, place } = request.data!
+          if (place !== undefined) continue
+          ctx.font = font
+          ctx.fillStyle = request.kind === 'graticule' ? (dark ? '#cfd6de' : '#3d4650') : '#2b2118'
+          ctx.fillText(text, x, y)
+        }
+        ctx.textAlign = 'start'
       },
       onPick: pixel => setSelected(pickAt(pixel)),
       onHover: pixel => {
@@ -206,7 +248,7 @@ export default function MapPage() {
       },
     })
     return () => { mounted.dispose(); view.current = null; (painters as { regions: RegionPainter }).regions.clear() }
-  }, [painters, places, atlas, outline])
+  }, [painters, regionLabels, places, atlas, outline])
 
   useEffect(() => { view.current?.invalidate() }, [lang, selected])
   useEffect(() => {
