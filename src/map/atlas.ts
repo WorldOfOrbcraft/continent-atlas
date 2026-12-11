@@ -17,6 +17,6 @@ let atlas: Promise<Atlas> | undefined
 export function loadAtlas(): Promise<Atlas> {
   return atlas ??= Promise.all([bytes(atlasUrl), bytes(linesUrl)]).then(([regions, lines]) => {
     const { topology, detail } = decodeRegionTopology(regions)
-    return { topology, detail, lines: decodeRecords(lines) as unknown as LineRecord[] }
+    return { topology, detail, lines: decodeRecords(lines) as LineRecord[] }
   })
 }
