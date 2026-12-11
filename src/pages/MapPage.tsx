@@ -73,6 +73,7 @@ const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.l
 interface Selection { id: string; kind: 'region' | 'place' }
 /** A label to lay out: its text and font, and for a place its index among the places drawn. */
 interface Label { text: string; font: string; place?: number }
+interface RegionLabel { id: string; kind?: string; name: { en: string; zh: string }; anchors: RegionLabelAnchor[] }
 
 export default function MapPage() {
   const lang = useLang()
@@ -99,10 +100,16 @@ export default function MapPage() {
     groups: createRegionPainter(atlas.topology, { layer: 1, detail: atlas.detail }),
   }, [atlas])
   // Where in each region (and macro-region) its label may go: the pole of inaccessibility, the centre of area, the
-  // other islands; the widest regions are labelled first.
-  const regionLabels = useMemo(() => atlas && topologyToLayers(atlas.topology).map(layer => layer.regions.map(region => ({
-    id: region.id, kind: region.kind, name: region.name as { en: string; zh: string }, anchors: regionLabelAnchors(region.geometry) as RegionLabelAnchor[],
-  }))), [atlas])
+  // other islands; the widest regions are labelled first. Worked out for a layer the first time it is labelled (the
+  // first view shows only the macro-regions).
+  const regionLabels = useMemo(() => {
+    if (!atlas) return null
+    const cache: RegionLabel[][] = []
+    let layers: ReturnType<typeof topologyToLayers> | undefined
+    return (k: number) => cache[k] ??= (layers ??= topologyToLayers(atlas.topology))[k].regions.map(region => ({
+      id: region.id, kind: region.kind, name: region.name as { en: string; zh: string }, anchors: regionLabelAnchors(region.geometry) as RegionLabelAnchor[],
+    }))
+  }, [atlas])
 
   const places = useMemo(() => (outline?.pack.entities ?? [])
     .filter(e => e.type in PLACE_RANK && e.places?.[0])
@@ -181,7 +188,7 @@ export default function MapPage() {
         const project = labelProjection(p)
         const regionFont = detailed ? `${s.lang === 'zh' ? 12 : 11}px system-ui, sans-serif` : `600 ${s.lang === 'zh' ? 13 : 12}px system-ui, sans-serif`
         ctx.font = regionFont
-        const regionRequests = regionLabels[detailed ? 0 : 1].flatMap((region): LabelRequest<Label>[] => {
+        const regionRequests = regionLabels(detailed ? 0 : 1).flatMap((region): LabelRequest<Label>[] => {
           if (!detailed && region.kind === 'water') return []
           const text = pick(region.name, s.lang), width = ctx.measureText(text).width + 4, height = 16
           const candidates = regionLabelCandidates(region.anchors, project, width, height, { minSize: detailed ? 46 : 60 })
