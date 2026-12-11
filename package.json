@@ -8,15 +8,17 @@
     "build": "bun scripts/build-content.ts && tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
-    "check": "bun run typecheck && bun scripts/build-content.ts --check && bun scripts/build-map.ts --verify && bun scripts/vercel-json.ts --check && bun test tests",
+    "check": "bun run typecheck && bun scripts/build-content.ts --check && bun scripts/build-map.ts --verify && orbcraft-site vercel --check && bun test tests",
     "test": "bun test tests",
     "map:build": "bun scripts/build-map.ts",
     "content:import": "bun scripts/import-drafts.ts",
     "content:build": "bun scripts/build-content.ts",
-    "precompress": "bun scripts/precompress.ts dist",
+    "precompress": "orbcraft-site precompress",
     "size": "bun scripts/first-screen-size.ts dist",
-    "smoke": "bun scripts/smoke.ts",
-    "perf": "bun scripts/perf/measure.ts"
+    "smoke": "orbcraft-site smoke",
+    "perf": "orbcraft-phone-perf --mark map-drawn --pages /,/entries/novigrad-city,/chronicle --url",
+    "serve": "orbcraft-site serve",
+    "site:check": "orbcraft-site check"
   },
   "dependencies": {
     "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.17.0.tgz",
@@ -25,12 +27,9 @@
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
-    "@types/d3-delaunay": "^6.0.4",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "d3-delaunay": "^6.0.4",
     "playwright-core": "1.65.2",
-    "polygon-clipping": "0.15.7",
     "typescript": "~5.9.3",
     "vite": "^7.3.8"
   }
