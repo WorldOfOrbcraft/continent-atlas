@@ -5,7 +5,6 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { GeoProjection } from 'd3-geo'
 import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
-import { topologyToLayers } from '@dajiaohuang/orbcraft/content'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
 import { graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
@@ -57,7 +56,7 @@ const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.l
 interface Selection { id: string; kind: 'region' | 'place' }
 /** A label to lay out: its text and font, and for a place its index among the places drawn. */
 interface Label { text: string; font: string; place?: number }
-interface RegionLabel { id: string; kind?: string; name: { en: string; zh: string }; anchors: RegionLabelAnchor[] }
+interface RegionLabel { id: string; kind?: string; name: { en: string; zh: string }; anchors: readonly RegionLabelAnchor[] }
 
 export default function MapPage() {
   const lang = useLang()
@@ -87,13 +86,13 @@ export default function MapPage() {
   // other islands; the widest regions are labelled first. Worked out for a layer the first time it is labelled (the
   // first view shows only the macro-regions).
   const regionLabels = useMemo(() => {
-    if (!atlas) return null
+    if (!atlas || !painters) return null
     const cache: RegionLabel[][] = []
-    let layers: ReturnType<typeof topologyToLayers> | undefined
-    return (k: number) => cache[k] ??= (layers ??= topologyToLayers(atlas.topology))[k].regions.map(region => ({
-      id: region.id, kind: region.kind, name: region.name as { en: string; zh: string }, anchors: regionLabelAnchors(region.geometry) as RegionLabelAnchor[],
+    return (k: number) => cache[k] ??= atlas.topology.layers[k].regions.map(region => ({
+      id: region.id, kind: region.kind, name: region.name as { en: string; zh: string },
+      anchors: (k ? painters.groups : painters.regions).labelAnchors(region.id, regionLabelAnchors),
     }))
-  }, [atlas])
+  }, [atlas, painters])
 
   const places = useMemo(() => (outline?.pack.entities ?? [])
     .filter(e => e.type in PLACE_RANK && e.places?.[0])
