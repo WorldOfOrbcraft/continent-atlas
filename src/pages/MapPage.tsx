@@ -1,3 +1,4 @@
+import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The map of the Continent. The default view is the Continent plane: the azimuthal equidistant projection about the
 // plane's anchor, so the editors' plane is shown undistorted. The globe and other projections show the same data on
 // the assumed globe; switching keeps the scale at the centre (matchZoom).
@@ -107,7 +108,7 @@ export default function MapPage() {
     const graticuleLabelLines = graticule({ step: [5, 5], precision: 5 })
     let screenPlaces: { id: string; x: number; y: number; r: number }[] = []
     let shown: GeoProjection | null = null
-    let drawn = false
+    const markDrawn = createDrawMarker()
     const s0 = state.current
     if (!s0.camera) {
       const rect = host.current.getBoundingClientRect()
@@ -139,7 +140,7 @@ export default function MapPage() {
       render(frame) {
         const s = state.current, p = frame.projection, { width, height } = frame.viewport
         shown = p
-        if (!drawn) { drawn = true; performance.mark('map-drawn') }
+        markDrawn()
         const ctx = prepareMapCanvas(canvas.current!, frame)
         const dark = matchMedia('(prefers-color-scheme: dark)').matches
         ctx.fillStyle = dark ? '#101319' : '#e9ecef'
