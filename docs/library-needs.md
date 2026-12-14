@@ -42,3 +42,7 @@ Written as general capabilities, not as patches for this site.
 ## Orbcraft 0.20.0 (2026-12-12)
 - Done by 0.20: `labelProjection()` (the off-canvas label projector) is gone; `graticuleLabelRequests` with `extent` and `regionLabelCandidates({offCanvas: true})` take the projection itself.
 - Still open: region label anchors from the painter (need 3, library #171, not done in 0.20), so MapPage still decodes the layers with `topologyToLayers`; a first-screen budget and route preloads in the site kit (needs 4, 5).
+
+## Orbcraft 0.23.0 (2026-12-15)
+- Adopted: `NAME_STANDING_LABELS` (the entry page's standing table is gone, its words are now the library's) and `localized` behind `pick`.
+- Still open: `labelAnchors` (0.21) is not adopted yet, so MapPage still works out anchors from `topologyToLayers`; a first-screen budget and route preloads in the site kit (needs 4, 5).
