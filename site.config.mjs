@@ -1,6 +1,8 @@
 // The site kit's configuration (Orbcraft ./site, `orbcraft-site`): vercel.json, precompression with the extensions
 // vercel.json routes, the checks (vercel.json against the build, .vercelignore, docs/licensing.md) and the smoke test.
-//   orbcraft-site vercel [--check] | precompress | check | serve | smoke [--shots dir]
+//   orbcraft-site vercel [--check] | precompress | check | serve | smoke [--shots dir] | size
+// firstScreen is the first-screen budget (orbcraft-site size): index.html's scripts and stylesheets plus what the map
+// route preloads (the routePreload table of vite.config.ts), Brotli as sent.
 import { defineSite } from '@dajiaohuang/orbcraft/site'
 
 const pages = ['/chronicle', '/entries', '/entries/:id', '/search', '/about']
@@ -16,6 +18,7 @@ export default defineSite({
     spa: pages,
     data: [],
   },
+  firstScreen: { route: '/', budget: 160 * 1024 },
   smoke: {
     routes: [
       {
