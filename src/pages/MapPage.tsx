@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { GeoProjection } from 'd3-geo'
 import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
-import { createMapLabels, curvedLineLabelCandidates, drawGlyphs, drawMapLabel, glyphAdvances, nudgeOffsets, regionLabelAnchors, regionLabelCandidates, type CurvedLabelCandidates, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
+import { addCurvedLineLabels, createMapLabels, drawCurvedLabel, drawMapLabel, nudgeOffsets, regionLabelAnchors, regionLabelCandidates, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
@@ -55,8 +55,8 @@ const PLACE_RANK: Record<string, number> = { metropolis: 0, city: 1, fortress: 2
 const fitZoom = (width: number, height: number) => Math.max(1.5, Math.min(Math.log2(width * 0.96 / 27), Math.log2(height * 0.96 / 20)))
 
 interface Selection { id: string; kind: 'region' | 'place' }
-/** What a river's or range's name carries to its drawing: its glyphs and where the layout put each. */
-interface LineLabel { glyphs: string[]; curve: CurvedLabelCandidates; kind: 'river' | 'range' }
+/** What a river's or range's name carries to its drawing: which of the two it is (the layout keeps the glyphs). */
+type LineLabel = 'river' | 'range'
 const LINE_FONT = { river: 'italic 11px system-ui, sans-serif', range: '600 10.5px system-ui, sans-serif' } as const
 interface RegionLabel { id: string; kind?: string; name: { en: string; zh: string }; anchors: readonly RegionLabelAnchor[] }
 
@@ -154,7 +154,7 @@ export default function MapPage() {
         // Labels, laid out together before anything is drawn (Orbcraft's label set, createMapLabels): places (most
         // important first; east of the dot when it fits, else round it; every dot a marker no label covers), then
         // regions (at the anchor that fits best) or macro-regions, then the names of rivers and ranges along their
-        // lines (curvedLineLabelCandidates: the glyphs follow the line, broken where the projection cuts it), then the
+        // lines (addCurvedLineLabels: the glyphs follow the line, broken where the projection cuts it), then the
         // graticule (just inside the canvas edge where each line leaves it; never on the far side of the globe). One
         // that finds no room is left out.
         const visible = pointInView(p)
@@ -181,14 +181,12 @@ export default function MapPage() {
           const candidates = regionLabelCandidates(region.anchors, p, width, height, { minSize: detailed ? 46 : 60, offCanvas: true, offsets: nudgeOffsets(width, height) })
           if (candidates.length) labels.add({ kind: 'region', priority: region.anchors[0]?.distance ?? 0, width, height, candidates, data: { kind: 'region', text, font: regionFont, id: region.id } })
         }
-        for (const line of atlas!.lines) {
-          const font = LINE_FONT[line.kind], text = pick(line.name, s.lang)
+        for (const kind of ['river', 'range'] as const) {
+          const font = LINE_FONT[kind]
           ctx.font = font
-          const { glyphs, advances } = glyphAdvances(text, glyph => ctx.measureText(glyph).width + (line.kind === 'range' ? 1.5 : 0))
-          const curve = curvedLineLabelCandidates(line.geometry, p, advances, 13, { offset: line.kind === 'river' ? 7 : 0 })
-          if (!curve.candidates.length) continue
-          const width = advances.reduce((sum, advance) => sum + advance, 0)
-          labels.add({ kind: 'line', width, height: 13, candidates: curve.candidates, parts: curve.parts, data: { kind: 'line', text, font, id: line.id, source: { glyphs, curve, kind: line.kind } } })
+          addCurvedLineLabels(labels, atlas!.lines.filter(line => line.kind === kind).map(line => ({ id: line.id, text: pick(line.name, s.lang), line: line.geometry, source: kind })), p, {
+            measure: glyph => ctx.measureText(glyph).width + (kind === 'range' ? 1.5 : 0), height: 13, font, offset: kind === 'river' ? 7 : 0,
+          })
         }
         ctx.font = '10px system-ui, sans-serif'
         labels.graticule(graticuleLabelLines, p, {
@@ -228,10 +226,7 @@ export default function MapPage() {
           const data = label.request.data!
           if (data.kind === 'point') drawMapLabel(ctx, label, { fill: dark ? '#f1ece4' : '#1f1a16', halo: dark ? '#000000aa' : '#ffffffcc' })
           else if (data.kind === 'line') {
-            const { glyphs, curve, kind } = data.source!
-            ctx.font = data.font!
-            ctx.fillStyle = kind === 'river' ? (dark ? '#8fc0e6' : '#2c5f86') : (dark ? '#d9c3a6' : '#5a4532')
-            drawGlyphs(ctx, glyphs, curve.glyphs(label.candidate))
+            drawCurvedLabel(ctx, label, { fill: data.source === 'river' ? (dark ? '#8fc0e6' : '#2c5f86') : (dark ? '#d9c3a6' : '#5a4532'), halo: dark ? '#000000aa' : '#ffffffaa', haloWidth: 2.5 })
           } else drawMapLabel(ctx, label, { fill: data.kind === 'graticule' ? (dark ? '#cfd6de' : '#3d4650') : '#2b2118' })
         }
         ctx.textAlign = 'start'
