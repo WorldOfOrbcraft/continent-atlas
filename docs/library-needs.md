@@ -46,3 +46,10 @@ Written as general capabilities, not as patches for this site.
 ## Orbcraft 0.23.0 (2026-12-15)
 - Adopted: `NAME_STANDING_LABELS` (the entry page's standing table is gone, its words are now the library's) and `localized` behind `pick`.
 - Still open: `labelAnchors` (0.21) is not adopted yet, so MapPage still works out anchors from `topologyToLayers`; a first-screen budget and route preloads in the site kit (needs 4, 5).
+
+## Orbcraft 0.24.0 (2026-12-15)
+- Resolved needs 4, 5 and 6: vite.config.ts uses `routePreload` of `./bundler` (the site's 40-line plugin is gone; the outline is `{public: 'content/outline.json'}` with `checkData: 'error'`), `site.config.mjs` has `firstScreen: {route: '/', budget: 160 KiB}` and `bun run size` is `orbcraft-site size` (scripts/first-screen-size.ts is gone; same 5 files, 125,254 B Brotli 11 before precompression), `bun run perf` is `orbcraft-phone-perf --site`.
+- Resolved need 3 (since 0.21, noted late): MapPage takes region anchors from `painter.labelAnchors(id, regionLabelAnchors)`; 0.24's `nudgeOffsets` now adds nudged candidates to each region name.
+- Adopted: `fetchBytes` of `./data/bytes` for the atlas and the lines (src/map/atlas.ts); `conic-conformal` joins the projections.
+- Still open, need 2: with `ringStarts: false` (the default since 0.20) the ring-start rule in scripts/build-map.ts still matters: dropping it changes continent.bin (the refinement and the arcs follow where rings start), so it stays. A refinement whose noise does not depend on ring start or direction would let it go.
+- Not adopted this round: `Datings`/`TimeAxis`/`VerificationMark` on the chronicle (the editors' year confidence needs its own levels registered in a profile first), `NameList`/`PlacementBadge` on entry pages, `placeDescribed` notes and curved labels for rivers and ranges.
