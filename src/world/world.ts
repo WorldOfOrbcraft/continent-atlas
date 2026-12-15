@@ -8,6 +8,8 @@ export const EPOCH = 1300
 export const northernReckoning = fictionalTimeSystem('northern-reckoning', { en: 'Northern reckoning', zh: '北方纪年' }, {
   id: 'NR', label: { en: 'Northern reckoning (the years the games and novels count; the name is editorial)', zh: '北方纪年（游戏与小说所计年份；名称为编者所加）' },
   era: { en: '', zh: '' }, epochOffset: EPOCH,
+  // Years as the games write them (1263, not 1,263); Orbcraft 0.25's year-count option.
+  grouping: false,
 })
 export const yearToAxis = (year: number) => EPOCH - year
 export const axisToYear = (value: number) => EPOCH - value
