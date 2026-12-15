@@ -18,7 +18,7 @@ import { CHRONICLE } from '../data/chronicle'
 import { SOURCES, SOURCE_IDS } from '../data/sources'
 import { CUSTOMARY_ZH } from '../data/names'
 import { planeToGlobe } from '../src/world/frames'
-import { continentWorldOptions, yearToAxis } from '../src/world/world'
+import { continentWorldOptions, DATING_CONFIDENCE, yearToAxis } from '../src/world/world'
 
 export interface DraftEntry {
   summary?: { en: string; zh: string }; body?: { en: string; zh: string }; sources?: string[]; uncertain?: string[]
@@ -107,7 +107,7 @@ const events: ContentEvent[] = CHRONICLE.map(event => {
         claims.push({ id, subject: `event-${event.id}`, nature: 'editorial', confidence: 'low', links: variant.sources.map(sourceId => ({ sourceId, relation: 'supports' as const })),
           statement: { en: `${variant.year}: ${variant.en}.`, zh: `${variant.year} 年：${variant.zh}。` } })
         const axis = yearToAxis(variant.year)
-        return { id: String(variant.year), label: { en: variant.en, zh: variant.zh }, time: { older: axis, younger: axis, basis: 'fictional' as const, display: 'NR' }, claims: [id] }
+        return { id: String(variant.year), label: { en: variant.en, zh: variant.zh }, time: { older: axis, younger: axis, basis: 'fictional' as const, display: 'NR' }, claims: [id], confidence: DATING_CONFIDENCE.low }
       }),
     } : {}),
   }

@@ -1,5 +1,5 @@
 // The world definition: frames, the year count and the vocabulary of the atlas's content packs.
-import { defineWorld, fictionalTimeSystem, type ContentProfile } from '@dajiaohuang/orbcraft/content'
+import { defineWorld, fictionalTimeSystem, type Confidence, type ContentProfile } from '@dajiaohuang/orbcraft/content'
 import { frames } from './frames'
 import { NOTICE } from './notice'
 
@@ -15,6 +15,8 @@ export const yearToAxis = (year: number) => EPOCH - year
 export const axisToYear = (value: number) => EPOCH - value
 
 const label = (en: string, zh: string) => ({ en, zh })
+/** The editors' confidence in a year (a claim's confidence) as Orbcraft's dating confidence levels (`Dating.confidence`). */
+export const DATING_CONFIDENCE: Partial<Record<Confidence, string>> = { high: 'firm', medium: 'conventional', low: 'approximate' }
 const mapped = {
   layer: { kind: 'enum', values: ['regions', 'groups'], label: label('Map layer', '地图图层') },
   group: { kind: 'string', label: label('Macro-region', '大区') },
@@ -22,6 +24,10 @@ const mapped = {
 } as const
 export const continentProfile: ContentProfile = {
   id: 'continent-atlas', label: label('Continent atlas', '大陆地图集'),
+  // The words of Orbcraft's three dating confidence levels as the chronicle has always put them next to an event.
+  relabel: { datingConfidences: {
+    firm: label('year firm', '年份可靠'), conventional: label('year commonly given', '通行年份'), approximate: label('approximate', '约数'),
+  } },
   entityTypes: [
     { id: 'macro-region', label: label('Macro-region', '大区'), expects: ['body'], attributes: mapped },
     { id: 'region', label: label('Realm or province', '国度或行省'), expects: ['body'], attributes: mapped },

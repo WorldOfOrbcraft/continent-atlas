@@ -3,12 +3,12 @@
 // which marks datings that differ). A fixed strip above the list (Orbcraft's TimeAxis) shows the saga's years
 // (1250–1280) to scale; events outside it are listed but not drawn.
 import { useEffect, useMemo, useState } from 'react'
-import { calendarTicks, windowOfYears, type Claim, type ContentEvent, type ContentPack } from '@dajiaohuang/orbcraft/content'
+import { calendarTicks, datingConfidenceLabel, windowOfYears, type Claim, type ContentEvent, type ContentPack } from '@dajiaohuang/orbcraft/content'
 import { Datings, TimeAxis } from '@dajiaohuang/orbcraft/react/content'
 import { loadChunkOf, loadOutline, type Outline } from '../content'
 import { pick, useLang, useT, type Text } from '../i18n'
 import { Link } from '../link'
-import { axisToYear, northernReckoning } from '../world/world'
+import { axisToYear, continentWorld, DATING_CONFIDENCE, northernReckoning } from '../world/world'
 
 const KIND: Record<string, Text> = {
   war: { en: 'War or battle', zh: '战争与战役' }, invasion: { en: 'Invasion', zh: '入侵' }, fall: { en: 'Fall', zh: '陷落' },
@@ -16,7 +16,6 @@ const KIND: Record<string, Text> = {
   birth: { en: 'Birth', zh: '诞生' }, massacre: { en: 'Massacre', zh: '屠杀' }, assassination: { en: 'Assassination', zh: '刺杀' },
   crime: { en: 'Crimes and plots', zh: '罪案与阴谋' },
 }
-const CONFIDENCE: Record<string, Text> = { high: { en: 'year firm', zh: '年份可靠' }, medium: { en: 'year commonly given', zh: '通行年份' }, low: { en: 'approximate', zh: '约数' } }
 const SPAN = [1250, 1280] as const
 const SAGA = windowOfYears(northernReckoning, SPAN[0], SPAN[1])
 const TICKS = calendarTicks(northernReckoning, SAGA, { step: 5, origin: SPAN[0] })
@@ -85,9 +84,9 @@ export default function ChroniclePage() {
             <li key={event.id} id={event.id}>
               <span className="year">{label}{event.time?.uncertaintyLevel ? <span className="sub"> ?</span> : null}</span>
               <div>
-                <strong>{pick(event.title as Text, lang)}</strong> <span className="sub">· {pick(KIND[event.kind ?? ''], lang)}{confidence && <> · {pick(CONFIDENCE[confidence], lang)}</>}</span>
+                <strong>{pick(event.title as Text, lang)}</strong> <span className="sub">· {pick(KIND[event.kind ?? ''], lang)}{confidence && DATING_CONFIDENCE[confidence] && <> · {datingConfidenceLabel(DATING_CONFIDENCE[confidence], lang, continentWorld.registry)}</>}</span>
                 <p>{pick(event.summary as Text, lang)}</p>
-                {datings?.length ? <div className="dating"><strong>{t('Parallel datings', '并列年代')}</strong><Datings time={event.time!} datings={datings} system={northernReckoning} showMain={false} language={lang} /></div> : null}
+                {datings?.length ? <div className="dating"><strong>{t('Parallel datings', '并列年代')}</strong><Datings time={event.time!} datings={datings} system={northernReckoning} showMain={false} registry={continentWorld.registry} language={lang} /></div> : null}
                 {disputed && claim && <p className="dating sub">{pick(claim.statement as Text, lang)}</p>}
                 {event.regions?.length ? <p className="sub">{event.regions.map((id, i) => { const e = outline.byId.get(id); return e ? <span key={id}>{i > 0 && ' · '}<Link to={`/entries/${id}`}>{pick(e.name as Text, lang)}</Link></span> : null })}</p> : null}
                 {claim && <p className="sub">{t('Sources: ', '出处：')}{claim.links.map(l => sources.get(l.sourceId)?.title ?? l.sourceId).join('; ')}</p>}

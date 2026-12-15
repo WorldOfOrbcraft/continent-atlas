@@ -63,3 +63,11 @@ Written as general capabilities, not as patches for this site.
 - Still open, need 2: the ring-start rule in scripts/build-map.ts (unchanged since 0.24).
 - Not done: `placeDescribed` notes for cities and landmarks — each note is editorial text per place (a content task for the writers), not library wiring.
 - New: `drawGlyphs` has no halo option; curved names over busy fills would read better with one (a `halo` like `drawMapLabel`'s).
+
+## Orbcraft 0.26.0 (2026-12-15)
+- Resolved: `addCurvedLineLabels` (`./labels`) puts the names of rivers and ranges in the label set (the site's own `glyphAdvances` + `curvedLineLabelCandidates` loop in MapPage is gone) and `drawCurvedLabel` draws them with `halo` / `haloWidth` (the `drawGlyphs` halo asked for in 0.25): a light or dark outline under each glyph where a name crosses a fill.
+- Resolved: the editors' year confidence uses Orbcraft's dating confidence levels. `world.ts` maps high, medium and low to `firm`, `conventional` and `approximate` (`DATING_CONFIDENCE`) and words them in the profile (`relabel.datingConfidences`: year firm, year commonly given, approximate, as the chronicle always read); the chronicle's own table is gone, `datingConfidenceLabel` words the event line, and the parallel datings of an event carry `Dating.confidence` (`approximate`: the editors rate those claims low) which `Datings` shows next to each year.
+- Not adopted: `EventLedger`'s `kindFilter` — the control belongs to `EventLedger`, and the chronicle is its own list (parallel datings, anchors for the time strip, sources), so a filter would mean replacing the list.
+- Not done: `placeDescribed` notes for cities and landmarks (editorial text for each place: nothing in the sources to base it on without inventing positions).
+- Still open, need 2: the ring-start rule in scripts/build-map.ts (0.26 offers no canonical ring start for `seedPartition`, and dropping the rule changes continent.bin).
+- Still open: the numeric age axis (`EPOCH - year`) of the Northern reckoning stays as it is; the library lists the content migration as not a library decision.
