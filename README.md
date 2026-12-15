@@ -22,7 +22,7 @@ bun run content:import && bun run content:build   # after new drafts in content-
 bun run precompress  # Brotli 11 copies of the build (orbcraft-site, as on the host)
 bun run site:check   # vercel.json against the build, .vercelignore, docs/licensing.md
 bun run smoke        # every route at desktop and phone size, served by vercel.json
-bun run size         # first-screen JS + CSS at Brotli 11 against the 160 KB budget
+bun run size         # first-screen JS + CSS at Brotli 11 (a report, no budget)
 ```
 
 `site.config.mjs` configures `orbcraft-site` (Orbcraft's site kit): it writes vercel.json, precompresses the
