@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { GeoProjection } from 'd3-geo'
 import { matchZoom, type Camera, type ProjectionId } from '@dajiaohuang/orbcraft'
 import { graticule } from '@dajiaohuang/orbcraft/guides'
-import { graticuleLabelRequests, layoutLabels, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
+import { graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates, regionLabelAnchors, regionLabelCandidates, type LabelRequest, type RegionLabelAnchor } from '@dajiaohuang/orbcraft/labels'
 import { createRegionPainter, featurePaths, pointInView, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pickPoint, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { register as registerAzimuthalEquidistant } from '@dajiaohuang/orbcraft/projections/azimuthal-equidistant'
@@ -32,6 +32,7 @@ const PROJECTIONS: { id: ProjectionId; en: string; zh: string; load?: () => Prom
   { id: 'stereographic', en: 'Stereographic', zh: '球极平面', load: () => import('@dajiaohuang/orbcraft/projections/stereographic') },
   { id: 'azimuthal-equal-area', en: 'Azimuthal equal-area', zh: '方位等积', load: () => import('@dajiaohuang/orbcraft/projections/azimuthal-equal-area') },
   { id: 'conic-equidistant', en: 'Conic equidistant', zh: '等距圆锥', load: () => import('@dajiaohuang/orbcraft/projections/conic-equidistant') },
+  { id: 'conic-conformal', en: 'Conic conformal (Lambert)', zh: '等角圆锥（兰伯特）', load: () => import('@dajiaohuang/orbcraft/projections/conic-conformal') },
   { id: 'mollweide', en: 'Mollweide', zh: '摩尔威德', load: () => import('@dajiaohuang/orbcraft/projections/mollweide') },
 ]
 
@@ -175,7 +176,8 @@ export default function MapPage() {
         const regionRequests = regionLabels(detailed ? 0 : 1).flatMap((region): LabelRequest<Label>[] => {
           if (!detailed && region.kind === 'water') return []
           const text = pick(region.name, s.lang), width = ctx.measureText(text).width + 4, height = 16
-          const candidates = regionLabelCandidates(region.anchors, p, width, height, { minSize: detailed ? 46 : 60, offCanvas: true })
+          // Each anchor, then copies nudged a line up or down and a third of the width aside (0.24), for crowded kingdoms.
+          const candidates = regionLabelCandidates(region.anchors, p, width, height, { minSize: detailed ? 46 : 60, offCanvas: true, offsets: nudgeOffsets(width, height) })
           return candidates.length ? [{ kind: 'region', priority: region.anchors[0]?.distance ?? 0, width, height, candidates, data: { text, font: regionFont } }] : []
         })
         ctx.font = '10px system-ui, sans-serif'
