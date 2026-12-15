@@ -53,3 +53,13 @@ Written as general capabilities, not as patches for this site.
 - Adopted: `fetchBytes` of `./data/bytes` for the atlas and the lines (src/map/atlas.ts); `conic-conformal` joins the projections.
 - Still open, need 2: with `ringStarts: false` (the default since 0.20) the ring-start rule in scripts/build-map.ts still matters: dropping it changes continent.bin (the refinement and the arcs follow where rings start), so it stays. A refinement whose noise does not depend on ring start or direction would let it go.
 - Not adopted this round: `Datings`/`TimeAxis`/`VerificationMark` on the chronicle (the editors' year confidence needs its own levels registered in a profile first), `NameList`/`PlacementBadge` on entry pages, `placeDescribed` notes and curved labels for rivers and ranges.
+
+## Orbcraft 0.25.0 (2026-12-15)
+- Closed (budgets): the first-screen budget is gone from site.config.mjs; `bun run size` only reports.
+- Resolved: the chronicle uses `TimeAxis` (`fixed`, `ticks` from `calendarTicks`, `stackMarkers`, marker `href` and `muted`) with `windowOfYears`, and `Datings` (`showMain={false}`, clash marks); the Northern reckoning writes years ungrouped (`grouping: false`).
+- Resolved: entry pages use `NameList` and `PlacementBadge`.
+- Resolved: the map's labels are one `createMapLabels` set (markers for the place dots); rivers and ranges are named with `curvedLineLabelCandidates` + `drawGlyphs`.
+- Still open: the editors' year confidence (firm / commonly given / approximate) needs a confidence vocabulary for datings in a profile; the chronicle keeps its own words.
+- Still open, need 2: the ring-start rule in scripts/build-map.ts (unchanged since 0.24).
+- Not done: `placeDescribed` notes for cities and landmarks — each note is editorial text per place (a content task for the writers), not library wiring.
+- New: `drawGlyphs` has no halo option; curved names over busy fills would read better with one (a `halo` like `drawMapLabel`'s).
