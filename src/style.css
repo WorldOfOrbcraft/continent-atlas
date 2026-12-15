@@ -82,10 +82,9 @@ a { color: var(--accent); }
   .search input { width: 100%; max-width: none; }
 }
 .timeline-strip { margin: 1em 0 1.4em; }
-.timeline-strip svg { width: 100%; height: 90px; display: block; }
-.timeline-strip .axis { stroke: var(--muted); stroke-width: .15; }
-.timeline-strip .tick { fill: var(--muted); font-size: 2.6px; text-anchor: middle; }
-.timeline-strip .mark { fill: var(--accent); }
-.timeline-strip .mark.disputed { fill: var(--accent); opacity: .45; }
+.timeline-strip svg { display: block; max-width: 100%; }
+.dating .oc-datings { margin: .2em 0 0; }
+.dating .oc-datings dd { margin: 0; }
+.dating .oc-datings-clash { color: #b8322a; }
 .dating { font-size: .92em; border-left: 3px solid #c9a86a; padding: 2px 8px; margin: .4em 0; }
 .chronicle li:target { background: color-mix(in srgb, var(--accent) 10%, transparent); }
