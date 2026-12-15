@@ -1,5 +1,5 @@
 // The world definition: frames, the year count and the vocabulary of the atlas's content packs.
-import { defineWorld, fictionalTimeSystem, type Confidence, type ContentProfile } from '@dajiaohuang/orbcraft/content'
+import { axisToYear as calendarAxisToYear, defineWorld, fictionalTimeSystem, yearToAxis as calendarYearToAxis, type Calendar, type Confidence, type ContentProfile } from '@dajiaohuang/orbcraft/content'
 import { frames } from './frames'
 import { NOTICE } from './notice'
 
@@ -11,8 +11,10 @@ export const northernReckoning = fictionalTimeSystem('northern-reckoning', { en:
   // Years as the games write them (1263, not 1,263); Orbcraft 0.25's year-count option.
   grouping: false,
 })
-export const yearToAxis = (year: number) => EPOCH - year
-export const axisToYear = (value: number) => EPOCH - value
+const reckoning = northernReckoning.calendars[0] as Extract<Calendar, { kind: 'year-count' }>
+/** A year of the reckoning to the axis and back, by the calendar's own definition (Orbcraft's yearToAxis, axisToYear). */
+export const yearToAxis = (year: number) => calendarYearToAxis(reckoning, year)
+export const axisToYear = (value: number) => calendarAxisToYear(reckoning, value)
 
 const label = (en: string, zh: string) => ({ en, zh })
 /** The editors' confidence in a year (a claim's confidence) as Orbcraft's dating confidence levels (`Dating.confidence`). */
