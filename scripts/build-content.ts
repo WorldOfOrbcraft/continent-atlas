@@ -29,6 +29,17 @@ const check = process.argv.includes('--check')
 const continentWorld = defineWorld({ ...continentWorldOptions, profiles: [...continentWorldOptions.profiles, modelProfile] })
 /** Every position on the map was drawn by the editors from relative descriptions (claim-map-editorial). */
 const EDITORS_DRAWING: Placement = { basis: 'inferred', claims: ['claim-map-editorial'] }
+// Relative descriptions already cited by these entries; keep the editorial coordinates as authored.
+const CITY_PLACEMENT_NOTES: Record<string, NonNullable<Placement['note']>> = {
+  'novigrad-city': {
+    en: 'The city entry cites Wild Hunt and the saga for Novigrad on the Pontar near its mouth. This locates the city at the estuary on the atlas, with the point chosen by the editors.',
+    zh: '城市条目引用《狂猎》和长篇小说系列，将诺维格瑞定位于庞塔尔河口一带。图集据此把城市放在河口附近，由编者选定标注点。',
+  },
+  'gors-velen': {
+    en: 'Time of Contempt places the town across a narrow channel from Thanedd. The atlas positions it on the coast facing the island, with the point and the channel drawn by the editors.',
+    zh: '《轻蔑时代》记载城镇与仙尼德岛隔着一道狭窄水道。图集将城镇放在与岛相对的海岸，城镇标注点和水道取自编者绘制。',
+  },
+}
 const entries: Record<string, DraftEntry> = existsSync('data/entries.json') ? JSON.parse(readFileSync('data/entries.json', 'utf8')) : {}
 
 const claims: Claim[] = [
@@ -83,7 +94,8 @@ const entities: ContentEntity[] = [
   ...PLACES.map(place => {
     partOf(place.id, place.region)
     const position = planeToGlobe(place.at)
-    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'continent', placement: EDITORS_DRAWING }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
+    const note = CITY_PLACEMENT_NOTES[place.id]
+    return entity(place, place.type, { places: [{ kind: 'place', position, frame: 'continent', placement: note ? { ...EDITORS_DRAWING, note } : EDITORS_DRAWING }], regions: [place.region], attributes: { region: place.region } }, ['claim-map-editorial'])
   }),
 ]
 

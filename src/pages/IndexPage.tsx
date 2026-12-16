@@ -5,8 +5,8 @@ import { searchContent, type ContentEntity, type SearchIndex } from '@dajiaohuan
 import { GROUPS } from '../../data/geography'
 import { loadOutline, loadSearch, type Outline } from '../content'
 import { pick, useLang, useT, type Text } from '../i18n'
-import { Link } from '../link'
-import { useSearch } from '../nav'
+import { Link } from '@dajiaohuang/orbcraft/react/shell'
+import { useSearch } from '@dajiaohuang/orbcraft/react/shell'
 
 const SECTIONS: { types: string[]; en: string; zh: string }[] = [
   { types: ['macro-region'], en: 'Macro-regions', zh: '大区' },

@@ -26,7 +26,7 @@ export default defineSite({
         act: async page => {
           const box = await page.locator('canvas').boundingBox()
           await page.mouse.click(box.x + box.width * 0.42, box.y + box.height * 0.45)
-          await page.waitForSelector('.map-card h2', { timeout: 5000 })
+          await page.waitForSelector('.oc-map-card h2', { timeout: 5000 })
           await page.selectOption('select', 'orthographic')
           await page.waitForFunction(() => performance.getEntriesByName('map-drawn').length > 0)
         },
