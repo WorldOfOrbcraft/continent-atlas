@@ -1,4 +1,54 @@
 {
+ "arinbjorn": {
+  "summary": {"en":"A settlement on the western side of Ard Skellig and the starting point for the investigation in Contract: The Phantom of Eldberg.","zh":"大史凯利杰岛西部的村落，也是「艾尔德贝格的幽灵」委托的调查起点。"},
+  "body": {"en":"Look for the Arinbjorn signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找阿林比约恩路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "kaer-muire": {
+  "summary": {"en":"The fortress of Clan Drummond in southern Ard Skellig, associated with Jarl Madman Lugos.","zh":"大史凯利杰岛南部的德拉蒙氏族要塞，与雅尔疯子卢戈有关。"},
+  "body": {"en":"Look for the Kaer Muire signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找凯尔·穆尔路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "fyresdal": {
+  "summary": {"en":"A southern Ard Skellig settlement where the notice board lists Contract: Dragon.","zh":"大史凯利杰岛南部的村落，公告板可找到「巨龙」委托。"},
+  "body": {"en":"Look for the Fyresdal signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找菲雷斯达尔路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "blandare": {
+  "summary": {"en":"An inland settlement on Ard Skellig where Geralt can take up Contract: Missing Son.","zh":"大史凯利杰岛内陆的村落，杰洛特可在此接下「失踪的儿子」委托。"},
+  "body": {"en":"Look for the Blandare signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找布兰达雷路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "rannvaig": {
+  "summary": {"en":"A settlement on the western side of Ard Skellig where Lothar asks Geralt to investigate a curse in The Nithing.","zh":"大史凯利杰岛西部的村落。在「诅咒」任务中，洛塔尔请杰洛特调查一项诅咒。"},
+  "body": {"en":"Look for the Rannvaig signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找兰维格路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "rogne": {
+  "summary": {"en":"A settlement inland from the eastern coast of Ard Skellig, west of the approaches to the druid sites.","zh":"大史凯利杰岛东岸往内陆的村落，位于通往德鲁伊地点的道路以西。"},
+  "body": {"en":"Look for the Rogne signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找罗格内路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "boxholm": {
+  "summary": {"en":"A ruined settlement in the interior of Ard Skellig visited during Contract: Missing Son.","zh":"大史凯利杰岛内陆的废弃聚落，「失踪的儿子」委托会经过此处。"},
+  "body": {"en":"Look for the Boxholm signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找博克斯霍尔姆路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "fornhala": {
+  "summary": {"en":"A ruined inland village on Ard Skellig. Geralt visits it with Hjalmar during one branch of King’s Gambit.","zh":"大史凯利杰岛内陆的废村。「国王的赌局」其中一条分支中，杰洛特与哈尔玛来到这里。"},
+  "body": {"en":"Look for the Fornhala signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找福恩哈拉路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "gedyneith": {
+  "summary": {"en":"A sacred grove on eastern Ard Skellig, where the coronation ceremony takes place in Wild Hunt.","zh":"大史凯利杰岛东部的圣林，《狂猎》中的加冕仪式在此举行。"},
+  "body": {"en":"Look for the Gedyneith signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找盖迪尼斯路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
+ "redgill": {
+  "summary": {"en":"A coastal settlement on the eastern side of Ard Skellig, south of the druid sites.","zh":"大史凯利杰岛东岸的聚落，位于德鲁伊地点以南。"},
+  "body": {"en":"Look for the Redgill signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找红鳃村路标。图集在大史凯利杰岛内标出其示意位置。"},
+  "sources": ["tw3"]
+ },
  "aedirn": {
   "summary": {
    "en": "A Northern kingdom east of Temeria with its capital at Vengerberg, overrun by Nilfgaard in 1267 and fought over again in the games.",

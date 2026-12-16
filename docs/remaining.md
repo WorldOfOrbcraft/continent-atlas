@@ -6,7 +6,7 @@
   the Northern kingdoms (Kovir and Poviss, Hengfors League, Cidaris, Kaedwen, Mahakam, Velen) and the big cities
   (Novigrad, Oxenfurt, Vizima, Tretogor, Kaer Morhen) to Homo depth, with editors' review.
 - Places not yet on the map: Loc Muinne, La Valette castle, Mayena, Hagge, Marnadal, Ellander's temple of Melitele,
-  Kaer Morhen's valley, Skellige settlements (Kaer Muire, Arinbjorn and others), the Korath desert, Angren, Ofir and
+  Kaer Morhen's valley, settlements on the smaller Skellige islands, the Korath desert, Angren, Ofir and
   overseas lands, the Temerian and Redanian provinces of Wild Hunt.
 - Chronicle: undated events (the elves’ arrival, the landing of the first humans, the founding of the witcher
   schools and the sack of Kaer Morhen, Falka’s rebellion, Emhyr’s return to the throne) and Thronebreaker’s war years
@@ -16,6 +16,7 @@
 - Nastrog (Verden) was dropped until a source confirms it.
 
 ## Map
+- Ard Skellig now has ten additional Wild Hunt signposts with bilingual entries and schematic island placements.
 - The Northern coast and the borders south of the Yaruga are a first drawing; a finer coastline (bays of Kovir, the
   Pontar delta, Cintra's coast) and the Skellige archipelago's minor islands.
 - Mountain areas as shaded relief instead of dotted range lines.
