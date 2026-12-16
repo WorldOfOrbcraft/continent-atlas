@@ -1,18 +1,19 @@
 {
  "totals": {
   "sources": 17,
-  "claims": 101,
-  "claimLinks": 184,
-  "entities": 77,
+  "claims": 111,
+  "claimLinks": 194,
+  "entities": 87,
   "entities:macro-region": 5,
   "entities:region": 39,
   "entities:sea": 3,
   "entities:metropolis": 2,
   "entities:city": 15,
-  "entities:landmark": 4,
-  "entities:town": 6,
-  "entities:fortress": 3,
-  "relations": 69,
+  "entities:landmark": 5,
+  "entities:town": 12,
+  "entities:fortress": 4,
+  "entities:ruin": 2,
+  "relations": 79,
   "events": 16,
   "eventPhases": 0,
   "dispersals": 0,
@@ -26,53 +27,53 @@
   "regionAssignments": 0,
   "frames": 2,
   "ephemerides": 0,
-  "placement:inferred": 77
+  "placement:inferred": 87
  },
  "coverage": [
   {
    "metric": "entities.name.en",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.name.zh",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.summary.en",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.summary.zh",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.body.en",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.body.zh",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.names",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.name.en.recorded",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.name.zh.recorded",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "events.title.en",
@@ -146,23 +147,23 @@
   },
   {
    "metric": "claims.statement.en",
-   "have": 101,
-   "of": 101
+   "have": 111,
+   "of": 111
   },
   {
    "metric": "claims.statement.zh",
-   "have": 101,
-   "of": 101
+   "have": 111,
+   "of": 111
   },
   {
    "metric": "entities.body",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "entities.claims",
-   "have": 77,
-   "of": 77
+   "have": 87,
+   "of": 87
   },
   {
    "metric": "events.claims",
@@ -177,7 +178,7 @@
   {
    "metric": "relations.claims",
    "have": 0,
-   "of": 69
+   "of": 79
   },
   {
    "metric": "regionLayers.claims",
@@ -197,7 +198,7 @@
   {
    "metric": "claims.located",
    "have": 0,
-   "of": 101
+   "of": 111
   },
   {
    "metric": "sources.cited",
@@ -206,8 +207,8 @@
   },
   {
    "metric": "claims.used",
-   "have": 101,
-   "of": 101
+   "have": 111,
+   "of": 111
   }
  ],
  "issues": [
@@ -604,6 +605,76 @@
   {
    "code": "editorial-name",
    "severity": "info",
+   "ref": "arinbjorn",
+   "path": "entities/arinbjorn/names/1",
+   "message": "\"阿林比约恩\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "kaer-muire",
+   "path": "entities/kaer-muire/names/1",
+   "message": "\"凯尔·穆尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "fyresdal",
+   "path": "entities/fyresdal/names/1",
+   "message": "\"菲雷斯达尔\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "blandare",
+   "path": "entities/blandare/names/1",
+   "message": "\"布兰达雷\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "rannvaig",
+   "path": "entities/rannvaig/names/1",
+   "message": "\"兰维格\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "rogne",
+   "path": "entities/rogne/names/1",
+   "message": "\"罗格内\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "boxholm",
+   "path": "entities/boxholm/names/1",
+   "message": "\"博克斯霍尔姆\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "fornhala",
+   "path": "entities/fornhala/names/1",
+   "message": "\"福恩哈拉\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "gedyneith",
+   "path": "entities/gedyneith/names/1",
+   "message": "\"盖迪尼斯\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
+   "ref": "redgill",
+   "path": "entities/redgill/names/1",
+   "message": "\"红鳃村\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
    "ref": "city-of-golden-towers",
    "path": "entities/city-of-golden-towers/names/1",
    "message": "\"金塔之城\" (zh-Hans) was coined by the editors"
@@ -684,66 +755,6 @@
    "code": "no-claims",
    "severity": "warning",
    "path": "relations/kerack--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/cidaris--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/verden--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/brugge--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/brokilon--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/sodden--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/ard-skellig--part-of--skellige",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/an-skellig--part-of--skellige",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/spikeroog--part-of--skellige",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/undvik--part-of--skellige",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/faroe--part-of--skellige",
    "message": "relation has no claims"
   }
  ]

@@ -32,6 +32,8 @@ export default defineSite({
         },
       },
       { path: '/chronicle', name: 'chronicle', selector: ['.chronicle li', '.dating'] },
+      { path: '/?focus=gedyneith', name: 'ard-skellig-detail', mark: 'map-drawn', canvas: true, selector: '.oc-map-card h2' },
+      { path: '/entries/gedyneith', name: 'gedyneith-entry', selector: ['.prose p', '.claim'] },
       { path: '/entries', name: 'entries', selector: '.list li' },
       { path: '/entries/novigrad-city', name: 'entry', selector: ['.prose p', '.claim'] },
       { path: '/search?q=%E8%AF%BA%E7%BB%B4%E6%A0%BC%E7%91%9E', name: 'search-zh', selector: '.list li a' },

@@ -117,8 +117,10 @@ export default function MapPage() {
       const rect = host.current.getBoundingClientRect()
       const zoom = fitZoom(rect.width, rect.height)
       const focus = state.current.focus
-      const at = focus ? outline.byId.get(focus)?.places?.[0]?.position : undefined
-      s0.camera = at ? { longitude: at[0], latitude: at[1], zoom: zoom + 1.4 } : { longitude: PLANE_ON_GLOBE[0], latitude: PLANE_ON_GLOBE[1], zoom }
+      const target = focus ? outline.byId.get(focus) : undefined
+      const at = target?.places?.[0]?.position
+      const detailZoom = target && PLACE_RANK[target.type] === 3 ? 2.5 : 1.4
+      s0.camera = at ? { longitude: at[0], latitude: at[1], zoom: zoom + detailZoom } : { longitude: PLANE_ON_GLOBE[0], latitude: PLANE_ON_GLOBE[1], zoom }
     }
     // Places first (within 9 px of a dot's centre), then the region under the pointer.
     const regionAt: Picker<{ id: string; kind: Selection['kind'] }> = (p, tolerance) => {
