@@ -71,3 +71,10 @@ Written as general capabilities, not as patches for this site.
 - Not done: `placeDescribed` notes for cities and landmarks (editorial text for each place: nothing in the sources to base it on without inventing positions).
 - Still open, need 2: the ring-start rule in scripts/build-map.ts (0.26 offers no canonical ring start for `seedPartition`, and dropping the rule changes continent.bin).
 - Resolved: the numeric age axis. The Northern reckoning is a `fictionalTimeSystem` calendar (`epochOffset` 1300), which is how `TimeText`, `EraList` and `formatInCalendar` read it (0.26 "already there"); `world.ts`'s `yearToAxis` / `axisToYear` now call the library's `yearToAxis(calendar, year)` / `axisToYear(calendar, value)` on that calendar instead of repeating `EPOCH - year` (the built content is unchanged: `build-content --check`).
+
+## Orbcraft 0.27.0
+
+- Resolved need 2 with `seedPartition({ ringStart: 'lowest-left' })`. `bun scripts/build-map.ts --check` (also `--verify`) reproduces the 42 regions, 105 arcs and both map binaries byte for byte.
+- SiteShell, shell routing, language and search, ProjectionSelect, MapCard and StateMessage share Orbcraft styles. The site retains its terracotta accents, parchment background and editorial notice. The parchment map theme updates on system scheme changes.
+- Local detail now stages towns and landmarks after forts and ruins, uses a finer editorial graticule, and outlines region labels. Novigrad and Gors Velen get bilingual placement notes tied to sources already cited by their entries. The atlas preserves their authored points.
+- Additional coastline detail, relief and city positions need checked source evidence. The atlas does not trace protected map artwork or treat procedural refinement as source precision.

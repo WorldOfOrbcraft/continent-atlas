@@ -7,7 +7,7 @@ import { calendarTicks, datingConfidenceLabel, windowOfYears, type Claim, type C
 import { Datings, TimeAxis } from '@dajiaohuang/orbcraft/react/content'
 import { loadChunkOf, loadOutline, type Outline } from '../content'
 import { pick, useLang, useT, type Text } from '../i18n'
-import { Link } from '../link'
+import { Link } from '@dajiaohuang/orbcraft/react/shell'
 import { axisToYear, continentWorld, DATING_CONFIDENCE, northernReckoning } from '../world/world'
 
 const KIND: Record<string, Text> = {

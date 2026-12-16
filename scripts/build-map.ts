@@ -14,12 +14,12 @@ import {
 import { roundingGuard } from '@dajiaohuang/orbcraft/content/repair'
 import { seedPartition, type PartitionSeed } from '@dajiaohuang/orbcraft/content/seeds'
 import { transformRegionLayer } from '@dajiaohuang/orbcraft/content/transform'
-import type { Polygon, Position } from 'geojson'
+import type { Polygon } from 'geojson'
 import { EXTENT, GROUPS, ISLANDS, LAKES, LINES, OCEAN, REGIONS, type XY } from '../data/geography'
 import { planeToGlobe } from '../src/world/frames'
 import { DETAIL_TOLERANCES } from '../src/map/detail'
 
-const verify = process.argv.includes('--verify')
+const verify = process.argv.includes('--verify') || process.argv.includes('--check')
 const polygon = (ring: readonly XY[]): Polygon => ({ type: 'Polygon', coordinates: [[...ring.map(([x, y]) => [x, y]), [ring[0][0], ring[0][1]]]] })
 const many = (rings: readonly { ring: readonly XY[] }[]) => ({ type: 'MultiPolygon' as const, coordinates: rings.map(r => polygon(r.ring).coordinates) })
 const { x0, y0, x1, y1 } = EXTENT
@@ -32,7 +32,7 @@ const seeds: PartitionSeed[] = REGIONS.filter(region => !islandIds.has(region.id
   .flatMap(region => region.seeds.map((point, i) => ({ id: `${region.id}#${i}`, point: [point[0], point[1]], region: region.id, mask: region.kind })))
 const byId = new Map(REGIONS.map(region => [region.id, region]))
 const partition = seedPartition({
-  surface: 'plane', seeds,
+  surface: 'plane', seeds, ringStart: 'lowest-left',
   masks: [
     { id: 'land', kind: 'land', geometry: [{ add: box }, { subtract: polygon(OCEAN) }, { add: many(ISLANDS) }, { subtract: many(LAKES) }] },
     { id: 'water', kind: 'water', geometry: box },
@@ -50,28 +50,7 @@ const rank = (region: Region) => {
   const source = byId.get(region.id)!
   return (source.kind === 'water' ? 2 : islandIds.has(region.id) ? 1 : 0) * 1000 + REGIONS.indexOf(source)
 }
-// buildRegionTopology ends an arc at every ring's first vertex, so where rings start decides the arcs and with them
-// the levels of detail. Each ring starts at its lowest-left vertex, exteriors anticlockwise and holes clockwise,
-// holes from the left.
-const startLowLeft = (ring: Position[]): Position[] => {
-  const open = ring.slice(0, -1)
-  let k = 0
-  open.forEach((p, i) => { if (p[0] < open[k][0] || (p[0] === open[k][0] && p[1] < open[k][1])) k = i })
-  const out = [...open.slice(k), ...open.slice(0, k)]
-  return [...out, out[0]]
-}
-const signed = (ring: Position[]) => ring.slice(0, -1).reduce((sum, p, i) => sum + p[0] * ring[i + 1][1] - ring[i + 1][0] * p[1], 0)
-const before = (a: Position[], b: Position[]) => a[0][0] - b[0][0] || a[0][1] - b[0][1]
-const orient = (polygon: Position[][]) => {
-  const rings = polygon.map((ring, k) => startLowLeft((signed(ring) > 0) === (k === 0) ? ring : [...ring].reverse()))
-  return [rings[0], ...rings.slice(1).sort(before)]
-}
-const planeRegions = [...partition.layer.regions].sort((a, b) => rank(a) - rank(b)).map((region): Region => ({
-  ...region,
-  geometry: region.geometry.type === 'Polygon'
-    ? { type: 'Polygon', coordinates: orient(region.geometry.coordinates) }
-    : { type: 'MultiPolygon', coordinates: region.geometry.coordinates.map(orient) },
-}))
+const planeRegions = [...partition.layer.regions].sort((a, b) => rank(a) - rank(b))
 
 const planeLayer: RegionLayer = snapRegionLayer({ ...partition.layer, regions: planeRegions }, 1e-6)
 const problems = checkRegionTopology(planeLayer, { tolerance: 1e-7 })

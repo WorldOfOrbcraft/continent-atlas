@@ -1,9 +1,12 @@
 // The shell: header, language switch, routes and the notice every page carries. Each page is its own chunk.
-import { StrictMode, Suspense, lazy, useEffect, useState } from 'react'
+import { StrictMode, lazy } from 'react'
 import { createRoot } from 'react-dom/client'
 import { LangContext, NOTICE, pick, type Lang } from './i18n'
-import { Link } from './link'
-import { navigate, usePath } from './nav'
+import { LanguageToggle, SearchBox, SiteShell, useLanguage, usePath } from '@dajiaohuang/orbcraft/react/shell'
+import '@dajiaohuang/orbcraft/styles/tokens.css'
+import '@dajiaohuang/orbcraft/styles/base.css'
+import '@dajiaohuang/orbcraft/styles/components.css'
+import '@dajiaohuang/orbcraft/styles/ui.css'
 import './style.css'
 
 const MapPage = lazy(() => import('./pages/MapPage'))
@@ -17,13 +20,7 @@ const LINKS: [string, string, string][] = [
   ['/entries', 'Entries', '条目'], ['/about', 'About', '关于'],
 ]
 
-function initialLang(): Lang {
-  try {
-    const saved = localStorage.getItem('continent-lang')
-    if (saved === 'en' || saved === 'zh') return saved
-  } catch { /* storage unavailable */ }
-  return navigator.language?.toLowerCase().startsWith('zh') ? 'zh' : navigator.language ? 'en' : 'zh'
-}
+const LANGUAGES = [{ id: 'en', label: 'EN' }, { id: 'zh', label: '中文', lang: 'zh-Hans' }] as const
 
 function route(path: string) {
   if (path === '/' || path === '') return <MapPage />
@@ -35,30 +32,20 @@ function route(path: string) {
 }
 
 function App() {
-  const [lang, setLang] = useState<Lang>(initialLang)
+  const [lang, setLang] = useLanguage<Lang>({ languages: LANGUAGES, storageKey: 'continent-lang', initial: 'zh' })
   const path = usePath()
-  useEffect(() => {
-    document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en'
-    try { localStorage.setItem('continent-lang', lang) } catch { /* storage unavailable */ }
-  }, [lang])
-  const [query, setQuery] = useState('')
-  const isMap = path === '/' || path === ''
   return (
     <LangContext.Provider value={lang}>
-      <header className="bar">
-        <Link to="/" className="brand">{lang === 'zh' ? '大陆地图集' : 'Continent Atlas'}</Link>
-        <nav>{LINKS.map(([to, en, zh]) => (
-          <Link key={to} to={to} className={(to === '/' ? isMap : path.startsWith(to)) ? 'active' : undefined}>{lang === 'zh' ? zh : en}</Link>
-        ))}</nav>
-        <form className="search" role="search" onSubmit={event => { event.preventDefault(); navigate(`/search?q=${encodeURIComponent(query)}`) }}>
-          <input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={lang === 'zh' ? '搜索地名、国度、事件…' : 'Search places, realms, events…'} aria-label={lang === 'zh' ? '搜索' : 'Search'} />
-        </form>
-        <button className="lang" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label="Switch language / 切换语言">{lang === 'zh' ? 'EN' : '中文'}</button>
-      </header>
-      <main className={isMap ? 'main map-main' : 'main'}>
-        <Suspense fallback={<p className="loading">{lang === 'zh' ? '载入中…' : 'Loading…'}</p>}>{route(path)}</Suspense>
-      </main>
-      <footer className="notice">{pick(NOTICE, lang)}</footer>
+      <SiteShell
+        layout={path === '/' ? 'map' : 'page'}
+        className="continent-shell"
+        brand={lang === 'zh' ? '大陆地图集' : 'Continent Atlas'}
+        nav={LINKS.map(([to, en, zh]) => ({ to, label: lang === 'zh' ? zh : en }))}
+        search={<SearchBox placeholder={lang === 'zh' ? '搜索地名、国度、事件…' : 'Search places, realms, events…'} labels={{ search: lang === 'zh' ? '搜索' : 'Search', submit: lang === 'zh' ? '搜索' : 'Search' }} />}
+        language={<LanguageToggle languages={LANGUAGES} value={lang} onChange={setLang} labels={{ switchTo: () => 'Switch language / 切换语言' }} />}
+        notice={pick(NOTICE, lang)}
+        labels={lang === 'zh' ? { skip: '跳到正文', navigation: '主导航', loading: '载入中…' } : undefined}
+      >{route(path)}</SiteShell>
     </LangContext.Provider>
   )
 }
