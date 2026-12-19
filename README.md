@@ -10,7 +10,7 @@ RED's Witcher games (with Andrzej Sapkowski's novels as a factual reference).
 - Chronicle: dated events with the editors' confidence in each year and disputed years shown side by side.
 - Entries and search in both languages.
 
-Built with [Orbcraft](vendor/) 0.17.0, React and Vite.
+Built with [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) (upstream GitHub release tarball; version in `package.json` and `bun.lock`), React and Vite.
 
 ```sh
 bun install
