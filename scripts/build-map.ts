@@ -15,7 +15,7 @@ import { roundingGuard } from '@dajiaohuang/orbcraft/content/repair'
 import { seedPartition, type PartitionSeed } from '@dajiaohuang/orbcraft/content/seeds'
 import { transformRegionLayer } from '@dajiaohuang/orbcraft/content/transform'
 import type { Polygon } from 'geojson'
-import { EXTENT, GROUPS, ISLANDS, LAKES, LINES, OCEAN, REGIONS, type XY } from '../data/geography'
+import { EXTENT, GROUPS, ISLANDS, LAKES, LINES, OCEAN, REGIONS, type GroupId, type XY } from '../data/geography'
 import { planeToGlobe } from '../src/world/frames'
 import { DETAIL_TOLERANCES } from '../src/map/detail'
 
@@ -77,8 +77,8 @@ if (globeProblems.length) throw Error(`build-map: the globe partition has proble
 const groupName = new Map(GROUPS.map(group => [group.id, group]))
 const groupLayer: RegionLayer = {
   ...dissolveRegions(regionLayer, {
-    group: region => region.attributes?.group as string,
-    describe: (group, members) => ({ name: { en: groupName.get(group as never)!.en, zh: groupName.get(group as never)!.zh }, kind: members[0].kind }),
+    group: region => region.attributes?.group as GroupId,
+    describe: (group, members) => ({ name: { en: groupName.get(group)!.en, zh: groupName.get(group)!.zh }, kind: members[0].kind }),
   }),
   id: 'groups', title: { en: 'Macro-regions of the Continent', zh: '大陆大区' }, frame: 'continent', claims: ['claim-map-editorial'],
 }

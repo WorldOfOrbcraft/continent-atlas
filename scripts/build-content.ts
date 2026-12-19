@@ -147,7 +147,7 @@ const chunkOf = ({ kind, id }: { kind: string; id: string }): string | null | un
   const region = PLACES.find(place => place.id === id)?.region ?? id
   return `group-${groupOfRegion.get(region) ?? 'other'}`
 }
-const chunks = splitContentPack(pack, { chunkOf: chunkOf as never })
+const chunks = splitContentPack(pack, { chunkOf })
 const manifest = await contentPackManifest(chunks, { index: true })
 const outline = outlineContentPack(pack, { relations: false })
 const search = buildSearchIndex(searchDocumentsOf(pack, { fields: ['name', 'alias', 'summary'] }))
