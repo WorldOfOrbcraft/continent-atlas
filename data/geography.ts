@@ -144,6 +144,7 @@ export const PLACES: Place[] = [
   place('vizima', 'Vizima', '维吉玛', 'city', [3.6, -1.3], 'temeria'),
   place('maribor', 'Maribor', '马里波', 'city', [5.5, -1.9], 'temeria'),
   place('ellander', 'Ellander', '艾兰德', 'town', [4.3, -3.0], 'temeria'),
+  place('crookback-bog', 'Crookback Bog', '弯背沼泽', 'landmark', [1.0, -0.95], 'velen'),
   place('white-orchard', 'White Orchard', '白果园', 'town', [2.7, -1.9], 'temeria'),
   place('flotsam', 'Flotsam', '弗罗依堡', 'town', [6.5, 0.15], 'temeria'),
   place('brenna', 'Brenna', '布雷纳', 'landmark', [5.1, -3.4], 'temeria'),

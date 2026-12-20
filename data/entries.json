@@ -4,6 +4,23 @@
   "body": {"en":"Look for the Arinbjorn signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找阿林比约恩路标。图集在大史凯利杰岛内标出其示意位置。"},
   "sources": ["tw3"]
  },
+ "crookback-bog": {
+ "summary": {
+  "en": "Crookback Bog is a marsh in Velen, a war-ravaged land whose waterlogged ground and reeds make travel slow and hazardous.",
+  "zh": "弯背沼泽是维伦的一片沼泽，积水与芦苇使这片土地难以通行，行路颇为凶险。"
+ },
+ "body": {
+  "en": "Crookback Bog is one of the marshes of Velen, the region of the Northern Kingdoms that the war left scarred and thinly settled. Its waterlogged ground and dense reeds slow any traveller, and the games set dangerous creatures and the remains of the fighting among its pools. The atlas places it schematically as a landmark in Velen; its exact extent is not drawn from any source.\n\nThe bog is a place of the land rather than of any realm or city, so its history is mostly told through the settlements around it. Readers who want its place in the wider story should consult the entries for the towns of Velen.",
+  "zh": "弯背沼泽是维伦的沼泽之一。维伦是北方诸国中饱受战火、人口稀少的地区。这里积水深、芦苇密，行人前进缓慢，游戏中也在水塘之间安排了危险的生物与战争遗迹。图集以示意方式将其标为维伦的地标，其确切范围并非依据任何出处绘制。\n\n这片沼泽属于土地而非某个王国或城市，它的历史主要通过周围的聚落留存下来。想了解它在更大故事中的位置，可参阅维伦各城镇的条目。"
+ },
+ "sources": [
+  "tw3"
+ ],
+ "uncertain": [
+  "exact boundaries of the bog",
+  "its place in the novels"
+ ]
+ },
  "kaer-muire": {
   "summary": {"en":"The fortress of Clan Drummond in southern Ard Skellig, associated with Jarl Madman Lugos.","zh":"大史凯利杰岛南部的德拉蒙氏族要塞，与雅尔疯子卢戈有关。"},
   "body": {"en":"Look for the Kaer Muire signpost on the Skellige map in Wild Hunt. This atlas places it schematically within Ard Skellig.","zh":"《狂猎》的史凯利杰地图上可查找凯尔·穆尔路标。图集在大史凯利杰岛内标出其示意位置。"},
