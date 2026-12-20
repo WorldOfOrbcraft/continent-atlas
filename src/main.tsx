@@ -7,6 +7,7 @@ import '@dajiaohuang/orbcraft/styles/tokens.css'
 import '@dajiaohuang/orbcraft/styles/base.css'
 import '@dajiaohuang/orbcraft/styles/components.css'
 import '@dajiaohuang/orbcraft/styles/ui.css'
+import '@dajiaohuang/orbcraft/styles/kit.css'
 import './style.css'
 
 const MapPage = lazy(() => import('./pages/MapPage'))
