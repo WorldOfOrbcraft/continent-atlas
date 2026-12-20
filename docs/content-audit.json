@@ -1,19 +1,19 @@
 {
  "totals": {
   "sources": 17,
-  "claims": 111,
-  "claimLinks": 194,
-  "entities": 87,
+  "claims": 112,
+  "claimLinks": 195,
+  "entities": 88,
   "entities:macro-region": 5,
   "entities:region": 39,
   "entities:sea": 3,
   "entities:metropolis": 2,
   "entities:city": 15,
-  "entities:landmark": 5,
+  "entities:landmark": 6,
   "entities:town": 12,
   "entities:fortress": 4,
   "entities:ruin": 2,
-  "relations": 79,
+  "relations": 80,
   "events": 16,
   "eventPhases": 0,
   "dispersals": 0,
@@ -27,53 +27,53 @@
   "regionAssignments": 0,
   "frames": 2,
   "ephemerides": 0,
-  "placement:inferred": 87
+  "placement:inferred": 88
  },
  "coverage": [
   {
    "metric": "entities.name.en",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.name.zh",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.summary.en",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.summary.zh",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.body.en",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.body.zh",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.names",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.name.en.recorded",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.name.zh.recorded",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "events.title.en",
@@ -147,23 +147,23 @@
   },
   {
    "metric": "claims.statement.en",
-   "have": 111,
-   "of": 111
+   "have": 112,
+   "of": 112
   },
   {
    "metric": "claims.statement.zh",
-   "have": 111,
-   "of": 111
+   "have": 112,
+   "of": 112
   },
   {
    "metric": "entities.body",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "entities.claims",
-   "have": 87,
-   "of": 87
+   "have": 88,
+   "of": 88
   },
   {
    "metric": "events.claims",
@@ -178,7 +178,7 @@
   {
    "metric": "relations.claims",
    "have": 0,
-   "of": 79
+   "of": 80
   },
   {
    "metric": "regionLayers.claims",
@@ -198,7 +198,7 @@
   {
    "metric": "claims.located",
    "have": 0,
-   "of": 111
+   "of": 112
   },
   {
    "metric": "sources.cited",
@@ -207,8 +207,8 @@
   },
   {
    "metric": "claims.used",
-   "have": 111,
-   "of": 111
+   "have": 112,
+   "of": 112
   }
  ],
  "issues": [
@@ -535,6 +535,13 @@
   {
    "code": "editorial-name",
    "severity": "info",
+   "ref": "crookback-bog",
+   "path": "entities/crookback-bog/names/1",
+   "message": "\"弯背沼泽\" (zh-Hans) was coined by the editors"
+  },
+  {
+   "code": "editorial-name",
+   "severity": "info",
    "ref": "flotsam",
    "path": "entities/flotsam/names/1",
    "message": "\"弗罗依堡\" (zh-Hans) was coined by the editors"
@@ -749,12 +756,6 @@
    "code": "no-claims",
    "severity": "warning",
    "path": "relations/lyria-and-rivia--part-of--northern-kingdoms",
-   "message": "relation has no claims"
-  },
-  {
-   "code": "no-claims",
-   "severity": "warning",
-   "path": "relations/kerack--part-of--northern-kingdoms",
    "message": "relation has no claims"
   }
  ]
